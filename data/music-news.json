@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:12:09.540199+00:00",
+  "generated_at": "2026-12-08T23:36:38.157368+00:00",
   "days": 7,
   "watchlist": [
     "Post Malone",
@@ -31,19 +31,19 @@
     ]
   },
   "counts": {
-    "other": 146,
+    "other": 151,
+    "new_release": 27,
+    "tour": 8,
     "awards_charts": 11,
-    "new_release": 23,
-    "legal_drama": 12,
-    "tour": 9
+    "legal_drama": 11
   },
   "stories": [
     {
-      "title": "In just two weeks since the MFA announced “Taylor Swift: The Eras Collection,” 11,000 tickets have already been reserved for member presale.",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdVRscWxPRE1Yb01RMkdtR2RKdEduOUt6ZXJUX1ZjUkg3SFNkMlB6YnBTRXpzOU45UlhNeVlXRmVTRW0yWjRMSmZKcFZrbm9nSEVfTmtYczRkTjZ2eExWWktGNlJUb3oxUEtlTjAwUW5KWGdwMTBXcFZYZEFuRHlVT2lsM2pKUjBSQkJYNWRzTTlaS3BYb2E2ZzlhUFJXUTJDWXVOQVdQSHdvWW1ZV0ZFcUFxQzM0N0dqa2c5SWZPWV82UjRvdVUydF9zOFRVSzJCVUI4NVNHc0lvQQ?oc=5",
-      "source": "Facebook",
-      "published": "2026-12-08T01:07:50+00:00",
-      "summary": "In just two weeks since the MFA announced “Taylor Swift: The Eras Collection,” 11,000 tickets have already been reserved for member presale. Facebook",
+      "title": "'Is Taylor Swift pregnant?' Why everyone is obsessed, but shouldn't be",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYUVHRWJpdFA3Wm0yN2VEck50eVAyeG03b0NjUzBHa21ra294Vk9oWnQ4Z2NZNEZVQWR1MkV3cFR5Y0NkMER2Q3NTQWhHT2FLVmFUUTJyamFSQkRWZXBnOXB2UlpRTlpmTEctcVlMb0Q1d3BOUTVlbFlsNV82eFF4b3JhSFI2RXA2M1VfN0VnX2w0SktKZjlJNGRySUw?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-08T20:48:00+00:00",
+      "summary": "'Is Taylor Swift pregnant?' Why everyone is obsessed, but shouldn't be USA Today",
       "categories": [
         "other"
       ],
@@ -52,8 +52,229 @@
       ]
     },
     {
+      "title": "Breaking Benjamin Announces First New Album Since 2018, Teases 'Endless' With 'Through the White'",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUDFONDNsNkFQRmdicGIyaWE0c2IzVHc1Z2otOFhaZlhWZ0M4UnhvWWprQ2Jzd1pXUXJFVDM3eGw5Zmd0SEVfcWRBOWI5bERWel9qZEdYNmk2a1JaQjVvVXhGd2NWZkFYT2FyZWRnNDhjNGIyRkpyZFQyTkVYNFdxTHFfa0xOelIwWGQwM1EwS2Z6UWg5WGdueEdXTDZMS1N4b2x6anJEVUwtd2RJY2dwX3o1ODc4dGhtYW1HWHdn?oc=5",
+      "source": "95.9 The RAT",
+      "published": "2026-12-08T18:53:16+00:00",
+      "summary": "Breaking Benjamin Announces First New Album Since 2018, Teases 'Endless' With 'Through the White' 95.9 The RAT",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Breaking Benjamin"
+      ]
+    },
+    {
+      "title": "Post Malone Shelves Asia and Australia Tour Months After Cutting U.S. Stadium Dates",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVDM3YktqS1NtS2ZUWDg4NjdZZWU1dWdIMmZVc3BwaGU4MEloNUhpeW1qM1BMdkduemtyeGsxaVlZUUlJOXdhclNQME51M1NveS0ycU5fajdVRG5KMU82QU9fRW1EeTk5cV9xdFlKVkhNYTgwdFNKVjJyRWpsdFBSc01PMA?oc=5",
+      "source": "TicketNews",
+      "published": "2026-12-08T18:18:37+00:00",
+      "summary": "Post Malone Shelves Asia and Australia Tour Months After Cutting U.S. Stadium Dates TicketNews",
+      "categories": [
+        "tour"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Brian May Says Smartphones Curb His Improvising",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT1N3Yk9vckJRT0ppSURtbjhZLVhKUmNkaF85c3pEeE9ZN3RTUXRwQ21MN1YybDlEaUpPaXdmSzVEZU5acUdLSnFudzlQN0JSVWhweHBnQjEwRjYwZ1lqOTlQT2syTURtRTlEMWdtSlRFSjQtdG1tb2NCWGw0T00zLUtIWGJWU28?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-08T17:38:00+00:00",
+      "summary": "Brian May Says Smartphones Curb His Improvising Wisevoter",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "Queen's Brian May says performing to mobile phones has changed his guitar playing",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZTZhZFAtTGRDOEpJX1REb29xQnJncDRhck55MnFGLWhxb0YtMjJhcDYwajhDSzRkSTUtSUU5cF9lRVVET3JCNkM4N3ZmRUc0TmJPXzFUbWhldzQydDY2RDlrRU1oSk1wdWg5VHl4NExFSkFIWW96LUJXVEEyM3FFTjR6OA?oc=5",
+      "source": "Rayo",
+      "published": "2026-12-08T16:00:55+00:00",
+      "summary": "Queen's Brian May says performing to mobile phones has changed his guitar playing Rayo",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "Brian May Says Phone Cameras Make Him More Careful Onstage",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT1VnZTNtNHE4aDFXdW9RMDV6T0IzTlRKeUtIV1A5bnN3OWpaczFsSU9vVmk4OXFwR2pyU1NibmdET0pkV282Zzc2aFByQk5od3ZyTjduZzQ5VHJvRlY0ZC1LZkh2cFZyd0NxTVFrTU5JbFZiNzl6Vk16YlVnS1FCWkhsOXNBa002RFZfZFI1STRJQjBwanc?oc=5",
+      "source": "95.7 BEN FM",
+      "published": "2026-12-08T14:34:16+00:00",
+      "summary": "Brian May Says Phone Cameras Make Him More Careful Onstage 95.7 BEN FM",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "Brian May Believes Mobile Phones Have Taken Away The 'Freedom' To Be Spontaneous Onstage",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeUZ3aWFUU1BqMDVPM091eS1HWnZBWDN1SmtmSlE3OXVzVk1HbUJBWFZLc1NBQTVIVHRHR2FmdGdjU2RHV3VoR0QwRlZDV0p5RC1LcS1lODdUTUVPOTlLZy1saEtKbEtWUGEzS29vVmxVZTl6MllvN1E1clZRT1NVbEZGNm9FOXFfSkx2cnJkb2ppbDBN?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-08T14:15:00+00:00",
+      "summary": "Brian May Believes Mobile Phones Have Taken Away The 'Freedom' To Be Spontaneous Onstage Yahoo",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "Brian May says there’s no room for error while performing live in era of smartphones",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMGx5Vk1kYmxoZGRuU2lKMXNaeG4wNEttUzFkNlJIa0d3RVNtVS1QV2VYUDRoOGRQSm5RQ3VheHljUXBHSWpfeHRkM29Zb2k4a1FNNGpoY2NCdy1yaUUtM2lVaUJPcFhlVnNYektTcDBNcG4taDUxLUFBYlVQQzBUSmh4Z2lPRjZKa2JRZVl3b3VhTWk3WUd6YTZTU01wX21fcTV3dUkxSmNXbW1GY3pQOUFmaw?oc=5",
+      "source": "MorungExpress",
+      "published": "2026-12-08T14:07:39+00:00",
+      "summary": "Brian May says there’s no room for error while performing live in era of smartphones MorungExpress",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "'Queen' guitarist Brian May says smartphones have taken away the freedom to be spontaneous during live pe",
+      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPV2dER050bHYyd0JoaVlnc25iQzBwX0pnZ1dDV2I0Q1hCUnVfV01kcTNlVWlWNU1WYWZXNmVOUmFsWEpNd1ByamtheGpjUmNXS29nbExvZmhWU1hZUER6S19wdC0tbEo4WWlBSEw5TDdSN0VLa2JzX3FDOE5NcEtqYVJaY2xWNzVwancxSm9aSkxsMVc3S2dSTGxOc1VPMzd2S2ZJRF9rdlIzc1FDeklRbUtTT1E0WmprZ0VRcVE5Q3JHTnVOYm1sbEFVS19CTjhXbFNVLVFNN0ZwYWV2SXZZb0FyMzdHeFY0R1VIRmU4ZEZ6SGtvSVlLRFFCalhJQlJlUGtIUUhYTXV2Z3RjQU4xWVpCdDdDTTNxZ0J0MGtuNGhyN0lFNzV1eW8ySWFxMEpIT0FUNGl5djRON2JvZkQ2Um42cWwzZzJXWWYtSUFzZlBHWEhvTWZz0gHXAkFVX3lxTE9XZ0RHTnRsdjJ3QmhpWWdzbmJDMHBfSmdnV0NXYjRDWEJSdV9XTWRxM2VVaVY1TVZhZlc2ZU5SYWxYSk13UHJqa2F4amNSY1dLb2dsTG9maFZTWFlQRHpLX3B0LS1sSjhZaUFITDlMN1I3RUtrYnNfcUM4Tk1wS2phUlpjbFY3NXBqdzFKb1pKTGwxVzdLZ1JMbE5zVU8zN3ZLZklEX2t2UjNzUUN6SVFtS1NPUTRaamtnRVFxUTlDckdOdU5ibWxsQVVLX0JOOFdsU1UtUU03RnBhZXZJdllvQXIzN0d4VjRHVUhGZThkRnpIa29JWUtEUUJqWElCUmVQa0hRSFhNdXZndGNBTjFZWkJ0N0NNM3FnQnQwa240aHI3SUU3NXV5bzJJYXEwSkhPQVQ0aXl2NE43Ym9mRDZSbjZxbDNnMldZZi1JQXNmUEdYSG9NZnM?oc=5",
+      "source": "The Times of India",
+      "published": "2026-12-08T13:27:00+00:00",
+      "summary": "'Queen' guitarist Brian May says smartphones have taken away the freedom to be spontaneous during live pe The Times of India",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "Breaking Benjamin announces upcoming album, ‘Endless’",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWxaQjhwS2VxNVdyUmhZSWVCN293Qk91ZS1XU0w2T0xTVjI1bEV5QVRJZnlWcEpMOGM5cWpqMmx6LWxFa2h2Ym1USVpWTmZtVGRjckJRYzFYQ09zaWx5QlJfWEZTaGM4MmZPT1RzVDY1M1oxNzRIbU81c0VHNUVpazdCakl6eGZvbGV3M1p1eTNlTVk0YzJieDNWSFp2dHhRZGhHZlZR?oc=5",
+      "source": "MELODIC Magazine",
+      "published": "2026-12-08T13:04:01+00:00",
+      "summary": "Breaking Benjamin announces upcoming album, ‘Endless’ MELODIC Magazine",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Breaking Benjamin"
+      ]
+    },
+    {
+      "title": "Queen Guitarist Brian May Says Smartphones Have Created a Culture of Fear for Musicians",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaXNPZ0l6RHhObFNqd3ZzdFNfWWtJQ2FWSmtCU3lBVnBWbEJWSmxhUkF3dE5vVzVHeTZsLWFoaW91ZzRuWmVVUUdpcGJ6QldDWFEwS29nR3VDRVBaSE1SblFvQzFOTUt2bmpBT2Q3MkNGbzFZNUdNbXdSNDg1UVdVQjJPT1FrbkFSbVBKU3JfQ1AyY2NGd2NRcm1KRnliWkJKMlp6ZVVob1JCUTRB?oc=5",
+      "source": "Nova.ie",
+      "published": "2026-12-08T12:52:32+00:00",
+      "summary": "Queen Guitarist Brian May Says Smartphones Have Created a Culture of Fear for Musicians Nova.ie",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "Post Malone Is Over The Moon To Welcome New Baby Girl Into The World",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPakF4SW8wdGhBSG5zY2E0aVVQZGpvSG5LU1ZOaXBySzhRc1pBU192ZlhzXzlGTVNwbDYtSlRNU2VFeVdzR2VGb2I1TnZzQTdBVnFvNWxiMWRLOHc3bTJ6TFM5c3BTd1lhd1pGajlQNlBFYzFvME0tbktoaTBiSzlCdXBnczhGSEE?oc=5",
+      "source": "rollercoaster.ie",
+      "published": "2026-12-08T12:34:49+00:00",
+      "summary": "Post Malone Is Over The Moon To Welcome New Baby Girl Into The World rollercoaster.ie",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone - I Like You (A Happier Song) w. Doja Cat",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc250bENvX2VNX0tuQ0NZb1N6UGRxV2FiaUZWV2VhanNKTDRWWDNMLWdMM2c1bkNvNVVlRWNjYWpzNmlTeXRDUEo0cDMxRGI3d3ppTF9MZHpSV2lFeFg2Qi1sOGZhZlBJTjhwQzM2SHQ5Y3NnbzR2b1FvWm1HLWFvb0xfdkZyLUZ2dV9WNTJMT3F5WWFLNHZITmJEdw?oc=5",
+      "source": "Haskovo.Net",
+      "published": "2026-12-08T12:06:54+00:00",
+      "summary": "Post Malone - I Like You (A Happier Song) w. Doja Cat Haskovo.Net",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Brian May says mobile phones have taken away the 'freedom' to be spontaneous onstage",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMEZQdTFvN2hUVWtZXzlLRm9kdjJlM2l6NzlSWkxpSzJqTkNXdXZBWTV4S1phYWNFLXZmQ25MVDRVdVVsT09PLWN6aU11SjhvZU5scUh0bXQ4a1FPd0Z4Q3B4eW1QNEtDWnpYTjl0MzBMUmpxeTVDOXJMTnNqRlM3NUlMdXFJeHppU0RJTUg3d1RpZkZleENRMzFJcC0zekpmQjdwbFZFYXU0dFRnNHdHY0hzVlFETTJiWldkejgyNmVBZw?oc=5",
+      "source": "Music-News.com",
+      "published": "2026-12-08T10:10:09+00:00",
+      "summary": "Brian May says mobile phones have taken away the 'freedom' to be spontaneous onstage Music-News.com",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "Taylor Swift stuns in sleek black dress at 'Toy Story 5' Q&A – See photos",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORkh3TGpxN29WSU1EUXA0cDMzRnczOTdNU2UyTk0xdTlWYnQ0YVJielJTMkRVemZqZGlTSjUzWER5TkNncW15MnVqRWY4a2lGQTJlR3RQMnA5M2trWENpVHNOc1ZxcktQYWtvSW5kRlRUVWZHVF9DdzRCeXRva3JuZjNGbUU2X0dURzA2NWZUaDk3X2prRU12QVlfWTF0S2U3VkxWWnR0aGhFOTZrczkzUDRXR3VKV0E2Qk1wTVA2dFhSZEQzelFqdExTN2Vpdw?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-08T03:50:00+00:00",
+      "summary": "Taylor Swift stuns in sleek black dress at 'Toy Story 5' Q&A – See photos USA Today",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Freddie Mercury's tiny Tiffany moustache comb, estimated at just £400–600, sells for £152,400 at Sotheby'",
+      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOdDRLa0VyenZyYzNCTkhMTDVyU2plSHlaUGsyUTk5dl9VSlhuSEExX2E0aFVqOVJOYnFKdGVhZ3J4YmJoNUVBNFRqT0dQMWctR2dNNTFrYTBvZ1cyM1cydlZIazVtbERhZHN6Z29FVzNtZG1pOExlaWdwcGd0OTJ2ZHRBQ2FMZnlIcjJsTW1IQmFnSnI2ZXEwTTk2TjA2VjV3VlRUSGU1U2tmd0pYYmU0dmVYVWVWdzJiQ2NRRHRNRF96Q2Z2ZXYxNFRPRkRkQktESzliWUhBMko1aTc3Y09KbjB0dXRoMVhLM09ZcXRfb1lTRVlocElHd2c5dXpvczdydTVROHZHVkpGRnhxMEdkSXBvTDZPRlhLTVNmMEZ6NHY2UWR0RHZoQ2xhRzZXX0QxUGR4Vl9EUDVBQlRhOFF3UHBLdGozRU54MHhsNUZSN1hTbXVuWFAxSkN2S1pHNnAzYVFQM9IB6gJBVV95cUxObWJfZUpZbExCOXFvdVJOOEo2cmNxTlFZQXpORlVMVTA3d0c5b2c2S3M0MFdVQmVrNzA0Mzd0cUlzY2pJTHVKeXppeGw3TVZRS1JUZ2JTT256cW4tRzNza0RUZU5iYzM5WV8tSExQVVZGcl9aYU4tbUpxanNDWFR2SG54UV82OXl3UmlBYUpaaEFKY0VBdzA2NEY2akthSXdyMFVjLUk5OFdXZVpJSTdaTklNbHJNZkJ1czFMV0h0WEtXSmd2cXQwMUtlcl9ITGNDTkhXckhQSTV2bGloakN3TjVHbmxqdWZWMzZZM2JwYUlKbm5XZmlpWFR4VXN0d1FNNDlZaGc0bDI5Y0hScWVEaE5PWkVQTmJNTlJ0a3JMd1o1MGN1RDF3bm44M2dESlRLUlQzN0liVDUwZFByT0xSRGs5ZGtqWWQ3OXVxeURlTThQOG9GSEltQm9ia1gzcXRrYzVrbFpRNXAwdw?oc=5",
+      "source": "The Times of India",
+      "published": "2026-12-08T03:07:00+00:00",
+      "summary": "Freddie Mercury's tiny Tiffany moustache comb, estimated at just £400–600, sells for £152,400 at Sotheby' The Times of India",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "Breaking Benjamin Announce New Album Endless for March 2027 Release, Share New Single “Through The White”",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRXluOXdSdXJqX2pWVmF5dVFNUk9JclFqWENJVF83NTVfWVNSazRzb1NfNHgzNmRkVXpmV0JpaGhqdFlLcF9aWFpZT19yOFJ1ZVdTMDFpb3RlZDFzeUVOYWIzU0pfelBmQWJwZnFmRldqTGRtOF92WldDczdfNUhFYXh0aFdNTmZ5ZENHMnp0UG1PUjk2VXhTU3ZINXlmemdPaFRzaVhaUVRJdW44MnJVRzVFejZmcTNTaEdhLVJkTmNNekRMbE1Mak9fQlRzUVZBYmM1ZUQ4VjRSNjTSAeABQVVfeXFMTkZucVp2ZnNjOVgtSVBHM09EOVJVYThEdHpLQVByc1hGenZmeFlOMG41UHkyVDUzZWZKR2NPalJoeGs4ck1TbFlUcEhlZmhBZ1ZVZDVEVVRJX0pLUFZtTTBsOUhfVzJvakVWVWhCanlubXZMNmNqSktEVEpiM0VwN0M1enlYOVNLMVZLMENQcjB1SVpWSFI4b1R1MVVQTTU5YWYyNlpZZzJXRmhfVlRmblpoTFBSRmRKN0p0SC0xM01PTlJwWU9faUMxcmhOUUxFd0tMNlF6SWczNkFuQUw5bmQ?oc=5",
+      "source": "mxdwn Music",
+      "published": "2026-12-08T02:29:20+00:00",
+      "summary": "Breaking Benjamin Announce New Album Endless for March 2027 Release, Share New Single “Through The White” mxdwn Music",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Breaking Benjamin"
+      ]
+    },
+    {
+      "title": "Post Malone - Mama (10 Year Anniversary) | MP3 Download",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uc0YwekRIWUR2TWE4RlloLThJVUxHZERZZGtVcXVFVTZxS1lIcHZTV2txYUw3ODdPU0pBZWpPRUpCQUt4aW9mUUVwMnRSRFd6cDlrTExqSXhQUGNwbEhGS2djZVVXU1FhT3gxNGdRSnB3N1Nia3BlbXoxM1NOdw?oc=5",
+      "source": "Voxtrendy",
+      "published": "2026-12-08T00:00:00+00:00",
+      "summary": "Post Malone - Mama (10 Year Anniversary) | MP3 Download Voxtrendy",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
       "title": "SZA Recalls Feeling Luther Vandross’ Presence On Kendrick Lamar Duet",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWURyVFkzVThFUmprV0FBdkcyU2paam5KeWc0UHVIeXB5T2lBU25nd0NGRWFudmRpN202bmV3c3ZZeEZ3YnhtS2ZVaHFuSzdqOUVqanRkVVZsX0RLNnRid3NaRzlJYkM0ZGFYWW9TVWRLQlR5ejhwck9GMlZ4Vy1XM0FZSDdJOTdyQ3BZQWwtXzNnUzNnLUFKRXNWQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBGUzVCRVlxWEVjX3h5NFpGdlFsLUJMdHVnUlpNZWNQTnNvaVpEWWlSeGp0SXVNazNJbV9ZYmxOc24yNnp2dklv?oc=5",
       "source": "AllHipHop",
       "published": "2026-12-07T22:43:47+00:00",
       "summary": "SZA Recalls Feeling Luther Vandross’ Presence On Kendrick Lamar Duet AllHipHop",
@@ -65,13 +286,13 @@
       ]
     },
     {
-      "title": "Taylor Swift stuns in sleek black dress at 'Toy Story 5' Q&A – See photos",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORkh3TGpxN29WSU1EUXA0cDMzRnczOTdNU2UyTk0xdTlWYnQ0YVJielJTMkRVemZqZGlTSjUzWER5TkNncW15MnVqRWY4a2lGQTJlR3RQMnA5M2trWENpVHNOc1ZxcktQYWtvSW5kRlRUVWZHVF9DdzRCeXRva3JuZjNGbUU2X0dURzA2NWZUaDk3X2prRU12QVlfWTF0S2U3VkxWWnR0aGhFOTZrczkzUDRXR3VKV0E2Qk1wTVA2dFhSZEQzelFqdExTN2Vpdw?oc=5",
-      "source": "USA Today",
-      "published": "2026-12-07T22:25:00+00:00",
-      "summary": "Taylor Swift stuns in sleek black dress at 'Toy Story 5' Q&A – See photos USA Today",
+      "title": "Taylor Swift Pregnancy Rumors Go ‘Into Overdrive' as Source Notes ‘No Tour Dates' on Her Calendar: ‘People Are Reading Between the Lines'",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOFozUWtISW9Zc0NWeGdjRkdCOW5MVUVjYW5EelpzMXhXQzEtcTZFczdEQUN6MjlQeXBEcmNaSi15MWIxSF9oQi1jY2JHZ0tnNUswS2lzekhsT1RoTGdRbHRvUTFabDJ6YWowMDZXbThNSFVFWXpnS1N0eFl2bC1XLVB5ckdNejB4?oc=5",
+      "source": "Yahoo Lifestyle Canada",
+      "published": "2026-12-07T22:09:06+00:00",
+      "summary": "Taylor Swift Pregnancy Rumors Go ‘Into Overdrive' as Source Notes ‘No Tour Dates' on Her Calendar: ‘People Are Reading Between the Lines' Yahoo Lifestyle Canada",
       "categories": [
-        "other"
+        "tour"
       ],
       "artists": [
         "Taylor Swift"
@@ -91,11 +312,24 @@
       ]
     },
     {
+      "title": "Thousands reserve tickets for Taylor Swift exhibit coming to Boston’s MFA in April",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeEh1cEYtcVZyemFZR0hvLTFGWVVIX05DWWpQTXJ6NGVIaUpHYjlZX1BsRkRlZUJnVHdnMUdTd2FIYU44SVJzZE5rS29BdXJfbFBZbi1DdWJMa04yYzhrejFoRGQ1c3RNZFYzOEFBMWtFTzNNcF9heGE1R1VkaTNuTWJ5SzBIdlZRY0Q2Vy1GQnFZUUlMbks4Yk1lNExZb3FUWE54OWlZblh1QWpDYTdlcTljZmZwVngzSEhReDJac3phWHozNzhWb3ZnX3BFWEViNktqcjln0gHqAUFVX3lxTE9kOTFyaG01cVA5NFRzS1FNREdEQWszRE9sNjF3WDlmakx3SGU4VFJ3elNjWUctbFNMWGw3TVJRQVRfcGpIbzMzVTAyRnI2VHg5R2lzREd6cWZoQWRQa2ZlNWxvaHdaUHRXZktjcUZlUXVaWTEybFNITjREQXpnaVVXMFZaSDJ5Z096enl2SGdfTXdLSjczREk2QTVVdnp3dlBGTjhLUHZaWDlEbXNpVXJFb1ZJRzNGRzgwcWlmYVdMMVpvd0xlRWs0dHU1Q0ZYemc1UVVaX0xjV3gzUFVZa0w3RDhvMTRvbXhvZw?oc=5",
+      "source": "Boston 25 News",
+      "published": "2026-12-07T21:03:25+00:00",
+      "summary": "Thousands reserve tickets for Taylor Swift exhibit coming to Boston’s MFA in April Boston 25 News",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
       "title": "Queen’s Brian May: Smartphones Take Joy Away from Playing Guitar Live",
-      "link": "https://consequence.net/2026/12/queen-brian-may-smartphones-take-joy-away-playing-guitar-live/",
-      "source": "Consequence",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSDU3UlBSWUFhdnJpV09FYV9RVTRVN3IxZEJwNGppUm5ybzZ0MXg4a3QyUG43VXRwUm9QelM4ZjNUVm9UZ1pzTjZKTUo5Y0NpTHMtVGJuWnM4Q1ZPdUlqbUVIbjRxa2dfd2pfbjhsVElReWpERHFpOUMtTHJpN2p4MEFRUHAyc2VHcWhMandhN3h0YzRrZ2IteTNR?oc=5",
+      "source": "Consequence of Sound",
       "published": "2026-12-07T20:31:54+00:00",
-      "summary": "The guitar legend says smartphones have added pressure for artists to perform perfectly during concerts. Queen’s Brian May: Smartphones Take Joy Away from Playing Guitar Live Spencer Kaufman",
+      "summary": "Queen’s Brian May: Smartphones Take Joy Away from Playing Guitar Live Consequence of Sound",
       "categories": [
         "other"
       ],
@@ -118,10 +352,10 @@
     },
     {
       "title": "Here’s How Taylor Swift, Beyoncé & More Rank on Forbes’ 2026 Most Powerful Women List",
-      "link": "https://www.billboard.com/music/music-news/taylor-swift-beyonce-forbes-2026-most-powerful-women-list-1236397363/",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSEV6YmJZVXdPekZOYzNzSDREVzQ4cXpSZGhZZE8yazd6b2tlZ0htTFJkX2cxbFVkTHBhcXpoTDVlZk5rcnkxNFc4cnB0Y2pJbjJuMEQ0a1dVVVk5U2NmSDU0MUdXb3cwZ1JUT2MtWmdORDNPWWFMSDFzSzM0aEgzWmRUaldnY0pma2U2TW52NzVGMHJ3RTg5aWN0YkNYNVI2a24tQjhnTzU3TGhHc1dBWFZ3?oc=5",
       "source": "Billboard",
-      "published": "2026-12-07T18:41:28+00:00",
-      "summary": "The two stars were both also on the America's Richest Self-Made Women ranking.",
+      "published": "2026-12-07T18:42:19+00:00",
+      "summary": "Here’s How Taylor Swift, Beyoncé & More Rank on Forbes’ 2026 Most Powerful Women List Billboard",
       "categories": [
         "other"
       ],
@@ -247,19 +481,6 @@
       ]
     },
     {
-      "title": "Taylor Swift Receives Golden Globe Nomination for ‘Toy Story 5’ Original Song",
-      "link": "https://www.rollingstone.com/music/music-news/taylor-swift-golden-globe-nomination-toy-story-5-song-1235670830/",
-      "source": "Rolling Stone",
-      "published": "2026-12-07T15:48:07+00:00",
-      "summary": "“I Knew It, I Knew You” will battle it out with original songs from La Bola Negra , Wildwood , The Odyssey , and more",
-      "categories": [
-        "awards_charts"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
       "title": "Taylor Swift has talked about being the target of pregnancy speculation. People are still doing it anyway.",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYVBhanpnMEJobE9YeWZtYWlRaHpRT0x6MDVZTDZCaDVNRVBrejFmbFIzekQtT2FHT2hVZk15dkhYLVUwdUh0blZyYVVKZ1N0R19hQ1VSeGc3Y2Q4cEh6TW5wdjM0dU1GLUFIOElhTkNWaFZYRVd4eWVoNEZkUkVhOE1xTHpSRjdPM2I4Wmt5Q3dZVm1fV0M1TzZBZmN2YzVMTndyZ3N0UFdYblFPbndpb1ROLUUzRUhHcWRGVkswMUdpZDRvcFZ3NUswS3J5aWp6TWhLUk9YRmVJaUhaN255dWxmN2JnTnVreGVWb2xjbFg?oc=5",
       "source": "Yahoo",
@@ -283,6 +504,19 @@
       ],
       "artists": [
         "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Music: News: Breaking Benjamin Announces New Album, Drops First Single | iHeartRadio | The Rod Ryan Show",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR3MyaFRUSzZpYmFjRkVtZEh1RWoyOWNUaVlZZ1k5M3RzX3pmbzBpaFBwblQtbGEwTzBKekNBbzlJeV9LTEEtaTVtZ3VheG01V3hCOW9wWVhHcXMwSDFrVTNaTGhtRk9wYW1zSEMzdlFHbUFrRjdJaVJpZ3RFeC1BNVBySW5wQ0otUlpsbU12VEYwSVpUOVRDUW1KZzZ6THljQzlmTXhKYUMzNGFrd1pzMnNBeTVrRGluREtJS2ZWN1FsUnJPNEI4UDUtTUNtQnBkd0ZYdg?oc=5",
+      "source": "iHeart",
+      "published": "2026-12-07T14:57:14+00:00",
+      "summary": "Music: News: Breaking Benjamin Announces New Album, Drops First Single | iHeartRadio | The Rod Ryan Show iHeart",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Breaking Benjamin"
       ]
     },
     {
@@ -325,6 +559,20 @@
       ]
     },
     {
+      "title": "Amelia's Bits & Bytes 12/7: Breaking Benjamin Announce Album, I prevail Cover Alice In Chains, Golden Globes Nominations, 300 Prequel, Roadhouse 2 Sequel, Two Big Tentpoles Rise On Same Day And More Pop Culture News",
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQYjNUeDllU1J6cTVZMXNxUUFIbVltd2pEd2c4UXZBaDgzYlRyVEpCNkxRa3BVWnUxeXBzd0FOMER0X08zUTc5SkxCUFBJODRBbXdrblptT05vdlE5ajloUldNVGFjZGhYNFZHRnI4RUk2ZTl1TVNTamdNYVdOdFhXY3JKNXdFUTJJYVBnSWN2RGJhRVpEU0dtSk9mdkVwQUd2ZUdNMnZ4enhqSEtGbHFRakFQcktUNUMzbTk1Z21tTFZQOXlqWHg4WmdYSkl0aEU3WW5ZUW1RYnB0VVlqNU1mSmpKVTV2UlIxN1NQZTVwSVF1VWxJb3NFdFlabEhMSlBJOHA0dVY2OHpJOVBtRzdKRzBXUGk3dGVYZ2xzOGN5QUlfZldlNkZ1TkozS28ybmVEcnJSejRkQ2Jqdw?oc=5",
+      "source": "98 Rock Baltimore",
+      "published": "2026-12-07T13:44:04+00:00",
+      "summary": "Amelia's Bits & Bytes 12/7: Breaking Benjamin Announce Album, I prevail Cover Alice In Chains, Golden Globes Nominations, 300 Prequel, Roadhouse 2 Sequel, Two Big Tentpoles Rise On Same Day And More Pop Culture News 98 Rock Baltimore",
+      "categories": [
+        "new_release",
+        "awards_charts"
+      ],
+      "artists": [
+        "Breaking Benjamin"
+      ]
+    },
+    {
       "title": "Taylor Swift Lands Golden Globe Nomination for ‘I Knew It, I Knew You’ From ‘Toy Story 5’",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLXpDaTNTUWtfaGN1Z2w4b0VoTlE0blR1bk1VWkVUQTN2MlBOd19ONU1xWW4zaV92RmZrajh5bHpZREFTMkhEZFVPR0tRemNocUdfczZ5dmpqOGtMT1dGWHlPRkpDQUZkMHBPa2g3QW9OUWFIYUlpbkR5dkxkQjVmSERYd0hmQmxjOVFCeUtINTU1c1lzb0oydlN1elJLLUJUcFVMZUwwTWdXcklqNEZncHR1NkhjX204Smc?oc=5",
       "source": "Variety",
@@ -348,19 +596,6 @@
       ],
       "artists": [
         "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Music: News: Breaking Benjamin Announces New Album, Drops First Single",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV1pRbFo1LUNqaVFyTC1neFBkMUhudldVMXJHcEVxV3RhV25mUVU1d2ZEUkJaLXFJX2FZM05YVGJQeU9qOWY2dDVjcjFkN2FMSjFOeTlQR0V1M0dPdjdiQ0Z1Z3VyODFURkN0Um00NVQzOTN4Z1FUUFNJZzFCRkZaSVBWdFhhQUU0N3huWWRta19iR0VYc01aSnJ1bXAyTGozY1lhZkRveS1nSUwzUmM1RW5BY1ROMU93eGswelpleWZWSlpBSi1uY0JCOFFVS2pQUXhRVnUwWULSAbwBQVVfeXFMTTk0NXY3ZXdDS2FzeURpNE5mU1lJNXJ3TjBhNUdjUHctclFVX1J3U0V5MmxhM0FhTEtmeEtDZG9rMXdjYkNoaGpBMV9FcllMamJHdExtYklqUFJnUVZRaUFzODRBNzlUeEZyS1M4VnowLUNmOHV6SWtmU0JtYUdBSFBFX1lJaGc0aEZVckRSZl9QSWlnaHBkbExyQUJ5N2s5WnZLSUdzMHpwdG5GNWRselBmY0N3OUtNcDlmMm8?oc=5",
-      "source": "94.5 The Buzz",
-      "published": "2026-12-07T11:50:00+00:00",
-      "summary": "Music: News: Breaking Benjamin Announces New Album, Drops First Single 94.5 The Buzz",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
       ]
     },
     {
@@ -390,16 +625,16 @@
       ]
     },
     {
-      "title": "Freddie Mercury's tiny Tiffany moustache comb, estimated at just £400–600, sells for £152,400 at Sotheby'",
-      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOdDRLa0VyenZyYzNCTkhMTDVyU2plSHlaUGsyUTk5dl9VSlhuSEExX2E0aFVqOVJOYnFKdGVhZ3J4YmJoNUVBNFRqT0dQMWctR2dNNTFrYTBvZ1cyM1cydlZIazVtbERhZHN6Z29FVzNtZG1pOExlaWdwcGd0OTJ2ZHRBQ2FMZnlIcjJsTW1IQmFnSnI2ZXEwTTk2TjA2VjV3VlRUSGU1U2tmd0pYYmU0dmVYVWVWdzJiQ2NRRHRNRF96Q2Z2ZXYxNFRPRkRkQktESzliWUhBMko1aTc3Y09KbjB0dXRoMVhLM09ZcXRfb1lTRVlocElHd2c5dXpvczdydTVROHZHVkpGRnhxMEdkSXBvTDZPRlhLTVNmMEZ6NHY2UWR0RHZoQ2xhRzZXX0QxUGR4Vl9EUDVBQlRhOFF3UHBLdGozRU54MHhsNUZSN1hTbXVuWFAxSkN2S1pHNnAzYVFQM9IB6gJBVV95cUxObWJfZUpZbExCOXFvdVJOOEo2cmNxTlFZQXpORlVMVTA3d0c5b2c2S3M0MFdVQmVrNzA0Mzd0cUlzY2pJTHVKeXppeGw3TVZRS1JUZ2JTT256cW4tRzNza0RUZU5iYzM5WV8tSExQVVZGcl9aYU4tbUpxanNDWFR2SG54UV82OXl3UmlBYUpaaEFKY0VBdzA2NEY2akthSXdyMFVjLUk5OFdXZVpJSTdaTklNbHJNZkJ1czFMV0h0WEtXSmd2cXQwMUtlcl9ITGNDTkhXckhQSTV2bGloakN3TjVHbmxqdWZWMzZZM2JwYUlKbm5XZmlpWFR4VXN0d1FNNDlZaGc0bDI5Y0hScWVEaE5PWkVQTmJNTlJ0a3JMd1o1MGN1RDF3bm44M2dESlRLUlQzN0liVDUwZFByT0xSRGs5ZGtqWWQ3OXVxeURlTThQOG9GSEltQm9ia1gzcXRrYzVrbFpRNXAwdw?oc=5",
-      "source": "The Times of India",
-      "published": "2026-12-07T03:50:00+00:00",
-      "summary": "Freddie Mercury's tiny Tiffany moustache comb, estimated at just £400–600, sells for £152,400 at Sotheby' The Times of India",
+      "title": "Kendrick Lamar",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvbk9sYWhkU0hlalMyQzE4bTMyNlNLMkl1SHdpNmVudEVwQWN0OXk0aXFjS2VUU1NGMktMT3NyWkJJUEYzZTNqTldiaUhxLVN2LVZaU0JLVDJqRDhjUGh0Vw?oc=5",
+      "source": "Britannica",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "Kendrick Lamar Britannica",
       "categories": [
         "other"
       ],
       "artists": [
-        "Queen"
+        "Kendrick Lamar"
       ]
     },
     {
@@ -429,19 +664,6 @@
       ]
     },
     {
-      "title": "Post Malone - Mama (10 Year Anniversary) | MP3 Download",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uc0YwekRIWUR2TWE4RlloLThJVUxHZERZZGtVcXVFVTZxS1lIcHZTV2txYUw3ODdPU0pBZWpPRUpCQUt4aW9mUUVwMnRSRFd6cDlrTExqSXhQUGNwbEhGS2djZVVXU1FhT3gxNGdRSnB3N1Nia3BlbXoxM1NOdw?oc=5",
-      "source": "Voxtrendy",
-      "published": "2026-12-07T00:00:00+00:00",
-      "summary": "Post Malone - Mama (10 Year Anniversary) | MP3 Download Voxtrendy",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
       "title": "Drake Faces Skeptical Judges As He Attempts To Revive Lawsuit Over Kendrick Lamar’s ‘Not Like Us’",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYzRLekRlRlRocDVadUQzeDV1OFVZNXRjMmhNdUdRSXA4ODBHM0F0VkJXeEtBUEE1XzQ4VC1rQXllX21LMXg2MUR6YkUtLWR3U0NlQkgxZGJib3Y3MnJUU3RuekhpcVZtTEtpNWVUcEVRZ1hYY0ZmeVZHSks4TzhsTnRQdlNvUDY3Q3dCNEZKREJMZHpaRjZvUEF1TFloZzRpM2xOMHR5bEhrbUNtaEJuT3lOX3VsYVo5UlhUZWk4LUZHT1lHUEpOUm5yRnpKR0E?oc=5",
       "source": "theJasmineBRAND",
@@ -452,6 +674,19 @@
       ],
       "artists": [
         "Kendrick Lamar"
+      ]
+    },
+    {
+      "title": "Self-proclaimed ‘Toy Story kid’ Taylor Swift reveals the Jessie scene that inspired ‘I Knew It, I Knew You’",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa05iczlEVXpBaGV4ejBfV0hpMWo5RTZ0T3hNSHdWemJUejVaTmFEc08wcTJQM0JpSkVmelduY2VpeWdDTTBYSWtFWFpZWm0xbUFUbExOVVhRLW96YTEzdUFKUVkwMzRGbnR4ajdFUl9TTmVkcVNmdDJZcWx6ejJPamFGcGY0aWJ5d2RVS2h2RU52NFM5WVh6Z2Zn?oc=5",
+      "source": "Gold Derby",
+      "published": "2026-12-06T23:17:25+00:00",
+      "summary": "Self-proclaimed ‘Toy Story kid’ Taylor Swift reveals the Jessie scene that inspired ‘I Knew It, I Knew You’ Gold Derby",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
       ]
     },
     {
@@ -481,11 +716,24 @@
       ]
     },
     {
-      "title": "The moment that inspired Taylor Swift’s Toy Story 5 song",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMzBHZ3UtS0Q4Q3dlald6Q21mZnhpbWhvZlgwajZiR1dmWnVKNno5T1NaUlVQRGlqaGw0ME4zaHdKa0ZRSGxlcEllbUVzSWpOTmUyX2hYMXVrTHY1eVFVUHlabFpwS2xYWVowM1dYQjQ0QXlPX3FMMTkzRXJkOXR6NV81ZnZKTm93QTRRWHRLVVdVNGVRQlpEdVBvLWg4ZHpyVk4zaXppUF95dw?oc=5",
-      "source": "NBC News",
-      "published": "2026-12-06T22:13:09+00:00",
-      "summary": "The moment that inspired Taylor Swift’s Toy Story 5 song NBC News",
+      "title": "Taylor Swift Trades “Toy Story” Yellows for Sleek Black Ruffles With This Softly-Sculpted Dress",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ2hMTVV5UTJlX3VpZV9sUVk5YmpKM1E4Qks4VU45Y0dmUHljUTR0R0FJTEtKdjliczBROFBxeVJELUt1ekhldTh3bkl2UFREdkJSdkJocElRT2NCX3Rnel9lZjhnblVERmNUclFieHNOSkZEUERQczZ2Q2hlNXYzbHI1TTF0THBONXBPSGZKUVVZR1g5SjVxaURYMlBHMHJIZ0hzV3VndGo0dkNHOTFZV0dXc3h0Y090aEZUb0lNRDN3M1BBZml1THRHdkhPbGIyYXZrREtqdkVtOXdNVVE?oc=5",
+      "source": "Harper's BAZAAR",
+      "published": "2026-12-06T22:22:00+00:00",
+      "summary": "Taylor Swift Trades “Toy Story” Yellows for Sleek Black Ruffles With This Softly-Sculpted Dress Harper's BAZAAR",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift Trades Her Baggy Sweater for Sleek Black ALAÏA Dress at Surprise Toy Story Appearance",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVmpla1VFdlRmQkpqNmh3TWdrZEdXbF81amxEaktSeVRjLVZFTW5aY1g0ampZaXZkMmRSSWhZRVpiZ3FRUEItNi1yN2dOelhsODQ2QWlBMlBXckFzVW5sYW50dkNBbWUxV3ZwQ01fb2RtRm4yVFRicmE1a3p0WFBNNkNMWUszbHVwOXc?oc=5",
+      "source": "People.com",
+      "published": "2026-12-06T21:28:53+00:00",
+      "summary": "Taylor Swift Trades Her Baggy Sweater for Sleek Black ALAÏA Dress at Surprise Toy Story Appearance People.com",
       "categories": [
         "other"
       ],
@@ -533,19 +781,6 @@
       ]
     },
     {
-      "title": "Taylor Swift, Travis Kelce are married: See their relationship timeline",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbGdTeDRLQmJmV2p1VUtjcEpGaTVXN0xVNHpleFZpWWNzU3hPR0N0Skk1a0h3MDdKaVdYOWFZWXJaY2ZnRUdXd25TLUx3VV9VRXp4dEZGcVhJOEVZbEJkdGRNX1plcEdYUUxwS0VDLXowM1h4TE1oWHljQ0t2Y1dBUDUzcU9DYWJaNGFnOE1iaWswZXZsS0ZUa2ZaMHFITWfSAaQBQVVfeXFMT1lKSzZXU2NxdTlKcmdHZWxwWnRmNElIb3JsMy1fZlIwTmNkUTV1RWMtTTh0VDBNTHQ4NmpHM09INXhQbmMxVDV5S29JdGROYzdiS3J6YnJaX1JNWGJUT0tpLXFkU2JjbzBhdjVjVmdqVjRrbXAyX0s5MXdUbWczdVhvbnhWVF9pS2VnMTBEM1pGT210dTdlaGF2ZDAxa2ZxUjlURE0?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-06T15:53:16+00:00",
-      "summary": "Taylor Swift, Travis Kelce are married: See their relationship timeline ABC News - Breaking News, Latest News and Videos",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
       "title": "Brian May says smartphones have changed the way he plays live: “It takes away from my freedom”",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV2cwNFNrTWNpVmhLZ2Y3endxbjNiLUpBMVE5MHk2elh4X296X3dPbUZFZzh1V1hWNHpfbEdIY3dvQS0zQTZQdkRKZnh0alNhNU1TanR0U3ZUWWFEbzViZFJ5cE5vMU9nWkhpeS0tZFBGTll0U1JmWjRCZVUyQVI5bWI5TXJ1dU1FODFaa2pha2NzSFYybmt5TmJYTU5QNF9MOUhkSUxGWDVPbXUtLWdzbTBVSzBDNjEtM1kxTjZpSV9STVRETVdFRDUtcw?oc=5",
       "source": "Guitar Player",
@@ -556,6 +791,32 @@
       ],
       "artists": [
         "Queen"
+      ]
+    },
+    {
+      "title": "Taylor Swift, Travis Kelce are married: See their relationship timeline",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbGdTeDRLQmJmV2p1VUtjcEpGaTVXN0xVNHpleFZpWWNzU3hPR0N0Skk1a0h3MDdKaVdYOWFZWXJaY2ZnRUdXd25TLUx3VV9VRXp4dEZGcVhJOEVZbEJkdGRNX1plcEdYUUxwS0VDLXowM1h4TE1oWHljQ0t2Y1dBUDUzcU9DYWJaNGFnOE1iaWswZXZsS0ZUa2ZaMHFITWfSAaQBQVVfeXFMT1lKSzZXU2NxdTlKcmdHZWxwWnRmNElIb3JsMy1fZlIwTmNkUTV1RWMtTTh0VDBNTHQ4NmpHM09INXhQbmMxVDV5S29JdGROYzdiS3J6YnJaX1JNWGJUT0tpLXFkU2JjbzBhdjVjVmdqVjRrbXAyX0s5MXdUbWczdVhvbnhWVF9pS2VnMTBEM1pGT210dTdlaGF2ZDAxa2ZxUjlURE0?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-06T09:15:35+00:00",
+      "summary": "Taylor Swift, Travis Kelce are married: See their relationship timeline ABC News - Breaking News, Latest News and Videos",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Post Malone curates WWE 2K24 soundtrack, to join playable roster",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS3kySkQwclp0OFQ3TzNKR0xtZnlwMW5sTTRzTGlzb3M3NzRBWkdncFM2SjlqZk1LZS1Nek5VNzZGbVA4aUVNeTAtdURMM3Bac3hRWjZpbmFLRnh3LVd1OUhOcUhPYkVBMWp4MG9vdWcxVHVhY2ZMNFJLYlNjV0FWRHJR?oc=5",
+      "source": "WWE",
+      "published": "2026-12-06T08:00:00+00:00",
+      "summary": "Post Malone curates WWE 2K24 soundtrack, to join playable roster WWE",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
       ]
     },
     {
@@ -647,19 +908,6 @@
       ],
       "artists": [
         "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Taylor Swift performs at CMAs for 1st time in 13 years",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdHRDVUpPMG9hUVBZNHh4LW5SWjE0SDdoRlo0LXBUTVAxWUg2a2dnSTZkVnRiY2M2Q3ZxaS1PNjR0bFpjYU9JTGQwVHoxRk5SNjh0aVZLejE4Q08zZGREVHVyeXlJQjVHaC1zZDV1V2NlTU1SMTJwWFVJNmxIWTFZVkk1WTRJSmsyUVFGVlc1Y0VuYUVlYTV4TEktVl_SAaIBQVVfeXFMTTF3NzEyMGZXUmNlbm8ycEhLdWJoRXB6aUk2VWlDc3BtVzdEMHh3UTRiQ2tWV29QVHJNbmZtSFBySlNuQ25TZENSdWszaEZ4aGZPa3I4aDBpUU4zS1FXRVVfQTRqaTZNREE3S1lEa1JFcGhDYXdpTkFnSWp2WjZUM3lMeUhLSG13RDQzT28zQ2wyRUxmZWx0NzZUbUtTX2dnRWJn?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-05T21:39:54+00:00",
-      "summary": "Taylor Swift performs at CMAs for 1st time in 13 years ABC News - Breaking News, Latest News and Videos",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
       ]
     },
     {
@@ -780,19 +1028,6 @@
       ]
     },
     {
-      "title": "Peter Freestone, the friend and former personal assistant of Freddie Mercury, has written the lyrics to a charity tribute song about the rock legend. More here: https://bbc.in/3W4aBjy",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU09iVUE2Q2IwNWhsM3ZHNkhNMDdXd2xwSjRlbmpEY1ZQVkRaVzU4S0Z6Nm9mclRMazBnNWk2Nm14VWdGVTVBUUNTUUtiZXh6azUtcVhyUXZxWHNWTFRBQU1FMEtjREVwWGd0M3hMVDhkOGxLVnNfLUpreFZweEV3RE50S2lLWDhkTFFYejBMMnpFcVRCSGVfcEFuMU9uWWV1M3lVTUZ1NHkzTFF0VlBHaktsUnBST3cwd3NNOW5uZy1LVklVTFhTM1lYMHVvaHo3bk9fT1p3?oc=5",
-      "source": "Facebook",
-      "published": "2026-12-05T16:01:36+00:00",
-      "summary": "Peter Freestone, the friend and former personal assistant of Freddie Mercury, has written the lyrics to a charity tribute song about the rock legend. More here: https://bbc.in/3W4aBjy Facebook",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
       "title": "Credit: SnoopDoggTV, Kendrick Lamar, Teriyaki Boyz - Topic 🎥We respect copyright and promptly comply with valid takedown requests. This content is edited and transformed with commentary, storytelling, and creative additions to",
       "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPNWZodXE0NEVxNW9DVHlRSm9kZ0k1MEcza1NxU2xIOW40bEhUZWdINWZnRmdFNUxMYWlfQl9YN3hEQjhFamNzUTBoY1ZEUlZwa25rTWxVQmxKVmwyRy1NWVpHZ0FIWGNyM3VyUXRjQmFsZ2RCOFZUUjVrQ3BVQ2tMOERFbW9pSEhsQ3VLWXB1WXpPRnZNV3NvSVZ1RFNJMktHckIwejN2dF9hOHk1VERqQmlJOFVyY0gyaldCWXA5SkxYSm9fbmZMbHNodHpxUjdSd3BNekhLYWdaVF9FbWFQaURYa3p0M2FCajF5aXFmNVpZZTFXendWamdWWWVCczU1ZE53b0plWXFWcXNveW9zYkJSUVBkUXZtczdBUnhNalJvVnhTX1N2bEk0X05Oc2Jrd19WZTZXaVRvcmpCNFJqMVJzR25EVFN2UkxTTXBkRi1OYVZ3WWt2MlFPb1ZNeGdHYUdOeUEyMVpyWFNyZTJOUlFhSXNyeFhUTGoyQnVMOUVZb3JSRWJRRkJtb2doUG1pZG1kaDRRcw?oc=5",
       "source": "NewsBreak: Local News & Alerts",
@@ -897,6 +1132,19 @@
       ]
     },
     {
+      "title": "Post Malone Debuts New Song During FIFA World Cup 2026 Final Closing Ceremony",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNEVLc2NJRklyUk1sZlRPcm1yX3AzU0JGNkRkZksxUkthZW51YTlEcENfd2pPeHQ1LTdoeHhhY0x0TGV6X3duWEpvckxZYXRWZ2hkYl9URXVsMUdOeTYzRUVzQ0g2Xzk0OXhOamlkR0psUHVIdWZZV3ZodVRyRHE4RWlSOTI3aHN1YUJJV1lzUXhkZmJjN2FkNS1sWER1UmJ5TG5pZmxvVWN5bDTSAasBQVVfeXFMUDRFS3NjSUZJclJNbGZUT3Jtcl9wM1NCRjZEZGZLMVJLYWVudWE5RHBDX3dqT3h0NS03aHh4YWNMdExlel93blhKb3JMWWF0VmdoZGJfVEV1bDFHTnk2M0VFc0NINl85NDl4TmppZEdKbFB1SHVmWVd2aHVUckRxOEVpUjkyN2hzdWFCSVdZc1F4ZGZiYzdhZDUtbFhEdVJieUxuaWZsb1VjeWw0?oc=5",
+      "source": "Time Bulletin",
+      "published": "2026-12-05T11:27:12+00:00",
+      "summary": "Post Malone Debuts New Song During FIFA World Cup 2026 Final Closing Ceremony Time Bulletin",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
       "title": "Drake appeals to revive defamation suit against Kendrick Lamar",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSHdVX0NNeTliWU0xUThwNlF6bndGSThOM05MODBick14UHNOcTlzUjZPUEYzVWZzb0oxS0hGNmRVZ2lCZjR1UXVDNUJEbjNPak9GbVBocDdKODBzZUdYcm5Gb1FTR2NzUlRZWFdHZ2tZcDk3WWRlbF91UmJlc2oyc3BjR01rMi1WZXF5cFhRWG9pYzRFenpORWljTnBPLW9ZTnhvTmpGbmVjLUk?oc=5",
       "source": "NewsBytes",
@@ -907,19 +1155,6 @@
       ],
       "artists": [
         "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "‘Insulting’ – Travis Kelce told his reputation has been hurt by marrying Taylor Swift",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONjhIcDBNakhoWWdYNHNIZnlKNk1EbXhnMmVFaThYUkFlYmx1cUdNaktycV9mTUFwNHpMQTRaeVdrVHRVZGs3c2lUNi1uSjZYUHMyTWp4VVJjazJtLUNWM19BejhUM2dDaks0R1FLYVp3UE9Yd3VYUUh3WVBkRGQ2V2prTjF0TlBjVGcyN3cxQUlxVkNBOHc?oc=5",
-      "source": "Yahoo Sports",
-      "published": "2026-12-05T10:35:00+00:00",
-      "summary": "‘Insulting’ – Travis Kelce told his reputation has been hurt by marrying Taylor Swift Yahoo Sports",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
       ]
     },
     {
@@ -949,29 +1184,29 @@
       ]
     },
     {
-      "title": "The guitarist Brian May considered the best of the 1970s",
+      "title": "Gracie Abrams Credits Taylor Swift for ‘Surprise Song’ Idea",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdEZ0NEE5T3FnYkY5aUlxYlp4U2FVcEVaaW42dzJSMkZBT2xkYnBMOUhubEM1QVg0aU9aamNJQlN4YW5fRndiZVZsQ2NiTWdsUkF1YklxTmVZZWlSWmtKYWY5dUplVjR0S18wQWM3aDFza1p6U0lvMTItMDgtNXRycTNpZTNsdGt2cWZhWjQ3TERFcWwyTVRVeXpRSmdfa2ZrNVlJY0h5XzVxYktQVnc?oc=5",
+      "source": "Billboard",
+      "published": "2026-12-05T06:31:52+00:00",
+      "summary": "Gracie Abrams Credits Taylor Swift for ‘Surprise Song’ Idea Billboard",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Brian May thinks Rory Gallagher is the greatest guitarist of all time. So why wasn’t he more successful?",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0JUeHoyRlN3ZUgtd05vaUNQQVA0UEpWMTdsM1Y0SWhfM041b3RUVW9FWEpHdnZQSDE2NFV1UUZZQjR3UVNBM2N6TURZRlZLc2VkQldFT2lnSlQ5WFpaRzlWbmZlejV2R1R3eFR4SU1naGZDYkNOZHhZdXR4bVNxOG0xXy1jRWRDNU12elJPZG15NGQ0THZFVnNVM0RzX0drTzZSYXRwYXZUMDA3bGtXZkxRaVNVSDJMeUlOUlE2c2VsVFNRTklJZzEwaw?oc=5",
       "source": "Far Out Magazine",
       "published": "2026-12-05T06:30:00+00:00",
-      "summary": "The guitarist Brian May considered the best of the 1970s Far Out Magazine",
+      "summary": "Brian May thinks Rory Gallagher is the greatest guitarist of all time. So why wasn’t he more successful? Far Out Magazine",
       "categories": [
         "other"
       ],
       "artists": [
         "Queen"
-      ]
-    },
-    {
-      "title": "Post Malone Shelves Asia and Australia Tour Months After Cutting U.S. Stadium Dates",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVDM3YktqS1NtS2ZUWDg4NjdZZWU1dWdIMmZVc3BwaGU4MEloNUhpeW1qM1BMdkduemtyeGsxaVlZUUlJOXdhclNQME51M1NveS0ycU5fajdVRG5KMU82QU9fRW1EeTk5cV9xdFlKVkhNYTgwdFNKVjJyRWpsdFBSc01PMA?oc=5",
-      "source": "TicketNews",
-      "published": "2026-12-05T05:19:52+00:00",
-      "summary": "Post Malone Shelves Asia and Australia Tour Months After Cutting U.S. Stadium Dates TicketNews",
-      "categories": [
-        "tour"
-      ],
-      "artists": [
-        "Post Malone"
       ]
     },
     {
@@ -1001,19 +1236,6 @@
       ]
     },
     {
-      "title": "Taylor Swift Trades Her Baggy Sweater for Sleek Black ALAÏA Dress at Surprise Toy Story Appearance",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVmpla1VFdlRmQkpqNmh3TWdrZEdXbF81amxEaktSeVRjLVZFTW5aY1g0ampZaXZkMmRSSWhZRVpiZ3FRUEItNi1yN2dOelhsODQ2QWlBMlBXckFzVW5sYW50dkNBbWUxV3ZwQ01fb2RtRm4yVFRicmE1a3p0WFBNNkNMWUszbHVwOXc?oc=5",
-      "source": "People.com",
-      "published": "2026-12-05T02:00:58+00:00",
-      "summary": "Taylor Swift Trades Her Baggy Sweater for Sleek Black ALAÏA Dress at Surprise Toy Story Appearance People.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
       "title": "Post Malone, HARDY Set to Headline Salute 250 Concert in Columbus",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYlVHRUpHNDkxckhnSExCZzkyXzAxUzhqZ3hkVUxEN1daWFMtUVE2QkxZeU5Nc21VTDNCV3ZZT1dLWDB2VUNZeTRjdHE0eWRZSFJjbGVqVGRqRW9JM1RDRnVkTjQ1MGd5Ry1yNGcwUnFsZFVhOERWN21rY0hTSW5QUkd0TWRDLW1N?oc=5",
       "source": "TicketNews",
@@ -1027,11 +1249,11 @@
       ]
     },
     {
-      "title": "Taylor Swift pregnancy odds: The internet is betting on a bump",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDh0Z2puQkpjX2tGRGRaWENwalZtbWNJZmtUQ0h5M2RSZHlfWjdRbXFPNUVDRHQ3Sm4wNzhOZmRpUHdWLWVUaGdkamthZS0ySUpXMDRlUThWUTZINFZJT0JEVk1GbENHU0NxOHFFM1BmVTFCUkJZWUpOQjBHWkZxR2tNbGg2WlRpS1Nxa2VRcnNZeFk?oc=5",
-      "source": "Fox News",
-      "published": "2026-12-05T00:07:10+00:00",
-      "summary": "Taylor Swift pregnancy odds: The internet is betting on a bump Fox News",
+      "title": "Taylor Swift Makes Her Triumphant Return To The Written Word",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WbkFHVFVLNmJwRVA5Ti1tRGtuWGtDVkxLcllxTlc4Mjd1bmhaLTlMMTVDZmViUzhlVkRfcDk5eXNtbVRsUUc4WnViT0plcG80NFlXcjZkSVpWdmtLSEVCMUEwRW5UM1lseU8tVXRUcHlNOVNfNkoxdg?oc=5",
+      "source": "Hung Up | Hunter Harris",
+      "published": "2026-12-05T00:14:30+00:00",
+      "summary": "Taylor Swift Makes Her Triumphant Return To The Written Word Hung Up | Hunter Harris",
       "categories": [
         "other"
       ],
@@ -1144,29 +1366,29 @@
       ]
     },
     {
+      "title": "The Post Malone X H-D Apparel Collection",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jTDlwWFFXRE5obl9ITEZOdTdBTC1aa0hpc3hybGprSV9vamotaG5JR1lDRkRyQjA4NGdVV2ZCc3BHOXlEZ3hFRW9rTk93dHpiYVpxZzN0cDhaajJkQXVOSEQyZXdESnBEMFJFSlhUNXRMQm56a1hpZG5n?oc=5",
+      "source": "webBikeWorld",
+      "published": "2026-12-04T19:50:45+00:00",
+      "summary": "The Post Malone X H-D Apparel Collection webBikeWorld",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
       "title": "Hear Breaking Benjamin's \"Through the White\" Off 'Endless,' First New Album in 9 Years",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX1M1aEh6dFdSVnY4ZGx0X2tDOG1JSUNWbU5OYUYzOVl4YjRndHlwcjlKVTIweG0wazNhaHBMaFBiTW5qcUt1dVNxbnhtaFBUd3RZME1PcWp2UENUYlpZNW5RdGRONGNKME9NSGNPNl9wSHM4LUE3WkNTZUxfNnhXWVVLeTFFdXhXRGpwb3g4cG9lbUwwMnJCYlVKcm1zdw?oc=5",
       "source": "Metal Injection",
-      "published": "2026-12-04T20:05:59+00:00",
+      "published": "2026-12-04T19:33:33+00:00",
       "summary": "Hear Breaking Benjamin's \"Through the White\" Off 'Endless,' First New Album in 9 Years Metal Injection",
       "categories": [
         "new_release"
       ],
       "artists": [
         "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "Taylor Swift wore $12K earrings with connection to Travis Kelce wedding at Chiefs vs. Rams game",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWGhNTUV2VXB1bHdtczk1Y0hfUkVvVVV2UmVUdXJVU2s4YVd6dzgyZHltNEhqcXdXT2dpNmtFUi1hVmxwY2dLNE9MTGtJLTc0aklfMnFXalBLNzFILXZIQkVPdGNFZFpvdDhQaXJka20yUEVXUEkwWW1QOWN6Q3BiX0xXcjI5T25Mdl92dmRIb0tZOGZfQXo3NUMxdkVpek9TN1JzckdwRG1OSWM0bkNERFhvNmIxUFlqQVhkVFVBbXoxWmhqV2cxZjJ5S0U?oc=5",
-      "source": "Page Six",
-      "published": "2026-12-04T19:56:00+00:00",
-      "summary": "Taylor Swift wore $12K earrings with connection to Travis Kelce wedding at Chiefs vs. Rams game Page Six",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
       ]
     },
     {
@@ -1183,24 +1405,11 @@
       ]
     },
     {
-      "title": "Breaking Benjamin Premiere New Song \"Through The White\"",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbzJyWVBjRjl2N2t1VVRFUjh4MDhUQzdmOXVLY0pZWWYtUFlFMlVvaVQ3Q2ExQ1h6LUJ6U0Y5MVdvb2RLZ1I2eG03U3VtekZwUmh6QWV6enNGZ3FSS050bWJJdWpDdmdaTWJlUVZxYXlFY3JJT0VfZy1JUlFwYlNTODFPUnRHeXRvbnk0?oc=5",
-      "source": "Kill The Music",
-      "published": "2026-12-04T19:04:35+00:00",
-      "summary": "Breaking Benjamin Premiere New Song \"Through The White\" Kill The Music",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
       "title": "Drake faces appellate pushback in bid to revive suit over Kendrick Lamar diss track",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVDZlSUFPSy1iUklzem1BemxlODdEUlV2bXlRMDVYbnpQN1R2Y3R4Q3lyYlZQX1BORzlQSkZkazZjNXhzR0pEVklSY0lLMEh4RHRXWnpQZlNES3FuSkwza0g4MElsajR5LURobnlNa0RWcW9jYXJSYkxqd0xUak40WDFxV3F4V1BEdU9BMUx6RldjZkd0NDJWSE1wQVhpakhRX1RUUEpYV1YzVmJkU2VzTQ?oc=5",
-      "source": "Courthouse News",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMVNfdlRXT0VjclNxZTN2bFBTMW1YSy1pUTgxQk13ZnlTNVNiUVJxaGlnVWVEX2w1Vi0teGI0a3JaODd0M1M1WmU5X2RNSzlLbkh6N1dYc3ZubWZSaDlLNC1nSUFtY2NNSlRXakI4NjRzSkVFQTJDT3VYNTFIWWZ5WDRzYzVUWmF1N1NFR05iWUdaZENjZkFQQm5mWHBVLW5CUm9zTkEyNU9ZYnB2ZUhXeVVjQUZsQQ?oc=5",
+      "source": "Courthouse News Service",
       "published": "2026-12-04T19:00:43+00:00",
-      "summary": "Drake faces appellate pushback in bid to revive suit over Kendrick Lamar diss track Courthouse News",
+      "summary": "Drake faces appellate pushback in bid to revive suit over Kendrick Lamar diss track Courthouse News Service",
       "categories": [
         "other"
       ],
@@ -1210,10 +1419,10 @@
     },
     {
       "title": "Music Drake Kendrick Lamar",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN3FGdlZFV1IyWnQ3QW5RczZXM3lOX0xjeVVSQzJrOXJsZGJLZXF4ZmhNQXNBLXNRSTdBR1NFNFV0REY0YTE4MDZUb2dYNWVvYVNsY2FRUkhsNExObU9SNXhkblFkb19kY0gwOUVyZldlaWhPQnVPQlRkRWh2ZFgtZkpKVHoxeS1IemNtS1pYT0pheElYaGRHU0RBOGEzWUhhUU9teDJ5RlhqdFZfdVJXbQ?oc=5",
-      "source": "The Herald Journal",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbWF2cFRtTDRPbHhoMGZKN0dUZGtaRnROZG5ZcUpCZFRzUjlmN0ZqN2M5LUtMZmtmV2lqTFE3R1VObzA0Wm01Wk5LSVhYRmFFTllKeXdWZmRza0dOQXZFdm8zYWVxN3VnMHl2LU1xZ2hVZ1VfWUpSTGtiMkY3N0YzU1l2LWxPNXp1R1FQeDdGWDhZZzZZVG1pYlh3LXo5enVRTlQxOWwyMjlYbktMYjRRMkFIR3ZEdGQwRlV6akQzdjJ5SE0?oc=5",
+      "source": "Washington Times Herald",
       "published": "2026-12-04T18:35:42+00:00",
-      "summary": "Music Drake Kendrick Lamar The Herald Journal",
+      "summary": "Music Drake Kendrick Lamar Washington Times Herald",
       "categories": [
         "other"
       ],
@@ -1235,16 +1444,16 @@
       ]
     },
     {
-      "title": "FULL SHOW: Drake Heads Back to Court in Appeal Over Kendrick Lamar’s “Not Like Us” + Ava DuVernay & Erica Ford Interview - The Breakfast Club",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmlwSjVZbEZKSkYyeE1RWVFneUxiR3pxalZGUGR0b2tEYW82Ujg2am9HLTlsX3V6YWZjRHAtTXVUVXB6Y2Q3WTVhQ1E5V3l0R3drSEp3dVhlVVpIXzE4eDdYT3owUklwSGFpdkdPMnJCVFNDOERKM041RDZjUzRYTmxkZHRlUC0tZGZmc1l6dHN4RFFBejIxazBDLUdpLTFKMEVPV0tidWk0bm5ZeWc?oc=5",
-      "source": "iHeart",
-      "published": "2026-12-04T18:11:29+00:00",
-      "summary": "FULL SHOW: Drake Heads Back to Court in Appeal Over Kendrick Lamar’s “Not Like Us” + Ava DuVernay & Erica Ford Interview - The Breakfast Club iHeart",
+      "title": "Taylor Swift’s Baggy Sweater Sends Rumor Mill Into Overdrive",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFVkTVJBRXVLX0FISEhKUE84NW8wc1d1SUF4MjA3eXV6SWhTaEdIS25Bb002aUlqRlV0VEFZNFFZeUdVcXlMeWI3NlNsaU05enh4OHZhTnJtclRlSnBxX3ZIdGR5dUVEdkFsVDBkVnN5aDFZVmFXUXRITHVtdXBwRTBZMk1iLUZWdmJNUXJtd1BXRE91?oc=5",
+      "source": "The Daily Beast",
+      "published": "2026-12-04T17:33:17+00:00",
+      "summary": "Taylor Swift’s Baggy Sweater Sends Rumor Mill Into Overdrive The Daily Beast",
       "categories": [
-        "legal_drama"
+        "other"
       ],
       "artists": [
-        "Kendrick Lamar"
+        "Taylor Swift"
       ]
     },
     {
@@ -1548,11 +1757,24 @@
       ]
     },
     {
+      "title": "Taylor Swift Excitedly Cheers as Husband Travis Kelce Nails Play in Chiefs-Rams Game",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVF4TmRoMWxaUENTNTJyUmxwX3dPYnhSdGM2ekJpY0I4N2RhbEpJT1hoTE84Q2VrTHN6UEo0MmR2U1FvZG0xMEpqdUtUWjdqUHpJb1hCYWk2aXVPalBRLXoyenAxQi1ZTXQwblcyR3QyWXozOEl4NVotQlBQY0dwVFcwTjBUdm5LUmhocDNBcnVEY2RUZjh3MWszci11UUlmLWlV?oc=5",
+      "source": "People.com",
+      "published": "2026-12-04T05:19:27+00:00",
+      "summary": "Taylor Swift Excitedly Cheers as Husband Travis Kelce Nails Play in Chiefs-Rams Game People.com",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
       "title": "Taylor Swift celebrates as Chiefs take sole possession of AFC West after edging Rams",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVzZqczlLUUF2b3Q0M2ZHb29yaTRFbzAtNTFpN003WHNxSDRfem0zejV0a3lpOGZDcDQ5WUFEWldDUnpvQUxhNFotVTFLaEtXN1BrZDdsQWFmMFJTQUhoUVVBRGk5ZjhjUU1fM05ha0FYSDdQaGJiblRxTWpGMFZoSw?oc=5",
-      "source": "New York Post",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWWJSZUJGOGp6bC1BNXZXVHdJbThyNUlEem5CSmsyYnVjSExpNUYtRVNhZjd6UHFZQURlbTAwV2VFVndndHpsT3FwUUtHanV2cFJtWVNwZWEtS0dWaEk4VHBOYjlLWEgyc21VRDc4SGZBTXRoRzY2VFNQeUhSd0s5Yl9McVAwR3NsSG5KSWlTekdDUQ?oc=5",
+      "source": "Yahoo Sports",
       "published": "2026-12-04T04:49:00+00:00",
-      "summary": "Taylor Swift celebrates as Chiefs take sole possession of AFC West after edging Rams New York Post",
+      "summary": "Taylor Swift celebrates as Chiefs take sole possession of AFC West after edging Rams Yahoo Sports",
       "categories": [
         "other"
       ],
@@ -1562,10 +1784,23 @@
     },
     {
       "title": "KC store blown away to see Taylor Swift wearing their sweater at Chiefs game",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYmg0ZnhxZUZMTDlqRzE4OHc0Sk5VTlRhd2tWaDVyd0dCeGFmQUI1UmpMNHNDd1dKMUs1ZkdINmg4dF9GbnFraWV4ZTMwbDRjNjJSaHM3dzcteldrZTFkTUNZUWF3OURMTi1ybS16X2p0TUI0ZXJpMzRwS2pVLWpDcVI0YTFGSDVFUWo2S3psNzVVZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYmg0ZnhxZUZMTDlqRzE4OHc0Sk5VTlRhd2tWaDVyd0dCeGFmQUI1UmpMNHNDd1dKMUs1ZkdINmg4dF9GbnFraWV4ZTMwbDRjNjJSaHM3dzcteldrZTFkTUNZUWF3OURMTi1ybS16X2p0TUI0ZXJpMzRwS2pVLWpDcVI0YTFGSDVFUWo2S3psNzVVZ9IBkgFBVV95cUxNTDVMVkpBejJKVS11d0xONnBMbjAtNzZPeDNYRldpTUJnWml5NkdJcEZFTWc5U1FhNTNveFkza1RGZnRsY1VJMkVkcTV4M3Y5MHczRFdmc2dpdEtaR3pULWhaVlVVMmJidUlOU3V6XzhXT014ek9VMTAxdnVzSlc0WGpZem5NTFJhdHoxbEh1NjhWQQ?oc=5",
       "source": "Kansas City Star",
       "published": "2026-12-04T04:05:00+00:00",
       "summary": "KC store blown away to see Taylor Swift wearing their sweater at Chiefs game Kansas City Star",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Who's in Taylor Swift's box at Chiefs-Rams? Superstar makes rare road game appearance",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMlhEUURZZldKS19YanhEVUZLY2xJTWdIOWppU0VqWTdwblRHM1FZYXZVai1VQTgyMEROQkFrTmhyUFpKTWFvcnpVT0NvNXF6QngtY0o1aXg4dGl0c0V6UFp0WDR4aGI4V0tZQVdsbmRxRXh5b3RROTZFdElnMDN0cHhLSVZKOEt4TUZKbTBuSTByNTRteHRJd0VfU1NVV2xpVkV4V3hpbkpnTHZJM1JuUWw4bHphQklYbEJQb0Z5a2h1dE1oQ3c?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-04T03:51:00+00:00",
+      "summary": "Who's in Taylor Swift's box at Chiefs-Rams? Superstar makes rare road game appearance USA Today",
       "categories": [
         "other"
       ],
@@ -1597,6 +1832,19 @@
       ],
       "artists": [
         "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Post Malone to headline New Year's Eve concert following NHL Winter Classic in Utah",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeFFDaWVhVkh4NFRzSXN1X2dXZ1Roek41ZEdxZnRSa2trSlN2ZXR2NnZBRy1lMGNGLVBIQXo0Mm5kSHBpMmZaQlhnU21ZLThIeGxpRDY5dS10SDZLVXR6YjVHbVZrRkdXQS1Vbl8yZVh2endVQXhhNGkyaV9fYVFha2xkSjRGcTNPWDZSTDFZaElaZDF3VTFVNzBlRTZ3UllMSFFEUkY0cFpLWW1tbXJRLVBQRlBNc0c0eGNYUjJ6TFpVR3l5blE?oc=5",
+      "source": "KUTV",
+      "published": "2026-12-04T02:29:51+00:00",
+      "summary": "Post Malone to headline New Year's Eve concert following NHL Winter Classic in Utah KUTV",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
       ]
     },
     {
@@ -1649,19 +1897,6 @@
       ],
       "artists": [
         "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Post Malone to headline New Year's Eve concert following NHL Winter Classic in Utah",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQTJJeldIaGJYSEx2T0NFSk1WbWcta0wtUXk2Zzh5a3I1MXpZaWZUS1VxbjNlbVViemJqVDZ0Q2RUUm5Kc3lQTzNqSmwzbC1sTGJDdVJuSThUWkRSZmdHd3E4a3F0Y1pMckN1dGdubjVmV0cxNlAzeXYyMjJHelJ2dG1jeTRweDVhRXpDUEFLbHlpZ0ZJQ3RzY2hqZG1zeWM4aFlBY3I2SG0tWWI3Y2VEZTI1SWJjMUtUX0ZqcEJzUUhYRG9mR1piaHJxQy1OSnFVUzV0RUFEU3RPT0x0c2RCYUNzLXlMaHBx?oc=5",
-      "source": "KUTV",
-      "published": "2026-12-03T22:58:12+00:00",
-      "summary": "Post Malone to headline New Year's Eve concert following NHL Winter Classic in Utah KUTV",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
       ]
     },
     {
@@ -1744,15 +1979,28 @@
     },
     {
       "title": "Post Malone Fans Are Decoding His Latest Teaser, and December 22 Could Be the Big Day",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX3IzYUxNUUtmN1c5ckhjNWpEeHZubzQ0eGhKc0RydXdncHp4eGZsb0ZnNUQ4OE5CSndTdldBNEpQU3h5UHZ0cTU4Y282U0l2SXVYRHhiZVkyZGdxZjU5Z01uYmItTW1ZdEJyeE0zcDcwdnpKNDZNSkN0QUNTUnpKTFJES0tZREwtLVpwemg5WmZHN0FBTk9mdDR1ZWVQMzVHd1psajNuWFNsTWt4TFY2TjBxUldUZw?oc=5",
-      "source": "92.5 XTU",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVGdKZDNpX0U0c2hvdWxBZTRabjZLTFA5cDBNdUx6c19vNUhLNlRTRjd5bGE1bU42U2lNVFFGQ0JtUDE5QjY2RGN3QjZZU0Y4STNXV1RwaEVGenBOeUQ3RE5iRndlZ0s2TE1WTklHNGhCUndldUdvUktlblJCWVpvYXk1THFLNnFOam02NV9wV183T1JqakFFNGtraktwY1VGcFFiSUVpQ09fYVktNTVwYUx5LTVpWXpGOGtwQWZxOE9zX0E?oc=5",
+      "source": "Backstage Country",
       "published": "2026-12-03T18:38:45+00:00",
-      "summary": "Post Malone Fans Are Decoding His Latest Teaser, and December 22 Could Be the Big Day 92.5 XTU",
+      "summary": "Post Malone Fans Are Decoding His Latest Teaser, and December 22 Could Be the Big Day Backstage Country",
       "categories": [
         "other"
       ],
       "artists": [
         "Post Malone"
+      ]
+    },
+    {
+      "title": "Gracie Abrams Credits Taylor Swift With 'Surprise Song' Idea at 'Look at My Life' Tour Opener",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ItLUpKRUNTYTcyV01CdEsyYnBxU1V3czZocXZoQ0I3VTVGeFBJVUJnTTE4N0pEeEFNbFZWMFYxc3dkeFRkUmxud1kxeTVZNzBIVGNlWWhqVUk3OVdPQk12OTJuX05QMHNmQXNNUUFaYWZRUHRDcTZLT3dVbnZVLWZaeTh6OVhBS1A1RzA2TEVuZlFLV0R4a1pXSnliRVdpcHpFUTZrbThhMFN3bTBV?oc=5",
+      "source": "Rolling Stone",
+      "published": "2026-12-03T18:29:03+00:00",
+      "summary": "Gracie Abrams Credits Taylor Swift With 'Surprise Song' Idea at 'Look at My Life' Tour Opener Rolling Stone",
+      "categories": [
+        "tour"
+      ],
+      "artists": [
+        "Taylor Swift"
       ]
     },
     {
@@ -1795,19 +2043,6 @@
       ]
     },
     {
-      "title": "Skin deep: 'Bohemian Rhapsody' skims the surface of Freddie Mercury's career",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMW00d0dOeE5PZGVYSWN1Y2pKMVZKeVhGVWI5V2lTNTdzREEtUXFxZnZNMFZLT0lEZlV2LThXSE52ZGNIc3U2Y0VrWGNjbHF4OHVMWmxnSWQ2Z0JOa1hCZ0EwZ1pVUUdyeXNEeUU0RnhabV8xYzk4MHUzdDVTMFdMVkFPay1zbVUxVHN3R0MyVW1MdWZJU25sWGpwejkzaGVoNFE4eWdWYVhPRlY4VDdzdEs0Q1FxbXZlUFRPWkFQaFZFcVg0bU0tSjV1Ym1CcFBQ?oc=5",
-      "source": "WOAI",
-      "published": "2026-12-03T13:28:55+00:00",
-      "summary": "Skin deep: 'Bohemian Rhapsody' skims the surface of Freddie Mercury's career WOAI",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
       "title": "Sacha Baron Cohen lost Freddie Mercury role as he didn't take it \"seriously enough\"",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTmRZSVZtV0d0Z2l6aUtTYnYxeTNXT2syZUJsMlZWdUxwaHhRWFhvbnEtQmpBelpGMkx4VlM4VTVkRnNoZjMwYmtvYV9WRGhMRld3VGdLUk1BYmZUQzhrV0x0NUZwQXpoU2pvdHZRVWxmTF9sNXlnWnpYZzFSQUxKZ1Y4R0UzRE5LRHVfWWxRVVBFQUthNHBhRTVId0tlWFlvVnlESVNnNm9hZzg4bFdFbzZHcVZSblFnWTRQQnRQbkVwYmZwUG1SOXU5UQ?oc=5",
       "source": "Entertainment.ie",
@@ -1834,16 +2069,16 @@
       ]
     },
     {
-      "title": "Kendrick Lamar won a Pulitzer for 'DAMN.' and fans are shook",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92ZkNTU1pqN283ajMtRWVaYUY4NS10b1REQUZDU08wWFFBMWdoc3p0TEw1WmhZdlQ4aF8zczJ1UUxBT1pfa1E2SHdTanFOQmNESE9ydV93TW9tTmRtalpZQWtURjZmNndWQ2FXM0VKQlFlWXRidG5B?oc=5",
-      "source": "Mashable",
-      "published": "2026-12-03T10:00:00+00:00",
-      "summary": "Kendrick Lamar won a Pulitzer for 'DAMN.' and fans are shook Mashable",
+      "title": "Greta Gerwig References ‘The Screwtape Letters’ in Taylor Swift Tribute",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZGNtbnpGQXIxNFduWHBtTmdGVV9YMk9QY0UtZ043N013RmdyUFJsSDR2eWF5ZjNQaURTN1BzOVBNSkRkcXBQRjlYd0dNWmRkUEVuQi1Tc2pITFBDaW5CQkUtQWQ3MlBFMUxmZEV0RmpBZlRHNjBDMFFvOUJOZXB4R0J4bUZHTWZ6YzRvYVZTWFdtN1JUTnBBNlFoZktRR3dUOWUtaWs3QQ?oc=5",
+      "source": "NarniaWeb",
+      "published": "2026-12-03T02:51:17+00:00",
+      "summary": "Greta Gerwig References ‘The Screwtape Letters’ in Taylor Swift Tribute NarniaWeb",
       "categories": [
         "other"
       ],
       "artists": [
-        "Kendrick Lamar"
+        "Taylor Swift"
       ]
     },
     {
@@ -2146,11 +2381,11 @@
       ]
     },
     {
-      "title": "Taylor Swift Shows Off Her Wedding Rings in a Bejeweled Minidress in L.A.",
+      "title": "Taylor Swift Shows Off Her Wedding Rings in a Bejeweled Minidress at a Women in Entertainment Event in L.A.",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb0NpMXZLbXVOSEFhUXo1b2Z4YldrSnotcndua01VeEpROXF0SGV1QXpIUnJxYzNiaFNjdDBRWEhVSEpXMjhJX3NxclpRc1QzR0J0aTNxcjJpS0luRzJ0MThxUnlWTkdNRGFVTjFOaTVvOENTcndlX0dTNDljTmE2TldhdElRQ1JKaVFUVlp1c1hkdEZLbVJaemlVcEx2VjdPNWJyRmd2T2JIOU0?oc=5",
       "source": "ELLE",
       "published": "2026-12-02T19:22:00+00:00",
-      "summary": "Taylor Swift Shows Off Her Wedding Rings in a Bejeweled Minidress in L.A. ELLE",
+      "summary": "Taylor Swift Shows Off Her Wedding Rings in a Bejeweled Minidress at a Women in Entertainment Event in L.A. ELLE",
       "categories": [
         "other"
       ],
@@ -2237,11 +2472,11 @@
       ]
     },
     {
-      "title": "Taylor Swift is pretty in pink Valentino at the Hollywood Reporter’s Women in Entertainment Gala",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZExCT3prczBGZWh0Z0k0TnNpWElfWXFkVGVjNjItVWRnX2J2NGNIaVNaV1lHaE1zeGdORkZQMFZKQ2VmeVdlTUZoaVFPbl9FUVY2TWR2clRQMUhFMjJLWUptMGgtMDg2S1NlaXpWeVhKZmpZV2pvNU1BaTVtaFoxQ3RJZTlEWGdqOTlYaGNia2FoOTg1WDcwYmZpbmZ2VllvZnBqZG1XeXlPRnFFWlliZUs2RnhpMUJ5V0ZiWnNXbDFCTng0RlE?oc=5",
-      "source": "Page Six",
-      "published": "2026-12-02T17:57:27+00:00",
-      "summary": "Taylor Swift is pretty in pink Valentino at the Hollywood Reporter’s Women in Entertainment Gala Page Six",
+      "title": "See Taylor Swift's pink Valentino minidress for The Hollywood Reporter gala",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUEhqM2VVODU5bUZuRHNHUlhxYUJYdkxGQ2F1a0pSZDZ4bmxGbHdCWTl2TWpRVmx2Y0h1ZVdYczhrMlBFVnk3S3JOcjBkLVlqZHo4YkVWeGkzbnhZeXdWQXVfYlQzU1FOZy1RUDNsQW9iRTkzUW1Pbzd2TDZjeGVEYktyN3ZPdTRyUXRib0NiTEVjdjd4RDVwSXJoN3puZEEwMUFPcVRaNGk4dzZ1emNVRDdCTHRhalp5d3E2bTZ4eEliOTlNdW5LZEo3MlRYTHFvX20w?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-02T18:11:00+00:00",
+      "summary": "See Taylor Swift's pink Valentino minidress for The Hollywood Reporter gala USA Today",
       "categories": [
         "other"
       ],
@@ -2393,19 +2628,6 @@
       ]
     },
     {
-      "title": "Biggest Revelations from Taylor Swift’s Hollywood Reporter Interview: Movie Scripts, Wedding Pics, and Tour Plans",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjI2Z0tEdmZRaWtDSVZiX1hYZ3lyVDB0LU1kV2gyS2cwVGJXTWVPSGJzTFdaRTYxOVBvVXJ4VHVBT1BWbUV5ZnhUb25pMUdkNk5uaTZFMk9IWmt0YVh5cEVQaXpBQVFxMVVBWkZCTEpNM2w4ZWgwbVYtV01vMnVwam1lUkpMUDdXTnlId05IZFNfMHY3Uk5kY1c1R3JrV1NySGtjMVBQN0JSb3NMR2lQaXdpRVdEYS0xTDNscVU4VQ?oc=5",
-      "source": "Cosmopolitan",
-      "published": "2026-12-02T14:31:00+00:00",
-      "summary": "Biggest Revelations from Taylor Swift’s Hollywood Reporter Interview: Movie Scripts, Wedding Pics, and Tour Plans Cosmopolitan",
-      "categories": [
-        "tour"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
       "title": "Taylor Swift stuns in new Hollywood Reporter cover shoot",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPM01zTGdNaHEta0lvM1ZFQ0JieTJ1TlNDQU1Scm1JbjYxd2RTcFV2QnRYaEhNMWpwaG10cmxTeHFBN0JOUTZkaXMyZkdQckduMkptMEVmX2pNM09DcXlzVjh1UWRnNjVxTGRQRkhGTEVJX2FlRUVCVUtVNDctUUNmRW9hY0x3dm9WOFd5SkZqSXU4S3pXXzZNOHA0M09xYzZUVkdFaXRfdWdSRkptR2ZhdzRhSlNoci1UVGpmbUQyVkRITE1SaURSUnlOQUg1bXlFUjBETGF3Z2Y2UUVHbUNZQVphNHNTVVhaaVpzYQ?oc=5",
       "source": "The Tennessean",
@@ -2413,19 +2635,6 @@
       "summary": "Taylor Swift stuns in new Hollywood Reporter cover shoot The Tennessean",
       "categories": [
         "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift on Plans for Her Next Tour: \"I Have No Ideas About That\"",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Mb25Xa2ZHVktsX3J3QkR1a2QydEJ1SGFUMFVnQXM4dlZIREV6YXZZX3NiZDl2T3JGaGxFSHZaTF92Z08ydWhiZnNpYnJzOFFQTk5mbVBiQnN6YU5PSF82alZkSkhXTlVVMjdVOG1XZXI?oc=5",
-      "source": "Consequence of Sound",
-      "published": "2026-12-02T14:25:03+00:00",
-      "summary": "Taylor Swift on Plans for Her Next Tour: \"I Have No Ideas About That\" Consequence of Sound",
-      "categories": [
-        "tour"
       ],
       "artists": [
         "Taylor Swift"
@@ -2471,11 +2680,11 @@
       ]
     },
     {
-      "title": "Brian May and the Nuno Bettencourt solo that defined a way of composing",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlNvOFMwUi1EZUkwaGtScFA5a1NfcXZxZm5iQnJMOGV6dHdMT0k0UDY1QmxaM1dPZGFWc21BMkNGaTBYenBwZXBkRl9LZG1tM01iRnFwelhrYndER1BVclNNbmZuUkdoUVJYSGJYTjhrLWQ0Y3V5WFhnbF90UWkyUHQyWUNaVFVBOTRXUHdRa1EwTWRDRDVpeFFtZFk3NXpYZ0x6UHIzT3Vadk1YVk1QQ1Bn?oc=5",
-      "source": "Foro3D",
+      "title": "Freddie Mercury Net Worth",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZXFoZzItNHRkaXdnUHhITm9XVndSVks1M2hrOVNrU2tfVmpaMDVsMDFJMXU4cE1vYXcyZVZRUDhfVEhxZEFKdjF3c0l6eEVNNE1PWWc2azk3Y0FsOWRienYwN1pnWG1qR1RUV016TlBkSWdPdTREUmJhemVERXBpc1dmcWpiVVVLdGROdE9FSE13MXVFR2c?oc=5",
+      "source": "Celebrity Net Worth",
       "published": "2026-12-02T08:00:00+00:00",
-      "summary": "Brian May and the Nuno Bettencourt solo that defined a way of composing Foro3D",
+      "summary": "Freddie Mercury Net Worth Celebrity Net Worth",
       "categories": [
         "other"
       ],
@@ -2497,141 +2706,11 @@
       ]
     },
     {
-      "title": "Freddie Mercury Net Worth",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZXFoZzItNHRkaXdnUHhITm9XVndSVks1M2hrOVNrU2tfVmpaMDVsMDFJMXU4cE1vYXcyZVZRUDhfVEhxZEFKdjF3c0l6eEVNNE1PWWc2azk3Y0FsOWRienYwN1pnWG1qR1RUV016TlBkSWdPdTREUmJhemVERXBpc1dmcWpiVVVLdGROdE9FSE13MXVFR2c?oc=5",
-      "source": "Celebrity Net Worth",
-      "published": "2026-12-02T08:00:00+00:00",
-      "summary": "Freddie Mercury Net Worth Celebrity Net Worth",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
       "title": "Queen: Beyond Freddie Mercury",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mTU41T0M3Z3hfRy1vZ2N4V2JxUnZ4czhuS0V6SF9fY1pPR0Zxam8xVlRiVk1nRTJfU0paajdEb0xWY3Y5N2pwQVREa3JLb1B1OUVCUWFrd0FJdlNSeWJETEtlNlNxcWdUWEE?oc=5",
       "source": "The Strange Brew",
       "published": "2026-12-02T07:03:20+00:00",
       "summary": "Queen: Beyond Freddie Mercury The Strange Brew",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Ariana Grande, Don Toliver and Post Malone Lead December 2026 Album Releases",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vNHN4WjEyN2FlbmpDbVRTb0RwV1djQ1VHX2loek9zdWNfM253eHlXTzQyeXR3QTNwaW5hV2pCSzQ4a1k4emFLRnl2U0pBOTQ3M2RYWHJXdjlCcDZnR0hBSlBWaUV5VHlHNXFEb2VtSFc?oc=5",
-      "source": "InMusic Blog",
-      "published": "2026-12-02T01:36:58+00:00",
-      "summary": "Ariana Grande, Don Toliver and Post Malone Lead December 2026 Album Releases InMusic Blog",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Masterminds: How Taylor Swift’s PR Team Beat Vanity Fair Without Going on the Record",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRFZMdWx1c1U0M1dNNGphMWtPd0hGUk9Fd3A4dXNfS1laV2poS1hWb2Rtc3JxWkx5NmNJRWhaMm1iMkJnNFBacHc1WnRDNS1UejBjbjRENmd6Wk9BX1VnRHBMRzA1NUFWMTdLYWhMYkRST1NicXJKWVphYVhqQm1VbklvdkFUaXJwMkZnbGNRUUdnOWR5VzZHWmEtRTBJbFhvOXJwd21CREJISXd3VnJrWjJn?oc=5",
-      "source": "PR News - For Smart Communicators",
-      "published": "2026-12-01T22:35:13+00:00",
-      "summary": "Masterminds: How Taylor Swift’s PR Team Beat Vanity Fair Without Going on the Record PR News - For Smart Communicators",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Fans React to Potential 2028 Tour With Dramatic Declarations: ‘I’ll Sell My House’",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXU4LTlvb196UXY3MGxPekJlMFJENS00Z2x4TUhyS29VR1l1bHcxWTA1X1B2ZXppY2F1ZWNwOFY3bkowT1k2RjBZUkJZU1FIS3d5SWkyS2FTTGtHOFVEVF94VmZVTVdLZVlrOUVZZkpwRU9ueUxsZ2MxUlFWeWN3aDM0b2VYNTVzbUFuUWVZM3Z4OXp4S2M4VjZ0cVM0WDhRWDBLQ3JwVjNBWm1Q?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-01T18:53:31+00:00",
-      "summary": "Taylor Swift Fans React to Potential 2028 Tour With Dramatic Declarations: ‘I’ll Sell My House’ Yahoo",
-      "categories": [
-        "tour"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift, President Trump, among those getting bills from NYC pied-à-terre tax",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT3hsQmFFanVWMF9oNk00WGZNcmpBX1JUdVdnRDVSTU9fUE42NGhXMVQyRTYyQ0tEaFBISS0tdVlTcVJSN3daTXpfVW5fc2NTV3BzTjZBMk01bWE5X1Y0SU5BSWgtX0UybW5KVDBxeHBJMndLVmN4eHpoRmI3M0V1NDVabGtJZG1DZWF2U3Q2Q0xRWjRzTEHSAZsBQVVfeXFMTmpIMXJ2NHlCaV9QeWVpV0dUREpVZDlVNjhzdVp1aTEzWlRWd0N5TE5xS01CWXpCcWZBTC1iNXN3RE9HX2ZjUHEydW16Nkh4c2FVRzlGWFAyUFl1OENGaHJCckJaT09ZY0NNdEpGdERWZGVidWVZSGZRU2VrOTNYUTQ0cHhMYnIzbWlRdnR3S0NYZ0NsdXhseGt3N2s?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-01T17:48:14+00:00",
-      "summary": "Taylor Swift, President Trump, among those getting bills from NYC pied-à-terre tax ABC News - Breaking News, Latest News and Videos",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "How William Shatner’s metal album brought Marcus Nand closer to Tony Iommi and Brian May",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPakdUYXFWZnUxUWZFemp4SDBLN2ZRNmIzUVN0cngwdzFtZUNac2o2bnpiVG9hTGJuMEZnbEZDY2V3bEhjQkFpaTF3aVlYbE9ILW1TS1VtUGwxR1FkMnA0UDlIQWRWZnozSmtjTjlhV0hGMkt5TUpsb1JfblNEQm0tWDQ4N29FNWF3bFFDVnppRWZLMXdoYkxQWlRsSlN6VHExM3c?oc=5",
-      "source": "Guitar World",
-      "published": "2026-12-01T13:15:53+00:00",
-      "summary": "How William Shatner’s metal album brought Marcus Nand closer to Tony Iommi and Brian May Guitar World",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Freddie Mercury’s close friend remembers the late star on World Aids Day",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUlBoMVpxOTRYWnVsZHJvVWFVT3RKT0FRX2xFbjUzS2Z3RDBid29Yc3pnN3lUXzNuV3lnUVZ4ZW1OTzNpem5FeE1iU1czY1lVTlBwTURjMHRfMTMyWXFGQXFMNVM1ZkpNSjBZOUFVUGJhMkZiNmhVcWRFRU9mV2pMRnM4QnBtM2ZDVFBtaEJHVl9tdmNTTzlNSm1uY1BPNldPNUpNcXl1a3YtLUJQT0NudER5TXlIOW5GekNHV0RBb0NtN2plVVBxTHV3?oc=5",
-      "source": "The Independent",
-      "published": "2026-12-01T10:26:00+00:00",
-      "summary": "Freddie Mercury’s close friend remembers the late star on World Aids Day The Independent",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "In 1967, Patrick Moore paid £4,000 for a thatched cottage in Selsey and filled its garden with telescopes. Four decades later, when the money ran out, Queen’s Brian May quietly bought it so his old friend could stay there until the end",
-      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOMmhQNVczemVMS09aTWdrRENNOEppT3VjX1g4UUR5cWdRRFdEYTYwZGlueHlScW1WUG15T1VzbXlNOWN4a1d3RldPMUZvTDNWdXB5eWFSNXFfSGp5RmxGbVhRY2t6OFFHWFFIa1NTeU5KRC1RcEVrZ1hRNm1KeW5IYVFvQjlLZjE3X1JDYlhDMDdHbk5YSzFab0hGMmgtbHdNYXo4YjZlZGh4cFVoQXFGS0JjY2kxRmVwUTlXVWR2YTg0a3dUTjVMU3BrVHM3bm1pUEh4TzBrdnFNeUJoMXlFZy1ydVVNV3g2dUtpdlFLZDIySk5OZTNoMmxQc2VDMFRGRkVFR1prSVlOZDBtam94bVNZMGhNZGRDRngyUE1PbWYwMHQ1QWV0bzlRZ095bGdaRW1xZjJTdVNlaHlBVVNraEVyYXJXNjA0b3U2eHoxYw?oc=5",
-      "source": "British Heritage Travel",
-      "published": "2026-12-01T08:02:20+00:00",
-      "summary": "In 1967, Patrick Moore paid £4,000 for a thatched cottage in Selsey and filled its garden with telescopes. Four decades later, when the money ran out, Queen’s Brian May quietly bought it so his old friend could stay there until the end British Heritage Travel",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Interview | Queen Guitarist Brian May on NASA's New Horizons",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU1BGTFB4cjRsN0xxZXhjdDJDalVqSUk5QVJGZGd3NGtORE1ncTFlWDZNR0xlZWFXUG8xNUNsamxPbjZXMEVlWTdoM1V2Z2FYbmtoMW5tVDFfLWtUMTU0WHdBa3pNSHhDZ2M0ZWtLQWRFcl9NOHBtV0lVczhmbzZyeg?oc=5",
-      "source": "Britannica",
-      "published": "2026-12-01T08:00:00+00:00",
-      "summary": "Interview | Queen Guitarist Brian May on NASA's New Horizons Britannica",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Freddie Mercury’s Nephew Shares Rare Photo on 35th Anniversary of His Death",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1hGem9JbklGT0VWSlh6OGlFeHZFVDVjVjNmdm43TjlXUjlqZ212YzF2QjRJQ0tLUlpFelE0TnkwTnR4ZVlPNGZxeGVZcnBJaTBFWW5DYUVFaTBKUFFCVU9MMmFPSVVidWp0S19xTTA5OFk3N0RweUFaVTB0d1JYTUVmOUtmRmNfUEFGV2VGb3JwUjhuX21fZmhJQU43VG5FckVtLS1xMnlfdGtnNFdjU2JHbDMzNzcwOUc1UWR0RQ?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-01T05:23:00+00:00",
-      "summary": "Freddie Mercury’s Nephew Shares Rare Photo on 35th Anniversary of His Death Yahoo",
       "categories": [
         "other"
       ],
