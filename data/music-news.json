@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:36:38.157368+00:00",
+  "generated_at": "2026-12-10T03:14:15.425943+00:00",
   "days": 7,
   "watchlist": [
     "Post Malone",
@@ -31,13 +31,753 @@
     ]
   },
   "counts": {
-    "other": 151,
-    "new_release": 27,
-    "tour": 8,
-    "awards_charts": 11,
-    "legal_drama": 11
+    "other": 162,
+    "new_release": 31,
+    "awards_charts": 7,
+    "tour": 5
   },
   "stories": [
+    {
+      "title": "Post Malone Brings Playable Les Paul and Young Stoney Outfit to Fortnite's Icon Series",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS0N4WG1maE90eVZMZUZWWkRGQXFhVU13dE1wMmY4MXJuUEU1ZU04TWI1RGNzbmx4YXM3UFRXOXRXc1RYZThYcVZwSDEweW1RX0txMzdyV3NJZUJTeThjS2xwMVk3ekM3ZmIwcV9PRzhrQzVqLVJqYWs0TlVkc0xXRFczMnhrVUxrWHN3WTQzNTFsUWhPQjFzZDNQREtfeTg?oc=5",
+      "source": "Complex",
+      "published": "2026-12-10T03:11:06+00:00",
+      "summary": "Post Malone Brings Playable Les Paul and Young Stoney Outfit to Fortnite's Icon Series Complex",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Fortnite Winterfest 2026 Reveals Free Rewards, Post Malone Skin, and Upcoming Collaborations",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRoNUs1dHdEMWxyVi1ELTJ0OFRvWkYwMWhxc0pNVGF1b2Ytb0lkUTdaMzNHVTA5VGQzT3hMLUVkUi1XQjFxUGJVdXo4SUpjdWZqMjA3SVR1aHBtVDFYemZNbnJZbzdWNmR6N09WS192ODREVHM2VjVxY0FINzNoZUZhaWpaT1hyYXZmV0ZHd3ZmSG1aUE03bHhMME9nTUdYeUxCMzg0ckFqb3ZmVU44RnprX1p0MUdqN1pRT2ZqYjk?oc=5",
+      "source": "MMOexp",
+      "published": "2026-12-10T03:01:11+00:00",
+      "summary": "Fortnite Winterfest 2026 Reveals Free Rewards, Post Malone Skin, and Upcoming Collaborations MMOexp",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Randy Newman Performs a Song About Taylor Swift at Secret Show in Los Angeles",
+      "link": "https://www.rollingstone.com/music/music-news/randy-newman-taylor-swift-song-secret-show-los-angeles-1235673220/",
+      "source": "Rolling Stone",
+      "published": "2026-12-10T01:11:28+00:00",
+      "summary": "Newman later revealed that Swift was in attendance that night as he unveiled his song about her",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Post Malone’s Fortnite Icon Series debut set for Dec. 10",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaTVuUW1WTnpHVS1idXJmR2paZmxuLVMxbEVfajhpYVc2V3pMWEZSRk9aR3djQ1VPOUdfd2dWN1l1R0lmMXBMekdSZmV0dkRXVVpzekpEMFpCRWRZaXpjZXJ5VTM0RzRvNC1JTy01YUp0Q2V4azBzM0dwTzRsOFhrbjNITUtSTDNFYWpjU0pRTThxQQ?oc=5",
+      "source": "Periskopi",
+      "published": "2026-12-10T01:01:35+00:00",
+      "summary": "Post Malone’s Fortnite Icon Series debut set for Dec. 10 Periskopi",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone's Debut Album 'Stoney' Turns 10 With Two-Day Complex LA Pop-Up",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMVdwalFwQjVGbW5Lckc4NFprU3JtQ25Ea0ljZ0JNZjdsQ0cyUTFsQVJyYlc3NzAwN1hoMGVQWmt0dWp5Y2xjYlJQYTBTLUlVQkVxX2tXdVZkdXROM0lXWHpEUGx5cXdGbXZPRUpWQkM4YXM1UDFha1U2Yk5iWUstWHJUcVJUNmNJVkt1bFpIUkJoSV9RQUV4V1F3MVozZmdENG42TU9HOWJCZEE?oc=5",
+      "source": "Complex",
+      "published": "2026-12-09T23:24:28+00:00",
+      "summary": "Post Malone's Debut Album 'Stoney' Turns 10 With Two-Day Complex LA Pop-Up Complex",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone Icon Mobile Cup in NA East: Session 1",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzTkJzTDRURW8xMXV5UzQxeTR3V05Wc1NtNEljMzNjdVozUTJTdW5FZXhrcEI1T3JxeTY3b0pwc25mSkRwT1R0SHBpUXdKUmluLTdkeEhiNjhyWDFjaHhJT2RzNWNEMk1zQy13dTJkS3A3WFRISEM5M2plRQ?oc=5",
+      "source": "Fortnite Tracker",
+      "published": "2026-12-09T23:00:00+00:00",
+      "summary": "Post Malone Icon Mobile Cup in NA East: Session 1 Fortnite Tracker",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Randy Newman Premieres a New Song About Taylor Swift at His Secret L.A. Comeback Show — and She’s There to Hear It",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb2hmWHQ2VXMyNlpSa2kxQVhXSGFfUUl4TXVYREppeTdVRnlKSkdPNVBtM2VRU3dvMHFxc2diMzJsU0FXUUpmREtQbFFia0cyVmtzdHh0dl9Ra1BnczQ0UFF5TjdJeDRuYmpMN0lrYVhDbkRPckhwYUE1NU5yUG5Ta1g2VGk2VHhGT3I1RkhBVkdKRmViZ0NLak5zQWNuVTVDbWgzcDlMeWQ?oc=5",
+      "source": "Variety",
+      "published": "2026-12-09T22:39:00+00:00",
+      "summary": "Randy Newman Premieres a New Song About Taylor Swift at His Secret L.A. Comeback Show — and She’s There to Hear It Variety",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Fortnite Post Malone Icon Cup Runs December 9 for NAE and NAW",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZXBfaUdjdnkybmFabEVVSW9IczlndzFsc3lLN1lQdzgyal9ySUZfZ1B4NjRpaUZReUZMazJPZm9YOUdaZGFxWHRMZkFqWXd5cUk0UGdWWmRnd0ozVzNqSjlKY0YzZk50X3RYLXc1TlZ0d0dGdVFlWWNaSXBJTjVLcDR2M2lWdw?oc=5",
+      "source": "Happy Gamer",
+      "published": "2026-12-09T22:34:41+00:00",
+      "summary": "Fortnite Post Malone Icon Cup Runs December 9 for NAE and NAW Happy Gamer",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Taylor Swift stylists drops clues fueling pregnancy rumors",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmR0S1VMU2dTVlpFTGF2d0ZSVEZIc1RpTTFlN1FyOXJyR0p4eXg1bXN1aUI1bENHZEFHWVZQZXFWN2VzQ0ZFb2JWdlFXRHkyZDl1eDJKQ2RlX3pKQnpxRm13czF6RjdySGUtRldjaDdValZOSXBLUFhRaFRiTUZGR2YxRDhIT3BaOGp1Z3lCMFhqVkNnTWhBUzlud0lMSkd2dVNTbkFCN0ZhSm13NDVESQ?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-09T22:24:12+00:00",
+      "summary": "Taylor Swift stylists drops clues fueling pregnancy rumors Yahoo",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Post Malone in Fortnite Icon Series: Music and outfits",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWHVmeDVDZXFSVXdrTko4MkVYMnZlNUJYSXZ5aEFjcVNIcFZTUGN1TU9tRDlpal9kV3BhTmlUY3c3aGJhdlVEMWNzZ2VzT3RkRUQ0QVFlWFU3LWZyRkExTVFSSXJFb0dEUmNLeWxHZFBKNC11ZFJiZlM2RXNTYzdEOWpLSUwwQTdxTHl3bmNxSHI0anR1cFpWYUJOOXFZM1NjZVhpaXRsYWltNWMwYjJfLTM0WDQ2dw?oc=5",
+      "source": "KarloBag.eu",
+      "published": "2026-12-09T22:15:19+00:00",
+      "summary": "Post Malone in Fortnite Icon Series: Music and outfits KarloBag.eu",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone to Join ‘Fortnite’ Icon Series",
+      "link": "https://www.billboard.com/music/music-news/post-malone-fortnite-icon-series-1236400557/",
+      "source": "Billboard",
+      "published": "2026-12-09T22:00:23+00:00",
+      "summary": "The drop comes as the superstar celebrates the 10th anniversary of his debut album Stoney .",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Taylor Swift Makes Another Surprise Appearance in Los Angeles as Pregnancy Rumors Swirl",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYWNnZi1hT0lYSk5pQ2J5OUd4d2RyMXZQVFExbVNKRHVSUEZrLVJrVjRNc25QVnpZekQzV0h0MkZiQjF0elVYVDEyMk8wb2hOSFQ2WmpzYzdBWlpSUHp1dnNjcENtMU1uY19qTG4zY1FYaEI0c3Vocm1FRmQwREhtMXBkUzU3XzhpRkgzZEgtOFJVUzJHTW9RV3V0OHJLbGpsNlZJeTdGQ0VZc01hcXc?oc=5",
+      "source": "Sports Illustrated",
+      "published": "2026-12-09T20:05:00+00:00",
+      "summary": "Taylor Swift Makes Another Surprise Appearance in Los Angeles as Pregnancy Rumors Swirl Sports Illustrated",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "News: Breaking Benjamin Announce New Album ‘Endless,’ Release New Single ‘Through the White’",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNalJLNGgxaFZoV2lmRW80V0JMTU1kelY4VjFiOWlmcWxUMG5qckxJT2ZaN3VvZUhRb3h6YmpWbXZlNF90VXdSekVYeUlLMURWZmVIcllkZERqRGtoOE9DMnR1M0JaaUhUZFZIU2dFVE42X19ONlBCSzBWa3dyX25FRDlFT1ZyUG9iODRBdFlUaTF1cWlpcC1OUlVaN2FaM2pueW8xNDhLRDZDMEdCM00zeGZGaUlzdU0?oc=5",
+      "source": "New Noise Magazine",
+      "published": "2026-12-09T19:54:52+00:00",
+      "summary": "News: Breaking Benjamin Announce New Album ‘Endless,’ Release New Single ‘Through the White’ New Noise Magazine",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Breaking Benjamin"
+      ]
+    },
+    {
+      "title": "Epic Games to Release Post Malone Fortnite Icon Series Skin on December 10, 2026",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT2p5VGEyb1M0R1NIaDNKZ2RTbS1qLUlzbjJhTjlZMFNnV1Z5QzlraFpXVVdNVGNWUi1rY29WektoMXNFdzRLN2twZ1pWeVE2aE02WlFYOW5ENUxzbUdldkwzd29GNGVDMWNmNWZ1S19PNFBFQ3VvVG5heE0wM0FfUVdn?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-09T17:22:00+00:00",
+      "summary": "Epic Games to Release Post Malone Fortnite Icon Series Skin on December 10, 2026 Wisevoter",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Queen Revisits Its 1984 Holiday Classic Thank God It’s Christmas As Thank God It’s Christmas Again, With Brian May And Roger Taylor Adding Guitars And Fresh Parts To The Original Recording",
+      "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPVEQxc2xkRXJzNEp3emw4bHBubUhTRHdtNmVfc0JzaXJvZzJpek1KeU5WQnFqT2xQSmM0eVU4Rl9QcVYwUlRMSll4ZGtyS2xnMUYwZkVaaU5pNVJEYVNUQ1pWS2l0bzNtNERPUmwwRHd2azRUejZFbDZoa2JQb000c2FBOFV1a0lwdFpMSFB2UFJsV3p5SVhWVTA3Y3NUaXZHdC1nN2pIUnpLOXN1VE9iT29PX3VFYTdvNnBLbk1ydndvSGFDWmxRS25vaWViZHVOc1ZtQTNlZnphR2QyenhKemh5clpUZ0JHaE8zZmx0Z21lb2tsU2ZvV2NseXNlRkNuTFVpMlJLR1Q2MlRJQVhyUGR3a3F5M2Fqb1IzQlE4MjN3ZXVNaDk1c1QyelVhMjNHempyWWZVM1hiVV85R09jdmJmV1RfN3d3M2YtWUhOSVhvRnQ5Mkx1b3UzSko5RldCNEl3TUpFLUlxZ244RkpZ?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-09T17:20:16+00:00",
+      "summary": "Queen Revisits Its 1984 Holiday Classic Thank God It’s Christmas As Thank God It’s Christmas Again, With Brian May And Roger Taylor Adding Guitars And Fresh Parts To The Original Recording NewsBreak: Local News & Alerts",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "Travis Kelce Says Taylor Swift Yells at Refs During Chiefs Games: ‘She’s Like, ‘That Wasn’t a F–king Hold!”",
+      "link": "https://www.billboard.com/music/music-news/travis-kelce-taylor-swift-yells-refs-chiefs-games-1236400151/",
+      "source": "Billboard",
+      "published": "2026-12-09T17:09:24+00:00",
+      "summary": "The star went from having \"no idea what a first down was\" to disputing calls, according to the tight end.",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Breaking Benjamin - Through the White [Drum cover]",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5rTEVJRFpKY29mUXFxU0ZwSUp3Q3VPcUI4MWxXcl9XaDNCMFRValZWZDZUT3pjRzl5UHdHeVpicmRRUQ?oc=5",
+      "source": "YouTube",
+      "published": "2026-12-09T17:00:09+00:00",
+      "summary": "Breaking Benjamin - Through the White [Drum cover] YouTube",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Breaking Benjamin"
+      ]
+    },
+    {
+      "title": "Fortnite Post Malone Skin Revealed – Release Date, Cosmetics and Price",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcV9EdEQ2NXFIcE9DYjVCS2dEWTNidXFXcWNpbk03WWpISzd3VnpIbGhGWHZLY1EzTjRuWXdXMlFWTXpTamZDLS01ckJDVlhWdk1wWXVyTHVDV05HSFAtYXlMWk1aM1AzUkNaWDliX1ZaVDZBVGpQUmNOaV9NNEhBWWZBZW1RSHZaYTFRcFdhMU0?oc=5",
+      "source": "VICE",
+      "published": "2026-12-09T16:56:58+00:00",
+      "summary": "Fortnite Post Malone Skin Revealed – Release Date, Cosmetics and Price VICE",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Fortnite x Post Malone: Release date, skin, price",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBacloyZzdRYWVIZWMxNHpyaFExZ0Q0ZGtxY2xjQ3ZvSDNRMDV5Z2FVNmItNUU0RWJjYy15QVhic01US1ZhMGNWazNLZmw0RU94OWp4ZFNKRUppM3RRYUx5TnItNFRPMWxDX0JJN3hHRVJxaHhpN2ZiakV3?oc=5",
+      "source": "Dot Esports",
+      "published": "2026-12-09T16:48:00+00:00",
+      "summary": "Fortnite x Post Malone: Release date, skin, price Dot Esports",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone to celebrate debut’s tenth anniversary with pop-ups",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWEhBYnV5X0MyeFRQT0M2Ynl3SDJ2cVo5cFlRTmpQQ1BfZU5aWWNPXzZOS01qVFB4RjdZWUdza29jbjNjNG1PNFZaUW5wbWNCdTlDajhtLUNlLVVYbWtfTFJzS2VsaXBzNVJLS05iS3hKQUlUcXphMm5BT3NyUmU0amRHRmlqTTJKUVZZbGFseGwxNjl1TThB?oc=5",
+      "source": "The Music Universe",
+      "published": "2026-12-09T16:33:20+00:00",
+      "summary": "Post Malone to celebrate debut’s tenth anniversary with pop-ups The Music Universe",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Fortnite x Post Malone collaboration: Release date, skins, price, and more",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZnItV1lWVzBhb0JXbXA2a0Jpc0dSWGNjR1JnMURqSjVDcUtDS3otNElrZXdNalRUM05yV0p2cGh6VmFPZm5OYVFjbmJjUmJncTE3d0k5WnNtSnBiYkZ3bFZlai1LZnVxaTdEYWFqR3hvZ3lHZl9rTEgzWFR6OVl3RHlJYW9PRGdBd001M3BZMlRXMk1KUTd6Ylo5UWxqZFlYSU80ZHlnVFV2aDZ4aWtYR2N2bG1RWll1MWQ5UllNWGh2XzV5eDhuNVd6QmRrTjlmVmR1S3JGTVBkRW9tYUx2YjcxTzFWZW9CRzIzQtIB8gFBVV95cUxPQy1oZUpmQ1VWb0Y3MTBjZHFiZTQydzQ0ZDhLOThVX25qU3FKNXZ6blU1dGNGX0JieERuWkxsZkFNbG5CbWU4UVFOR0Q5STV0ZWRSZnJPWXhhMHZvMWkwcUlGa3N3RUhWV1NYVTlEVndWMHpNcDB5SG5iTHluM1UxZFdwemVBUUt3b3FuWWUwUEpxOG1ZREo2Z1dNaWE1QUxLSjBOWTV2cHVSVm9rMXo1SUIwQzFqWU5MX0lFQTI2TFFST0NJanpOZUFlNGhmSDVRTUZxcjh1Zlg1V2dXMzN6STI4TUhFTFlHUXg4ZTdoM3pldw?oc=5",
+      "source": "The Times of India",
+      "published": "2026-12-09T16:29:00+00:00",
+      "summary": "Fortnite x Post Malone collaboration: Release date, skins, price, and more The Times of India",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Taylor Swift Surprises Academy Women’s Luncheon Guests With Unannounced Appearance: Photos",
+      "link": "https://www.billboard.com/music/music-news/taylor-swift-unexpected-academy-womens-luncheon-photos-1236400075/",
+      "source": "Billboard",
+      "published": "2026-12-09T15:59:56+00:00",
+      "summary": "The pop star just snagged a Golden Globe nomination for her Toy Story 5 song \"I Knew It, I Knew You.\"",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Opinion | There’s a dark side to the Taylor Swift pregnancy rumors",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53c1MzSW53V2F5dkVsX3BKYVdXaGN5QU15Mmx6SzZKRDR4c0xVOGlMdk1aZm96ZVRaVjF3YURvM2FnV3B5bG53eUxxX3ZaMnkzam1jTHBRVDdUVDFXMFdCOE9NbzFhajh6ZldpOVhRMklfOGctQ2FZT195d0RRc0k?oc=5",
+      "source": "MS NOW",
+      "published": "2026-12-09T15:58:20+00:00",
+      "summary": "Opinion | There’s a dark side to the Taylor Swift pregnancy rumors MS NOW",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift’s Surprise Appearance at the Academy Luncheon Included a Braided Bun",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUnJyUHRBY2p3TUxubTQwNWNYZ2puendxU1BYUmNKX0MyUDZEUlhiM3hyZVlHbXI3SGhIcVVzak9QbEtCbThSbGlvVE9pMFNaRGlrdFFCQVZQZGtuSVJIQmR6TEMyV1pYLWE0TUdYQlNQcV94QXhFVkd2U0lzWlJZNThDRU1XU3NaaEZzeEVCRThwdHd0bUZzbG5valBxU1ZsaFp0MzZHWVRNeE1t?oc=5",
+      "source": "WWD",
+      "published": "2026-12-09T15:48:54+00:00",
+      "summary": "Taylor Swift’s Surprise Appearance at the Academy Luncheon Included a Braided Bun WWD",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Fortnite reveals Post Malone collab: Release date, all skins, Jam Tracks, and more",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9helY1SDlkREJGZHRmWnc4M0g0VUw3Y1RiajdkUkJQT2hqTG5NTGs1ZE5mYUVPS0V5alJkaks3T0JuNTcxNllKT3lkd0ZPaHJqcGtLZFJlZzRwR3hoZlRlSWJUOWc?oc=5",
+      "source": "Esports.gg",
+      "published": "2026-12-09T15:27:06+00:00",
+      "summary": "Fortnite reveals Post Malone collab: Release date, all skins, Jam Tracks, and more Esports.gg",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Fortnite Post Malone Collab Officially Revealed, Coming December 10",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MVDNHdUIxUDFRamprMHVNeUlONWo0cFVMbDRvZ25HMkJVRG00MUp6UVRVUkRZY2s4VlNEVEJqNVlUOW9CR2FZdVBQakFuNHpiUHZfODc0S0xrNDUxU3BGX0pMdnRZdmFidXE4M19zUXRZVDBEZWlRMdIBfkFVX3lxTE5mM2ZzNGxBUnhqRFZoa0lpc2ppVkwzc1ZoRzdkVjJ4Sm1FQlZsSjhQc0JwTDgtTFlDTnZzNDFnajJIR0FGNTdGSlRCaVRKNmtoN08wSzUwRjNjUGtVeGJHM2VuMzd5ZTRuTDRoQWRDY3NiUERSdzdjNmJMSDZqdw?oc=5",
+      "source": "Beebom",
+      "published": "2026-12-09T15:26:01+00:00",
+      "summary": "Fortnite Post Malone Collab Officially Revealed, Coming December 10 Beebom",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone Joins Fortnite With Two Icon Series Skins and New Cosmetics",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUnhUd2J4WVV1QWZIcEp5a2pRcmdEX1hSQXlDbXhOMngxcXByd1JveWkwRTN3Vk5CRkg4Wk51QlkzOVlNeXVDQ1NZTENQRVF2dVNId1NqaHpfeGh2cWhpU1RXeVJ2RU90YkV1NUlMVi0zWXRfcWtnbzgtRDVBazF5T09nbw?oc=5",
+      "source": "InMusic Blog",
+      "published": "2026-12-09T15:19:02+00:00",
+      "summary": "Post Malone Joins Fortnite With Two Icon Series Skins and New Cosmetics InMusic Blog",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone Icon Mobile Cup in NA West: Session 1",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lTUVtYnJMbmZrUG02S1FoYl83akJHRzlzbUJkVXJRbzRqNzVIODREUEU4MlRZVGpnOEpjMzlmY3BVbldrUk1NNDEwTVh1bzZUbzZQMVZjX2N2Znd3cU1Hb2FHd1JhQUM3NkxsSFEtNWh1cXdCM2J3d09Xbw?oc=5",
+      "source": "Fortnite Tracker",
+      "published": "2026-12-09T15:09:48+00:00",
+      "summary": "Post Malone Icon Mobile Cup in NA West: Session 1 Fortnite Tracker",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone Icon Cup Zero Build in NA East: Session 1",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45OFctZ2ZyRjJCcGxzS3hMNUt0bEprZXlKWGFYVjQyQkFoNUJhbGR5YTNmODZmTGhOU09RbmpZQ24zallFQ2gwbTl1Q19xbkNzeVdQZ1c2OUJYekV1U1JQbjhQVlluSGcwQjJlSHVXakV2aU5RX2c?oc=5",
+      "source": "Fortnite Tracker",
+      "published": "2026-12-09T15:08:21+00:00",
+      "summary": "Post Malone Icon Cup Zero Build in NA East: Session 1 Fortnite Tracker",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone Joins the Fortnite Icon Series",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wekdPMmdFaU5QMWRtZmRnVTYxSHVkUzNlb0FkMkxGVEZtZ3FIdTJvNXVIb3JOLWNPaWVGNXlDMXlDSVljWVhlRVg2RVFPbU5fR05sVWdzb2xIQ3I2ZTVBQ2VpZlF5azFXTVZqWlU4WjFHVmg4aE9Z?oc=5",
+      "source": "Fortnite News",
+      "published": "2026-12-09T14:45:57+00:00",
+      "summary": "Post Malone Joins the Fortnite Icon Series Fortnite News",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Just Discovered a New Taylor Swift Easter Egg That’s Been Staring Us in the Face for Weeks",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMkkwYWF2RmpYSUttX1B3THc1Zmc1ekk0NW00bnY5c1dzLTNTNXVTcER3cmg2bldmWTZscjhfZzg4UmgzaV9JR1pnNTQwLWJtOTREYi15RHpRX3lQNXU1TVVJZnlVYlBfX0hrWkIyNXFIdExEU2dTZWk1RENVOVFrQ2dzWnZfODZ4ZmdWZEowdFRjQQ?oc=5",
+      "source": "Cosmopolitan",
+      "published": "2026-12-09T14:33:00+00:00",
+      "summary": "Just Discovered a New Taylor Swift Easter Egg That’s Been Staring Us in the Face for Weeks Cosmopolitan",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "“I’m aware at every stage what the chord is underneath, because the melody lines don’t have a meaning without the chords”: Brian May reveals how he navigates the fretboard",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQempib0FILUExTTg5VFdBSGIwdVR5RUdyYm5WRnJveTIwbVV2NHdNczdmaUYxY1lEUGE2NWJEeFplNHpMTWZxdUhTZXpCYlJxX0t1dHNrQXl6WWhNWDkwX0oweWxCY2pQQnQzeHF2eU9BY2MyQUJ1Q09hbHVqUHVsRmRVejVIbmQ2TTBfa0g4NnMtdS1hZENZWUtZYnFkc0pnM0pJLWdhcFVnMnY5TWZJTEVvVjFhU3RBblYtMEVlWGtaSGVhU1RpMFdNVWNCYjVQdFRtb3V2bXNSazZBcFlKM3VVSHVEYXI3NGJCczFRY3MzWVJFV2JUV0lJNlI5VDA4MjFpLUtOMjBxWTQtVEFzZk5KS3BTakQ5RlhMLUtybXNRTVYyUnN3?oc=5",
+      "source": "MusicRadar",
+      "published": "2026-12-09T14:14:56+00:00",
+      "summary": "“I’m aware at every stage what the chord is underneath, because the melody lines don’t have a meaning without the chords”: Brian May reveals how he navigates the fretboard MusicRadar",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "Exclusive: Post Malone Is Finally Dropping into ‘Fortnite’",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSi1OejJ3eGFSbGNPa1ZoOEd2X0lRVDd6S1VwSlhTRjgyUzJlRTdmYjYwSERnUnhiLWFOTWxtSmN1bXBnSlNmZ25aVjlJbzhQOF83TmZDRUlJR19MZENNbWhXWUJVTlVhbmprY1ZSbFRKNmlXQlc1c3lXdzQ2Rnp6bQ?oc=5",
+      "source": "Esquire",
+      "published": "2026-12-09T14:00:00+00:00",
+      "summary": "Exclusive: Post Malone Is Finally Dropping into ‘Fortnite’ Esquire",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Travis Kelce Looks Back on When He First ‘Started Talking’ to Now-Wife Taylor Swift",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRjlydjdYLXJLNzR4UkF6VmYxcTgzdl9zeFJ4ZHgyN1VyZlZkbU1MWWJHQmp4MTZUUXk0aWZrTjRiVGhRQjVFQzZybjFUeUpaNGJ1SEloZElxMG0tZGZ3YmxjZHdfbmhGNmdEVlNhZ3RlWDBLZ1A4QWFUSWtmUDVWbjZWQV9Wc08zQ3JHNWJ0dldQQXN4?oc=5",
+      "source": "People.com",
+      "published": "2026-12-09T13:56:25+00:00",
+      "summary": "Travis Kelce Looks Back on When He First ‘Started Talking’ to Now-Wife Taylor Swift People.com",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift is now ripping refs just like any other NFL fan, Travis Kelce says | OutKick",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHMwVE5NRTZCUEk4UF9BdVBpQ1RRdnQwcEZpeGhGWk1Ja0I0dFo1WWdiQXlYVU0tTGxKN3JlYlpDVEJDX25jdkNfTFRxQ3lUMEZJZ1RRZC1KU20yOUgxNTRMcWFPTzN2NlNWWTZDZjhOcTVwQjhVUzc5NnREVFo5TUR0eTFfR0c5SExwUlRxV1NNWmlTNXRiZVcybw?oc=5",
+      "source": "Fox News",
+      "published": "2026-12-09T13:38:05+00:00",
+      "summary": "Taylor Swift is now ripping refs just like any other NFL fan, Travis Kelce says | OutKick Fox News",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift performs at CMAs for 1st time in 13 years",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdHRDVUpPMG9hUVBZNHh4LW5SWjE0SDdoRlo0LXBUTVAxWUg2a2dnSTZkVnRiY2M2Q3ZxaS1PNjR0bFpjYU9JTGQwVHoxRk5SNjh0aVZLejE4Q08zZGREVHVyeXlJQjVHaC1zZDV1V2NlTU1SMTJwWFVJNmxIWTFZVkk1WTRJSmsyUVFGVlc1Y0VuYUVlYTV4TEktVl_SAaIBQVVfeXFMTTF3NzEyMGZXUmNlbm8ycEhLdWJoRXB6aUk2VWlDc3BtVzdEMHh3UTRiQ2tWV29QVHJNbmZtSFBySlNuQ25TZENSdWszaEZ4aGZPa3I4aDBpUU4zS1FXRVVfQTRqaTZNREE3S1lEa1JFcGhDYXdpTkFnSWp2WjZUM3lMeUhLSG13RDQzT28zQ2wyRUxmZWx0NzZUbUtTX2dnRWJn?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-09T13:16:45+00:00",
+      "summary": "Taylor Swift performs at CMAs for 1st time in 13 years ABC News - Breaking News, Latest News and Videos",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift’s Surprise Appearance Came With a Braided Updo That’s Worth a Closer Look",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd3JmMDRRb2FSNGdSVU56U0pFdVNNZ2lxOXBXUXRxVjRhazQxa0pvQ2hLdmowQ1UzS3RoY2lkZTNuckRqSkNuVFpHTVh2elJ5Q1BsQkVBZmJyNFhZdlRyUk5WWGFDUEc5ZklLcWZkX0VGNktGQl9weTlaX1IzUU1SV0pzbUNNNjdJdGZiSGVaSkxWWHpPNFRkbDFyMGVqVnNNNThyeXNfTWY5Y1VvSk1r?oc=5",
+      "source": "Vogue",
+      "published": "2026-12-09T13:00:00+00:00",
+      "summary": "Taylor Swift’s Surprise Appearance Came With a Braided Updo That’s Worth a Closer Look Vogue",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift Made Her Hollywood Awards-Season Debut at the Academy Women’s Luncheon With Chanel",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeEFpZ29EVXJnMEk0TTU2WEg5ZHZEektGbnV3cS10cHN4SmNJR0hEY0JXNFJNMllHYmNZZ3pLb0N1cVVDc3ctYk13SnhiR0U4bEVrS0VUUXozNnBtNE1jaDNkMG0yUFpPVGpSNloyek10cGxHNVF4MWlmSThidkc2NQ?oc=5",
+      "source": "Vogue",
+      "published": "2026-12-09T12:05:01+00:00",
+      "summary": "Taylor Swift Made Her Hollywood Awards-Season Debut at the Academy Women’s Luncheon With Chanel Vogue",
+      "categories": [
+        "awards_charts"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift’s Surprise Academy Appearance in Black Dress Has Everyone Saying the Same Thing",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcGRJNDhHVC1Ydm1FRmxnTXNzd3ZZODNBYVY4cUlRa2dwaUxJWUJkYk5TTHlHcTBVM2VSMG45Y19lTlBnenRZdlRodWhadXZpaTZ5N28tRElkUW44Zk1VdWU1dEkwUkFiMjd5TUxTMDJZcnVsalJPbG53U2F5SWVjQ3kwa3BiVk10b0JJMkpNV1RGYk1nSmc5UEVFT1Awb3ltTXNhd1FoN09oV1RmbGxtcHh1NWhmeHJGUXc?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-09T11:51:43+00:00",
+      "summary": "Taylor Swift’s Surprise Academy Appearance in Black Dress Has Everyone Saying the Same Thing Yahoo",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Australians Searched For a Taylor Swift Song More Than Any Other In 2026",
+      "link": "https://www.billboard.com/music/music-news/australian-search-taylor-swift-dolly-parton-2026-1236399975/",
+      "source": "Billboard",
+      "published": "2026-12-09T11:05:11+00:00",
+      "summary": "Dolly Parton was one of most searched topics in sports-mad Australia, coming in at No. 6.",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Jesse Eisenberg jokes about Taylor Swift showdown at Golden Globes over Best Song: “I think she’s worried”",
+      "link": "https://www.nme.com/news/film/jesse-eisenberg-taylor-swift-golden-globes-best-song-showdown-3978309",
+      "source": "NME",
+      "published": "2026-12-09T10:57:47+00:00",
+      "summary": "His track from ‘The Debut’ is going up against 'Toy Story 5’s ‘I Knew It, I Knew You’ The post Jesse Eisenberg jokes about Taylor Swift showdown at Golden Globes over Best Song: “I think she’s worried” appeared first on NME .",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "'It Will Be Weird Forever on the Internet': Brian May Says Phones Killed Spontaneity in Live Music",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNTVFXVm5SN2V0emh5NUxHczJVM3FRZFBGOVdGeUJVRmROU3c3QUFmci13SExlZFVaNnhpYTJYaUVvOFdjdk5JN3k4SVRrN0VGa05jLXRUN2pITmNReTdsdVlLTTc0WmNCX1d2OHo4cnRSQTNnb3RhY3FqVFVSVm5Pbjh2eklWVUQ1YmZfMEtPWENnUUg2LVd5ZnZfdmpzc0twYlhaUnZsQTlNS0NTVV9IOExrZUZXY01GMk56c2FMYXdWWE1Pc3c1UUV6Z2VlUHJtTmtiVEV4YWF4cll2V2w2aXBVby1hOUxsdG9VQkluNktwOFNoNUlmV0NLcGJSZzZnZkN5aVpNYTNra0pXNElxU2VMdm8xZw?oc=5",
+      "source": "Ultimate Guitar",
+      "published": "2026-12-09T09:36:09+00:00",
+      "summary": "'It Will Be Weird Forever on the Internet': Brian May Says Phones Killed Spontaneity in Live Music Ultimate Guitar",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "Jesse Eisenberg Addresses Taylor Swift Showdown at Golden Globes: 'I Think She's Worried'",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRExHUjJldGktOGJCdWVxaWZzZllfOTZ4VW9ESHFKRV9WcldlcVhxdnFVMDhibFk4RmZQREJ1WVN0UlFVVExDQzNKamF0QjI1cXRBRjNMRHN3YVI0S09mZVVBXzFFMmV5a2FKcTk1dThXUS1zWmJadTV6MGV0R0EtNHpnSVQyQ2tLWFo0MGpubzdqR0tZbmxjUzF3c2laUE1NWmZ5UVE0WjZxZw?oc=5",
+      "source": "Variety",
+      "published": "2026-12-09T05:32:00+00:00",
+      "summary": "Jesse Eisenberg Addresses Taylor Swift Showdown at Golden Globes: 'I Think She's Worried' Variety",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift stuns in figure-hugging black Chanel dress at surprise Hollywood appearance",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRVBxRW9sM2tqY3ZRS05xeHU4OTFPR09EbXIxZHRaekQ0SXBJMV9sSThUVU95Nm0tZEthbERpWHFUcGFBd2RDVWJmZFhWeVNFZVptMjJJOTlIN3IzaXYzcEVMcmJ3dm56d0NFQXJqVTlEa3R0OGxxZW9ORS0xaUlMUnVsZ0VnWjVJMHlPYUU3OF9WdEpRd3hFQVhIdDNRQldsN3lvbEhsV2luOW5HZTNQWVhiN3AtR2VNNGNNXzlkdFREdkFkZjBSVQ?oc=5",
+      "source": "HELLO!",
+      "published": "2026-12-09T05:19:34+00:00",
+      "summary": "Taylor Swift stuns in figure-hugging black Chanel dress at surprise Hollywood appearance HELLO!",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift Switches Up Her Hairstyle, Revives Signature Look From 6 Years Ago",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTzJmeGJ4SnZlVEFwNGJHZm1mdHM0eDQyc05Rd090WkFMcFZMY2pORUM0NkpRRjlXT2dsUU5EYUt5VXhIbWZOZ2h5VWtSOW81cXR3N3J0RmlrVTU4cjcwMkFLU0h2cE85VjhzTExidlo2VDR0S1Zpa21tRlB3WE9YMEJsUVg4dzRlUExxMjZMNnRfeDA3TExHQXBhcw?oc=5",
+      "source": "E! News",
+      "published": "2026-12-09T03:39:00+00:00",
+      "summary": "Taylor Swift Switches Up Her Hairstyle, Revives Signature Look From 6 Years Ago E! News",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift Makes Surprise Appearance at Academy Women’s Luncheon Presented by Chanel",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVJBcFBhSVl0OEVVLWhMNU1jTmxZYVFEUUhqMXRiU1pvbXRqZURneHVOUW9XMHlqUWpJNWJkbGU2cElkNm9rYjY4RmhVRmlCMHIxU1lvRklqcFYwU3o2VkVwZDM0V2U3RGxCY1N3SGxRcjRkVVVVdjR6YlJRdnRxbUtzam5KcXZBTTFlZEdvT0RyYUs5WDZzS0xZM3ozRC1VVHZQbl9XNnl3RGRlbnkzWGYzU01NTzBoRGc?oc=5",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-09T03:29:43+00:00",
+      "summary": "Taylor Swift Makes Surprise Appearance at Academy Women’s Luncheon Presented by Chanel The Hollywood Reporter",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift dons another black dress for A-list luncheon – See photos",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdWVOZzE2V2syZ0dHUFRXQWNfWnVyM2lwN2tUS0pVZlM3dzlhSXBVdzFZSXBPeERhVW5HLVVRd19kSGRvNVhtQXhkd3RxWTdqbEkwSmpKamdWb1lQMnpTc283V000Nk9wUUVYNkpuVlBObTZ4Z1FvcWZxT25sR2tPMl93YV9NZFNSN1RpdEpQUG1EMzJHdUljNUwtX0RvMlRSUDRQQVRGbDZyM1ZMSldwRg?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-09T03:19:07+00:00",
+      "summary": "Taylor Swift dons another black dress for A-list luncheon – See photos USA Today",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift, Maggie Gyllenhaal and More Attend Chanel’s Academy Women’s Luncheon",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ2licVR3Y1VMWnVaN1hDbHlFRTNjR1lTXzBmQ2dJUHZRMGdBRldYbjJ5a2tKODg0ZGlveGNJTUEwYTVORl9peTZBZHJGWGhPcUZ1RmhTbjF4Y1JMUTl1SzNtTEI4SzZiWWRTeml2ODV3QXloQ3pELVozS3VENVllMGN4MWJINmlZbEdmalllWFY2Zi1YRmNiVWtPT0dNVk1p?oc=5",
+      "source": "WWD",
+      "published": "2026-12-09T03:14:32+00:00",
+      "summary": "Taylor Swift, Maggie Gyllenhaal and More Attend Chanel’s Academy Women’s Luncheon WWD",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift stuns in sleek black dress at 'Toy Story 5' Q&A – See photos",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORkh3TGpxN29WSU1EUXA0cDMzRnczOTdNU2UyTk0xdTlWYnQ0YVJielJTMkRVemZqZGlTSjUzWER5TkNncW15MnVqRWY4a2lGQTJlR3RQMnA5M2trWENpVHNOc1ZxcktQYWtvSW5kRlRUVWZHVF9DdzRCeXRva3JuZjNGbUU2X0dURzA2NWZUaDk3X2prRU12QVlfWTF0S2U3VkxWWnR0aGhFOTZrczkzUDRXR3VKV0E2Qk1wTVA2dFhSZEQzelFqdExTN2Vpdw?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-09T02:19:00+00:00",
+      "summary": "Taylor Swift stuns in sleek black dress at 'Toy Story 5' Q&A – See photos USA Today",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Afternoon quiz: Queen frontman Freddie Mercury was born in which modern-day country?",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMjBYQk9pMjR4YUxKS0NaSjhjd2tLaFg5dnBxU1ZLcFpZazQxSG13WFlpTkVsVFo1QVdJRXVoNGpBUjBsUmprMkt2bDBJTUItQ3M5Nk9jS3hXcG5aejR3VF9YX055TjFlZktjQTVxMlNjcUNPQ1lZLU0tVVBTV1B0VlRJajlPRU9EWl9IYXYyMlBrWjYz?oc=5",
+      "source": "NZ Herald",
+      "published": "2026-12-09T02:03:43+00:00",
+      "summary": "Afternoon quiz: Queen frontman Freddie Mercury was born in which modern-day country? NZ Herald",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "Academy Women’s Luncheon Photos: Taylor Swift Mingles With Jessica Alba, Eva Longoria & More",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NMEJ0VTRBU0p5blYySzhTVUFncTlLb05hMkdralk2eHZkWXZ3bjhBVmt1UkdZbzQxY1B1cnF2NEsyQ3BQcy02QVNiYlM2ZzctWmJZVnJoVm1Cdmx2MDdSd3h0YkxtczlOMEE?oc=5",
+      "source": "Deadline",
+      "published": "2026-12-09T01:50:00+00:00",
+      "summary": "Academy Women’s Luncheon Photos: Taylor Swift Mingles With Jessica Alba, Eva Longoria & More Deadline",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift makes surprise appearance at Academy and Chanel luncheon in classic black midi dress",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaFB3enMweGtqUXAwRWpmMmZVOXNxdnVGNzNwaW9OTVBSUnUzRUtWY283ZXoxRmcwNWRXdG82YlY1Ulh0Mm1DalVIdVd2SDRFa2hkVkl5VGMtSzdvUS1jN2w2ODJRS2dIWXg5MGdoQm5WeDkzZWp3ODRfTGI2dDJZTzlTMVN6Uk9ua2lMVm9qeU5EVVN2YjJtREZMdjExOXYzSG5USlZRV3VDRWg0enl6QU1taWtWSVhQeklib2J3?oc=5",
+      "source": "Page Six",
+      "published": "2026-12-09T01:46:00+00:00",
+      "summary": "Taylor Swift makes surprise appearance at Academy and Chanel luncheon in classic black midi dress Page Six",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift Wears Figure-Hugging Black Dress for Surprise Appearance at Academy Luncheon in L.A.",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWVJWcHQ5ZUJZWW1FTXp4Z19nVWNsMDNUbEdmMWFUWVBQN1owMjN5el8xSmdqeG1lajVvN1BZTlM1cmhFRDBPR19XbGtsY2JvZk11dHV1U1htMldpMWVHZFU3VWJNT0FiQjRqdE0xOVVKV0E2REtEbHg0YWktNHBJaERR?oc=5",
+      "source": "People.com",
+      "published": "2026-12-09T01:03:19+00:00",
+      "summary": "Taylor Swift Wears Figure-Hugging Black Dress for Surprise Appearance at Academy Luncheon in L.A. People.com",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift Makes Surprise Appearance at Academy and Chanel Women’s Luncheon in Los Angeles",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeHI1Z1lBSVFWbkktSTFZZGFkNVJsUnBSclFPbXZNdGtNVU51dVExNnNzZ2Vma3d5T092Z0NhaVRxUnJBSjNDWHJmaHMxUUVmX3pzVkxOUkFBdWt2ZEFrQnEyT0ZKTlZCWUZ0My1YVjRoUG1mRnlxbFdrYTVDS1FuNTcxNmdRckYzNVVQanctdld0NE9ZVWxmYW9EWWFRYXdRRFZZQ05VSVZCbTgyU3F3ZFZyVQ?oc=5",
+      "source": "Variety",
+      "published": "2026-12-09T01:00:00+00:00",
+      "summary": "Taylor Swift Makes Surprise Appearance at Academy and Chanel Women’s Luncheon in Los Angeles Variety",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Ohio Commissioner’s VIP Post Malone Tickets Draw Ethics Questions After $250K County Sponsorship",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQUYxYW1IZFBTczd1T3hLTEdDRG95MUdDSEVYMUtDc0t4c3lMY05xaWYxUFU2YUhyVWFwZkFpaTl0UmQ2QURzSzJKcXNaSXY5OFRLNnJSMVo5RjJNNDY3eHZXZnU1ZkhrTUNibi1OS1dGRk9HV0p1U2J5THo3aUZsclZB?oc=5",
+      "source": "TicketNews",
+      "published": "2026-12-09T00:27:00+00:00",
+      "summary": "Ohio Commissioner’s VIP Post Malone Tickets Draw Ethics Questions After $250K County Sponsorship TicketNews",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Breaking Benjamin Frontman Benjamin Burnley Signs Global Publishing Agreement With Bmg",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnMwYzMxSFBNemQ1RThXMU9PX280eHdkb1d2TE5hNGwzVHUwQW91eXEtNHQ2LWFpZF9TLXlhOFNzOWc1RFRQbHJoN1RkaXE5OWJ6MnRLTHJDMHNvSThGeW1WcVNIakVmRDNFY0RxaGREX1I2c0sxeGdyejVRbzZKVjl6cDY3TktRTkZQNFN0bm5BakM1a2FPSk1paDNxMGg0dlZ5UnFISmp3QWgyM1hXTw?oc=5",
+      "source": "www.bmg.com",
+      "published": "2026-12-08T21:48:19+00:00",
+      "summary": "Breaking Benjamin Frontman Benjamin Burnley Signs Global Publishing Agreement With Bmg www.bmg.com",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Breaking Benjamin"
+      ]
+    },
+    {
+      "title": "Taylor Swift Proves She's a Mastermind With Jaw-Dropping 2026 Payday",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLUhtWVNNaEFrTFJDdGNqTkRjckcyeFQ0SmFoaEZ0bFVOQVdLb29qM1EtV29Bb0hnakp4TURKR19fQ2JlOUhDOXBDU1hvTGwyclMwd0VuTW51eGJyNkM5VUc2MzlmcmxaOVBCUWdUQktxNzc2ZkxRckp6Sk5uemhIal9mZ3U5MlRwelFLaUE5bTV1V3Yzbm5aX0V1MklGdnI5S1hF?oc=5",
+      "source": "E! News",
+      "published": "2026-12-08T21:17:00+00:00",
+      "summary": "Taylor Swift Proves She's a Mastermind With Jaw-Dropping 2026 Payday E! News",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
     {
       "title": "'Is Taylor Swift pregnant?' Why everyone is obsessed, but shouldn't be",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYUVHRWJpdFA3Wm0yN2VEck50eVAyeG03b0NjUzBHa21ra294Vk9oWnQ4Z2NZNEZVQWR1MkV3cFR5Y0NkMER2Q3NTQWhHT2FLVmFUUTJyamFSQkRWZXBnOXB2UlpRTlpmTEctcVlMb0Q1d3BOUTVlbFlsNV82eFF4b3JhSFI2RXA2M1VfN0VnX2w0SktKZjlJNGRySUw?oc=5",
@@ -52,11 +792,24 @@
       ]
     },
     {
+      "title": "Breaking Benjamin Announce First New Album In Nine Years 'Endless'",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ0RrRXFBaXFuUjQ4UVl0YVR6UklzbkdNMkVoUDhTVzFZZjZJUlBYbWNTZjZmbXN2dEtPWm4xbjRfMEc3MjViNUVyai1aeS0taUJ1SmtNRzBLYUpZQ21ZYkJWUnRDZjI5R2g4TUxhVkJHRnMzSlQ1dU9aQ2VESHRJN0MtV2YzM1loX0QzcFRJOE1maEd0cjFxWkgyR1NaVHEyVHl4SmpMUEs?oc=5",
+      "source": "RTTNews",
+      "published": "2026-12-08T20:04:00+00:00",
+      "summary": "Breaking Benjamin Announce First New Album In Nine Years 'Endless' RTTNews",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Breaking Benjamin"
+      ]
+    },
+    {
       "title": "Breaking Benjamin Announces First New Album Since 2018, Teases 'Endless' With 'Through the White'",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUDFONDNsNkFQRmdicGIyaWE0c2IzVHc1Z2otOFhaZlhWZ0M4UnhvWWprQ2Jzd1pXUXJFVDM3eGw5Zmd0SEVfcWRBOWI5bERWel9qZEdYNmk2a1JaQjVvVXhGd2NWZkFYT2FyZWRnNDhjNGIyRkpyZFQyTkVYNFdxTHFfa0xOelIwWGQwM1EwS2Z6UWg5WGdueEdXTDZMS1N4b2x6anJEVUwtd2RJY2dwX3o1ODc4dGhtYW1HWHdn?oc=5",
-      "source": "95.9 The RAT",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdlZUcnhLQ2J3SWNEenctX25saUVxUlk0Vl9tbW5SWHV4a1ZpVkYwZ1ZsVnNiOUhUX3dZbUVYSVVIS0FGWGZ6WmV4LVZyWXJOZ3dCcmxZcW1JbXNaYnoyZUtXa0t2blR4M1A3U2JkNnBjZk85V2tTVk93WVRCWnQ0dDQ1cXRtWnFqRzhJRmFjTG9EVnFRNjhYWlM4RUJIMFREQ21HOHFNS2NDcXlFYU1UN0hoMmNGb2NzSmRGcUtQUEY?oc=5",
+      "source": "WDHA FM",
       "published": "2026-12-08T18:53:16+00:00",
-      "summary": "Breaking Benjamin Announces First New Album Since 2018, Teases 'Endless' With 'Through the White' 95.9 The RAT",
+      "summary": "Breaking Benjamin Announces First New Album Since 2018, Teases 'Endless' With 'Through the White' WDHA FM",
       "categories": [
         "new_release"
       ],
@@ -94,8 +847,21 @@
       "title": "Queen's Brian May says performing to mobile phones has changed his guitar playing",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZTZhZFAtTGRDOEpJX1REb29xQnJncDRhck55MnFGLWhxb0YtMjJhcDYwajhDSzRkSTUtSUU5cF9lRVVET3JCNkM4N3ZmRUc0TmJPXzFUbWhldzQydDY2RDlrRU1oSk1wdWg5VHl4NExFSkFIWW96LUJXVEEyM3FFTjR6OA?oc=5",
       "source": "Rayo",
-      "published": "2026-12-08T16:00:55+00:00",
+      "published": "2026-12-08T16:00:56+00:00",
       "summary": "Queen's Brian May says performing to mobile phones has changed his guitar playing Rayo",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "Brian May believes mobile phones have taken away the ‘freedom’ to be spontaneous onstage",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPMFR5Y3RWY2F3eGUwdUtrLUxfUUVabVEySUk0TXR1YmVZNEhqdTExWWh4WVFXQWZMRld0c1U4cTZtOVhEel91UmtVdHp2UFlLVEFoTmtzUWc3eTAxMVVFQ2JQdk1ZMDVnU0Y5Y3VYXzVCeWFvWGdnQy1rWVEzc2p3eW9PZjVjeFMwb1RHRlJTY0Exa09EOW9SQUZwcElXUXpoUDI3Zk1Wa3pwZkoyQTQ1MWoxZjU0UHBDTFA1TTJmbVJLbVZIT1ZEQzRKczR4T1lnaVFkUzRoanRBS3FCbUZ3YkZIR2ZoQVI0c0ZyenZKOUphRVNqQ1ltdmRxWmxFdElpbW9yNEd0QmIzZlBNZ1JxZXJwSUQ?oc=5",
+      "source": "Toowoomba Chronicle",
+      "published": "2026-12-08T14:54:17+00:00",
+      "summary": "Brian May believes mobile phones have taken away the ‘freedom’ to be spontaneous onstage Toowoomba Chronicle",
       "categories": [
         "other"
       ],
@@ -109,19 +875,6 @@
       "source": "95.7 BEN FM",
       "published": "2026-12-08T14:34:16+00:00",
       "summary": "Brian May Says Phone Cameras Make Him More Careful Onstage 95.7 BEN FM",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Brian May Believes Mobile Phones Have Taken Away The 'Freedom' To Be Spontaneous Onstage",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeUZ3aWFUU1BqMDVPM091eS1HWnZBWDN1SmtmSlE3OXVzVk1HbUJBWFZLc1NBQTVIVHRHR2FmdGdjU2RHV3VoR0QwRlZDV0p5RC1LcS1lODdUTUVPOTlLZy1saEtKbEtWUGEzS29vVmxVZTl6MllvN1E1clZRT1NVbEZGNm9FOXFfSkx2cnJkb2ppbDBN?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-08T14:15:00+00:00",
-      "summary": "Brian May Believes Mobile Phones Have Taken Away The 'Freedom' To Be Spontaneous Onstage Yahoo",
       "categories": [
         "other"
       ],
@@ -221,11 +974,11 @@
       ]
     },
     {
-      "title": "Taylor Swift stuns in sleek black dress at 'Toy Story 5' Q&A – See photos",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORkh3TGpxN29WSU1EUXA0cDMzRnczOTdNU2UyTk0xdTlWYnQ0YVJielJTMkRVemZqZGlTSjUzWER5TkNncW15MnVqRWY4a2lGQTJlR3RQMnA5M2trWENpVHNOc1ZxcktQYWtvSW5kRlRUVWZHVF9DdzRCeXRva3JuZjNGbUU2X0dURzA2NWZUaDk3X2prRU12QVlfWTF0S2U3VkxWWnR0aGhFOTZrczkzUDRXR3VKV0E2Qk1wTVA2dFhSZEQzelFqdExTN2Vpdw?oc=5",
-      "source": "USA Today",
-      "published": "2026-12-08T03:50:00+00:00",
-      "summary": "Taylor Swift stuns in sleek black dress at 'Toy Story 5' Q&A – See photos USA Today",
+      "title": "Taylor Swift at Bengals-Chiefs? 6 reasons why Dec. 13 could be special",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOFpKZ0l3dTV1b2RQQnlWeEZsZ3o3MHQ2cFgzcl93aFlPYUFZeVZRMHlwSGhOYjJhU1RnZnN6aWFjc3dXQzNIc1V4bnZmWHE3VGwyUlRqNTBTX0xTSFpneVE2ZGJLNzFxa3IweUJVMFlRZkxZQzVwZG83VmkzM2tpejhjbThjNFNQS0pMZ3M1ZUFFb2lxdDR4NzVNV1pMbm9abWc1M252UldnSkZDQ2xWS3gwMGkwc2FUc2RYNEhaOXJHU0ZXWkVMZTNqSWhpYmNHRmZjalV0LVhkSmlwcUJz?oc=5",
+      "source": "Cincinnati Enquirer",
+      "published": "2026-12-08T05:10:00+00:00",
+      "summary": "Taylor Swift at Bengals-Chiefs? 6 reasons why Dec. 13 could be special Cincinnati Enquirer",
       "categories": [
         "other"
       ],
@@ -273,29 +1026,42 @@
       ]
     },
     {
-      "title": "SZA Recalls Feeling Luther Vandross’ Presence On Kendrick Lamar Duet",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBGUzVCRVlxWEVjX3h5NFpGdlFsLUJMdHVnUlpNZWNQTnNvaVpEWWlSeGp0SXVNazNJbV9ZYmxOc24yNnp2dklv?oc=5",
-      "source": "AllHipHop",
-      "published": "2026-12-07T22:43:47+00:00",
-      "summary": "SZA Recalls Feeling Luther Vandross’ Presence On Kendrick Lamar Duet AllHipHop",
+      "title": "Post Malone – What’s Up Ft. FKi 1st [10 Year Anniversary]",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLW16SWplazZwWWM0bWhQdEFiMUZ5NHUyS3ljLXpueVNiWmZMR0U3RjVNYTdmUUJ5UllmNnI3NU9iSmN0aXBFZjBTV2laeGJLTHRTQzVDYTRCNWkwbXI0SWU4RklBVTFaZklQQmRodUlzZmdVcGlkaHI3ODVzU1R6dW5TYXlEbVltcGI3MURrYjhLQQ?oc=5",
+      "source": "Voxtrendy",
+      "published": "2026-12-08T00:00:00+00:00",
+      "summary": "Post Malone – What’s Up Ft. FKi 1st [10 Year Anniversary] Voxtrendy",
       "categories": [
         "other"
       ],
       "artists": [
-        "Kendrick Lamar"
+        "Post Malone"
       ]
     },
     {
-      "title": "Taylor Swift Pregnancy Rumors Go ‘Into Overdrive' as Source Notes ‘No Tour Dates' on Her Calendar: ‘People Are Reading Between the Lines'",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOFozUWtISW9Zc0NWeGdjRkdCOW5MVUVjYW5EelpzMXhXQzEtcTZFczdEQUN6MjlQeXBEcmNaSi15MWIxSF9oQi1jY2JHZ0tnNUswS2lzekhsT1RoTGdRbHRvUTFabDJ6YWowMDZXbThNSFVFWXpnS1N0eFl2bC1XLVB5ckdNejB4?oc=5",
-      "source": "Yahoo Lifestyle Canada",
-      "published": "2026-12-07T22:09:06+00:00",
-      "summary": "Taylor Swift Pregnancy Rumors Go ‘Into Overdrive' as Source Notes ‘No Tour Dates' on Her Calendar: ‘People Are Reading Between the Lines' Yahoo Lifestyle Canada",
+      "title": "Taylor Swift Reacts to Golden Globes Nod for ‘Toy Story 5’ Song: ‘Blown Away by This Honor’",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQekwwNkI5emEyNUt2aUJEdlBsaGxfY3E1Zy16c0FRNUp4VmRwbzVMQzE3Q09YcDhwUFMwdUoyc1lmel9ZZ0JTeWlXUmNJTHRQaFNfc3pVbl9zX1BzbE9HbkFtX3NGaXk5MFUxdk9fRVktZmxEaWNzZDRudVFTbUpRWi1oYm0zTlNvakk3bG5ZTjF6SFJRem5mTlY4SzBrVnQtVlQyWE9rT04?oc=5",
+      "source": "Billboard",
+      "published": "2026-12-07T22:16:05+00:00",
+      "summary": "Taylor Swift Reacts to Golden Globes Nod for ‘Toy Story 5’ Song: ‘Blown Away by This Honor’ Billboard",
       "categories": [
-        "tour"
+        "other"
       ],
       "artists": [
         "Taylor Swift"
+      ]
+    },
+    {
+      "title": "The Woman Freddie Mercury Trusted",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaUZycUczTUVhWlp4SGZmQVE4dFdVYk9BV1dDRGxNNkxNckJoZnVvZGctNi1TVUVWYTY4SnRMRkdLd3VEUTlObTdLV2k0LXJXMEhUbG5wZklWNlE3YzNpd2p3OENwZXVfRTZZbjRwdXJpV2I3MWg4NG9tMm5Va3V1MThXVzI3WnFxTk85eENDaHdkT29rTXNuUXNVXzQtUkE?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-07T21:58:37+00:00",
+      "summary": "The Woman Freddie Mercury Trusted NewsBreak: Local News & Alerts",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
       ]
     },
     {
@@ -306,19 +1072,6 @@
       "summary": "Taylor Swift Reacts to Her Golden Globe Nomination for Toy Story 5 , Calls Jack Antonoff ‘the Woody to My Jessie’ People.com",
       "categories": [
         "awards_charts"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Thousands reserve tickets for Taylor Swift exhibit coming to Boston’s MFA in April",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeEh1cEYtcVZyemFZR0hvLTFGWVVIX05DWWpQTXJ6NGVIaUpHYjlZX1BsRkRlZUJnVHdnMUdTd2FIYU44SVJzZE5rS29BdXJfbFBZbi1DdWJMa04yYzhrejFoRGQ1c3RNZFYzOEFBMWtFTzNNcF9heGE1R1VkaTNuTWJ5SzBIdlZRY0Q2Vy1GQnFZUUlMbks4Yk1lNExZb3FUWE54OWlZblh1QWpDYTdlcTljZmZwVngzSEhReDJac3phWHozNzhWb3ZnX3BFWEViNktqcjln0gHqAUFVX3lxTE9kOTFyaG01cVA5NFRzS1FNREdEQWszRE9sNjF3WDlmakx3SGU4VFJ3elNjWUctbFNMWGw3TVJRQVRfcGpIbzMzVTAyRnI2VHg5R2lzREd6cWZoQWRQa2ZlNWxvaHdaUHRXZktjcUZlUXVaWTEybFNITjREQXpnaVVXMFZaSDJ5Z096enl2SGdfTXdLSjczREk2QTVVdnp3dlBGTjhLUHZaWDlEbXNpVXJFb1ZJRzNGRzgwcWlmYVdMMVpvd0xlRWs0dHU1Q0ZYemc1UVVaX0xjV3gzUFVZa0w3RDhvMTRvbXhvZw?oc=5",
-      "source": "Boston 25 News",
-      "published": "2026-12-07T21:03:25+00:00",
-      "summary": "Thousands reserve tickets for Taylor Swift exhibit coming to Boston’s MFA in April Boston 25 News",
-      "categories": [
-        "other"
       ],
       "artists": [
         "Taylor Swift"
@@ -520,11 +1273,11 @@
       ]
     },
     {
-      "title": "Damon Albarn, Taylor Swift, Colin Meloy Among 2027 Golden Globe Nominees",
-      "link": "https://stereogum.com/2529476/damon-albarn-taylor-swift-colin-meloy-among-2027-golden-globe-nominees/news/",
-      "source": "Stereogum",
-      "published": "2026-12-07T14:45:59+00:00",
-      "summary": "The post Damon Albarn, Taylor Swift, Colin Meloy Among 2027 Golden Globe Nominees appeared first on Stereogum .",
+      "title": "The suspicious clues that suggest Taylor Swift is guaranteed to win a Golden Globe",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLTd4eG94RVFtYWhqUmx5MWc0WmhFVDZsaFpMUF84RFhOQ3QwcmlYRU9PZS00RV9NcWJ4R1lOVDBDWm9CR3MtMF83N1d1UHRiSjQ0ZzhNckljeE5rc1RrQXR4UUhVTzFnSnJEVkF0amJFdzRsY3JxSlVOOGVhMVZDUVl2U0RQMHpXWnc0OVJrb1JabjJuY1AxZ2F1WjFrUGpNUWpXam1YYTR1Q3liOF9DS2J1NDRQU0g3SS1FaDlCR3d5QQ?oc=5",
+      "source": "Page Six",
+      "published": "2026-12-07T14:45:00+00:00",
+      "summary": "The suspicious clues that suggest Taylor Swift is guaranteed to win a Golden Globe Page Six",
       "categories": [
         "other"
       ],
@@ -586,19 +1339,6 @@
       ]
     },
     {
-      "title": "Drake Fights to Resurrect Defamation Lawsuit Over Kendrick Lamar’s ‘Not Like Us’",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNckF6ZFA3d0IwQ0x6bExVTlFqdkNvdXllLWZrUnFXVnlIQWx6YTZEbnZIN1hRcVpkdmY3YjREOEh6VXAtVzNHRUxvbDBKOGwzd1BhWHVTOTlOd1RjX29rZC1nU1h2UmRFblZqRm4wYzRsQktHdUNaLXZEQWQ3dzJUUVlGdkZWemxsUFpYQk1LVlg5X3E1TlZRNjJaRThmeURSZWpDVEdDcWZ3M1nSAasBQVVfeXFMTXJBemRQN3dCMENMemxMVU5RanZDb3V5ZS1ma1JxV1Z5SEFsemE2RG52SDdYUXFaZHZmN2I0RDhIelVwLVczR0VMb2wwSjhsM3dQYVh1Uzk5TndUY19va2QtZ1NYdlJkRW5WakZuMGM0bEJLR3VDWi12REFkN3cyVFFZRnZGVnpsbFBaWEJNS1ZYOV9xNU5WUTYyWkU4ZnlEUmVqQ1RHQ3FmdzNZ?oc=5",
-      "source": "Mediatakeout",
-      "published": "2026-12-07T12:11:58+00:00",
-      "summary": "Drake Fights to Resurrect Defamation Lawsuit Over Kendrick Lamar’s ‘Not Like Us’ Mediatakeout",
-      "categories": [
-        "legal_drama"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
       "title": "‘I think it’s insulting’: Radio host says Taylor Swift has hurt Travis Kelce’s reputation",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRy11Z2taUFpuYzJuNkc0TGc4c2FCWHdsVmJmRzE0dHhmTFd1dDRNOUE5V2NjRmJrNEk4TzZwd2ZNWVJEVEV3OFhsd1A0ODBhSmg1ZlpRZmM2NFRwMDdMVjM3TUI3OEFCSGE1bWdjQkZxZjBobDhiNHZXQjRQb00zVUhLczBuRGZocXV6Zg?oc=5",
       "source": "Yahoo Sports",
@@ -625,16 +1365,29 @@
       ]
     },
     {
-      "title": "Kendrick Lamar",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvbk9sYWhkU0hlalMyQzE4bTMyNlNLMkl1SHdpNmVudEVwQWN0OXk0aXFjS2VUU1NGMktMT3NyWkJJUEYzZTNqTldiaUhxLVN2LVZaU0JLVDJqRDhjUGh0Vw?oc=5",
-      "source": "Britannica",
-      "published": "2026-12-07T08:00:00+00:00",
-      "summary": "Kendrick Lamar Britannica",
+      "title": "How one young curator’s Taylor Swift idea immediately turned into a membership bonanza for the MFA",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb1UyX0VwY1FwWTI2aS1jQS1iNDVLQXhjNHItZWZsREVGS1lQQS1FeF9KV29QTjViNm9mQjRhdFpJTmhTNzN6N204YVQ3dXBaMDExWDk4UWw3ZUF1bVdvUk9hMGFVZnM5Zkl4T1ppc3VIcHZKSmYxTm9Bemc5U3FwWHZKVTFyUmZlRl9NMlpLMG43bFk?oc=5",
+      "source": "The Boston Globe",
+      "published": "2026-12-07T10:36:20+00:00",
+      "summary": "How one young curator’s Taylor Swift idea immediately turned into a membership bonanza for the MFA The Boston Globe",
       "categories": [
         "other"
       ],
       "artists": [
-        "Kendrick Lamar"
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85V3oyRGVIVzJJTExIOVU2TnpkMHlZbW5va1pVNTBoU1RNNnZPal9DU1dpT3JIMHN5RzgybVU0RllXQ2hFdUw2bVE4cF92WklqMHJhRjJZNA?oc=5",
+      "source": "Forbes",
+      "published": "2026-12-07T10:30:00+00:00",
+      "summary": "Taylor Swift Forbes",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
       ]
     },
     {
@@ -656,32 +1409,6 @@
       "source": "Billboard",
       "published": "2026-12-07T00:09:14+00:00",
       "summary": "Taylor Swift Reveals the Moment She Knew What ‘I Knew It, I Knew You’ Would Be About Billboard",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Drake Faces Skeptical Judges As He Attempts To Revive Lawsuit Over Kendrick Lamar’s ‘Not Like Us’",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYzRLekRlRlRocDVadUQzeDV1OFVZNXRjMmhNdUdRSXA4ODBHM0F0VkJXeEtBUEE1XzQ4VC1rQXllX21LMXg2MUR6YkUtLWR3U0NlQkgxZGJib3Y3MnJUU3RuekhpcVZtTEtpNWVUcEVRZ1hYY0ZmeVZHSks4TzhsTnRQdlNvUDY3Q3dCNEZKREJMZHpaRjZvUEF1TFloZzRpM2xOMHR5bEhrbUNtaEJuT3lOX3VsYVo5UlhUZWk4LUZHT1lHUEpOUm5yRnpKR0E?oc=5",
-      "source": "theJasmineBRAND",
-      "published": "2026-12-06T23:44:48+00:00",
-      "summary": "Drake Faces Skeptical Judges As He Attempts To Revive Lawsuit Over Kendrick Lamar’s ‘Not Like Us’ theJasmineBRAND",
-      "categories": [
-        "legal_drama"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Self-proclaimed ‘Toy Story kid’ Taylor Swift reveals the Jessie scene that inspired ‘I Knew It, I Knew You’",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa05iczlEVXpBaGV4ejBfV0hpMWo5RTZ0T3hNSHdWemJUejVaTmFEc08wcTJQM0JpSkVmelduY2VpeWdDTTBYSWtFWFpZWm0xbUFUbExOVVhRLW96YTEzdUFKUVkwMzRGbnR4ajdFUl9TTmVkcVNmdDJZcWx6ejJPamFGcGY0aWJ5d2RVS2h2RU52NFM5WVh6Z2Zn?oc=5",
-      "source": "Gold Derby",
-      "published": "2026-12-06T23:17:25+00:00",
-      "summary": "Self-proclaimed ‘Toy Story kid’ Taylor Swift reveals the Jessie scene that inspired ‘I Knew It, I Knew You’ Gold Derby",
       "categories": [
         "other"
       ],
@@ -742,32 +1469,6 @@
       ]
     },
     {
-      "title": "SZA Says Making ‘Luther’ with Kendrick Lamar Felt Like Working with Luther Vandross ‘Through the Ether of Heaven’",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczZUdnBHM1RodjJNSVhyTG9JQTE4eDhkVlJDMmxQSVBEaHNYQ05Kd1c4SlFVWHJ6YTFKVjhOblRFZTBOcDdPYmpUYW1IQTViYm9yWHFpcVRiLTVZeW5ZckxIWE03cWl1bVhXZFlLa2FGVWJLYmhYSzc1TGh1ZEpXaHgzdzhxTzNkUGo2TTkwLW1adGNEa1dVTS1BdXFoNnItemhTS2VhLVJGU2l4c3c?oc=5",
-      "source": "People.com",
-      "published": "2026-12-06T20:30:00+00:00",
-      "summary": "SZA Says Making ‘Luther’ with Kendrick Lamar Felt Like Working with Luther Vandross ‘Through the Ether of Heaven’ People.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Kendrick Lamar’s “FEAR” has surpassed 246.76 million streams on Spotify.",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBucUJHdWpxTmV0TGZKWEtxTDRDQ0pnUWV3dW1zZXh2Z2NKSy05ZWxwNlVGSFFJWFc2d1VSc2t4bW9mZmZlVEZOdlhBTGNGcGJVTC1XVmw2WEkzYU5idkdKRGtVYWp0RXRpUUtzSWdWYXVRb3dmcXlrOA?oc=5",
-      "source": "Complex",
-      "published": "2026-12-06T18:00:03+00:00",
-      "summary": "Kendrick Lamar’s “FEAR” has surpassed 246.76 million streams on Spotify. Complex",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
       "title": "Taylor Swift Opens Up About What Baking Does For Her Mentally—And It’s Surprisingly Relatable",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPczFvYndkUGkxWVNhb1dPWlhhY0pYUl9tU29OUW5PY0FsUDFfZHhhZzFCMlVSWk9xVm1oQkdpSnJLdk9PdVdXSW90ZDVWaTgwS2puSUMyaHh2RnlUclAwMnFIVU93OExOWGtxZkFvWnFZQjBhRGdCODBLRGRhd2p1U01MZzFCOEk0TUpyeUJaZUhzMDg?oc=5",
       "source": "Delish",
@@ -791,19 +1492,6 @@
       ],
       "artists": [
         "Queen"
-      ]
-    },
-    {
-      "title": "Taylor Swift, Travis Kelce are married: See their relationship timeline",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbGdTeDRLQmJmV2p1VUtjcEpGaTVXN0xVNHpleFZpWWNzU3hPR0N0Skk1a0h3MDdKaVdYOWFZWXJaY2ZnRUdXd25TLUx3VV9VRXp4dEZGcVhJOEVZbEJkdGRNX1plcEdYUUxwS0VDLXowM1h4TE1oWHljQ0t2Y1dBUDUzcU9DYWJaNGFnOE1iaWswZXZsS0ZUa2ZaMHFITWfSAaQBQVVfeXFMT1lKSzZXU2NxdTlKcmdHZWxwWnRmNElIb3JsMy1fZlIwTmNkUTV1RWMtTTh0VDBNTHQ4NmpHM09INXhQbmMxVDV5S29JdGROYzdiS3J6YnJaX1JNWGJUT0tpLXFkU2JjbzBhdjVjVmdqVjRrbXAyX0s5MXdUbWczdVhvbnhWVF9pS2VnMTBEM1pGT210dTdlaGF2ZDAxa2ZxUjlURE0?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-06T09:15:35+00:00",
-      "summary": "Taylor Swift, Travis Kelce are married: See their relationship timeline ABC News - Breaking News, Latest News and Videos",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
       ]
     },
     {
@@ -833,55 +1521,16 @@
       ]
     },
     {
-      "title": "When Kendrick Lamar performed “Not Like Us” live for the first time at The Pop Out concert in Los Angeles during Juneteenth 2024, the entire arena exp #OddlySatisfying #TrueCrimeStories",
-      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQa1VUNTBrMkFQYVVzd09lMW5vUllKT3VHVV9zUzEzcDdTSi1XQUEtYUh4YUFzSHFFTmRoSVEwWFJhZ1dxU1dhT3pqMUJ3WGM1YjB6OEU3NXotRnB1S21WZzhzSG5lUmdkXzMtTUJ0WWtJS21BbEwxc19SVU1pcWt5aUFaZDMzYVV3WnJsaUtpMWFOQ3VhVloxWU91UzFKRGJOanY4eUh6ZlFxNlM5bHBJeWJmcXp6NTVReTZ1SHFCVy05Vm02SjNEakpXQTgzZUM2bkJfV250bXZxa0w3dC1acGE0aFhYNE9uNFk4emhmUUdOZHZiaHVEWVBoUmpFSVhfQ3dIdUhIZkRGU3A5NnMyTlZhX2gzVnQtcUM2MDFEQ2M0UDBlRjNMUDU4QlQ5OWg1Y0VDOHJpZ003YU5lemNKX3NkbGJCX2tHV3Bjd0tTei1GUWZac3NGZQ?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-06T05:42:26+00:00",
-      "summary": "When Kendrick Lamar performed “Not Like Us” live for the first time at The Pop Out concert in Los Angeles during Juneteenth 2024, the entire arena exp #OddlySatisfying #TrueCrimeStories NewsBreak: Local News & Alerts",
+      "title": "Taylor Swift’s Collected Kitchen is a Study in Combining Wood, Brick, and Gold for a Lived-In Finish",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUEVVUkkySzRlYmlXTVFPOVpJRXRrOHNWRHhjOUFjdUlUS090azhWS1Bra0ZsMVY2bTY4WUZ6QnFzdGxDQjhvd2RzMkVaYTVHdkNyQTYzNWF3eUY5c2Jkb01pWXdoOHRRaVhvYmp0d04xbUxkbTBteHJNbjFuQWZEY1d2SU90ZVl2X1Jj?oc=5",
+      "source": "Homes and Gardens",
+      "published": "2026-12-06T05:05:08+00:00",
+      "summary": "Taylor Swift’s Collected Kitchen is a Study in Combining Wood, Brick, and Gold for a Lived-In Finish Homes and Gardens",
       "categories": [
         "other"
       ],
       "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Drake’s lawyer draws a hard line and claims Kendrick Lamar crossed it with ‘Not Like Us’",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUHFCQzJsakhRS2VTcEJDQ1ZId1dkeFlEbGxFMVNuLXEzOEpiSFlURGlFWENTeXJGNEFpY3ktS0FlQ2dNZVZnak9IVEdiZUxxWFFfTEh5WFRBanFGU0VsV0VFbUlXSWlKVzZnVUhPZmNsYmhTNElQN2dPVWV5VFlEdV9ia01qMi1Zb2pETnVnWS1mVU93ZnB0cjdDUnU2YUozVnQzdl95NUhBZFFoWHRKTXRzeEZwNnI5TVE?oc=5",
-      "source": "primetimer.com",
-      "published": "2026-12-06T04:12:00+00:00",
-      "summary": "Drake’s lawyer draws a hard line and claims Kendrick Lamar crossed it with ‘Not Like Us’ primetimer.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Drake Appeals Dismissal of UMG Lawsuit Over Kendrick Lamar Song",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOU5KTnJ1ZjBtM1g0Y1YxcWJPX0t3MU9YT2k3a1p6eDE4SUdHUWZTN3VlMEtoMTVzd0dnTlZSXzBtRWdKMHd4SFJQeXotMXhldHl5bUU1MmRMNTN2TFFKU29zQUJrTTVnWkJrakE0azJZUXZEX3U1Z3hqeHNRVHVzMk0zRF9WelZCR3J0dEhPR3pFaTI3Q0ZIa29xdEp5WDJIQmhvdU9lSjdzZVRwUFduRHB3?oc=5",
-      "source": "Hoodline",
-      "published": "2026-12-06T00:00:10+00:00",
-      "summary": "Drake Appeals Dismissal of UMG Lawsuit Over Kendrick Lamar Song Hoodline",
-      "categories": [
-        "legal_drama"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Post Malone – What’s Up Ft. FKi 1st [10 Year Anniversary]",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLW16SWplazZwWWM0bWhQdEFiMUZ5NHUyS3ljLXpueVNiWmZMR0U3RjVNYTdmUUJ5UllmNnI3NU9iSmN0aXBFZjBTV2laeGJLTHRTQzVDYTRCNWkwbXI0SWU4RklBVTFaZklQQmRodUlzZmdVcGlkaHI3ODVzU1R6dW5TYXlEbVltcGI3MURrYjhLQQ?oc=5",
-      "source": "Voxtrendy",
-      "published": "2026-12-06T00:00:00+00:00",
-      "summary": "Post Malone – What’s Up Ft. FKi 1st [10 Year Anniversary] Voxtrendy",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
+        "Taylor Swift"
       ]
     },
     {
@@ -895,19 +1544,6 @@
       ],
       "artists": [
         "Queen"
-      ]
-    },
-    {
-      "title": "Drake's lawyer argues Kendrick Lamar's 'Not Like Us' crossed a line",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBJUjY3MzdWUUx3RVVOdmNheDZfWGxhNHRPQ0ZnRXIyV3BST2xHdUVlZTc3VnNPYkgwSXZpVjBRQnRrdWVwQVkxaThaWUQ?oc=5",
-      "source": "ABC7 Los Angeles",
-      "published": "2026-12-05T22:44:44+00:00",
-      "summary": "Drake's lawyer argues Kendrick Lamar's 'Not Like Us' crossed a line ABC7 Los Angeles",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
       ]
     },
     {
@@ -947,19 +1583,6 @@
       ],
       "artists": [
         "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Kendrick Lamar's guest verse on A$AP Rocky's “F**kin' Problems” is getting shared by fans today.",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10dXdJR2hKZ0Z6SFF0SlR5ZEptQ0d2VHE1eGZXSXhILWZ0VGVIaFFaczFDczl3SXlsVkxoM1NDb3lfM3ZQQjJVbzBRSENKUHhQb0g0WUdVbnFlcjQ2d1pSSWQ5cXhWNElvT2VBZ3JoaExOLWs5Mlc3ZA?oc=5",
-      "source": "Complex",
-      "published": "2026-12-05T18:50:01+00:00",
-      "summary": "Kendrick Lamar's guest verse on A$AP Rocky's “F**kin' Problems” is getting shared by fans today. Complex",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
       ]
     },
     {
@@ -1028,16 +1651,29 @@
       ]
     },
     {
-      "title": "Credit: SnoopDoggTV, Kendrick Lamar, Teriyaki Boyz - Topic 🎥We respect copyright and promptly comply with valid takedown requests. This content is edited and transformed with commentary, storytelling, and creative additions to",
-      "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPNWZodXE0NEVxNW9DVHlRSm9kZ0k1MEcza1NxU2xIOW40bEhUZWdINWZnRmdFNUxMYWlfQl9YN3hEQjhFamNzUTBoY1ZEUlZwa25rTWxVQmxKVmwyRy1NWVpHZ0FIWGNyM3VyUXRjQmFsZ2RCOFZUUjVrQ3BVQ2tMOERFbW9pSEhsQ3VLWXB1WXpPRnZNV3NvSVZ1RFNJMktHckIwejN2dF9hOHk1VERqQmlJOFVyY0gyaldCWXA5SkxYSm9fbmZMbHNodHpxUjdSd3BNekhLYWdaVF9FbWFQaURYa3p0M2FCajF5aXFmNVpZZTFXendWamdWWWVCczU1ZE53b0plWXFWcXNveW9zYkJSUVBkUXZtczdBUnhNalJvVnhTX1N2bEk0X05Oc2Jrd19WZTZXaVRvcmpCNFJqMVJzR25EVFN2UkxTTXBkRi1OYVZ3WWt2MlFPb1ZNeGdHYUdOeUEyMVpyWFNyZTJOUlFhSXNyeFhUTGoyQnVMOUVZb3JSRWJRRkJtb2doUG1pZG1kaDRRcw?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-05T15:18:26+00:00",
-      "summary": "Credit: SnoopDoggTV, Kendrick Lamar, Teriyaki Boyz - Topic 🎥We respect copyright and promptly comply with valid takedown requests. This content is edited and transformed with commentary, storytelling, and creative additions to NewsBreak: Local News & Alerts",
+      "title": "BBC Surrey. . Peter Freestone, the friend and former personal assistant of Freddie Mercury, has written the lyrics to a charity tribute song about the rock legend. More here: https://bbc.in/3W4aBjy",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHI5SzI3TVZhN3pMRnlzcUNYVklHWmZnempyNkIyS0lfU0NZVU9tR295OTRHTHo3TUdJeVdfNGVzdVo1ODZVNW1uUmVfNEc2dHZxVDRRRXVWWGpiZldUcGUwczFSelhVTlhHaElRN3ZwYUMtU284S3BoeS1yOTc0RGZLTXAteFdid2UtLXlSYmhXREpCUjRaLUU1SzdZMHBCMzQ5cUR4WFQ?oc=5",
+      "source": "Facebook",
+      "published": "2026-12-05T16:00:03+00:00",
+      "summary": "BBC Surrey. . Peter Freestone, the friend and former personal assistant of Freddie Mercury, has written the lyrics to a charity tribute song about the rock legend. More here: https://bbc.in/3W4aBjy Facebook",
       "categories": [
         "other"
       ],
       "artists": [
-        "Kendrick Lamar"
+        "Queen"
+      ]
+    },
+    {
+      "title": "Taylor Swift’s loaded exchange with friend caught on camera at Chiefs Game",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTRmN0hldFJiVmhNdWtwSzJjMFRNcDkxT3NWaUxGb1h6UGh4S3k1aElfRkxXckhyQmdqVmIydDJ2Ml93X3BiY1l2VmlHZnlnS0NxY3QxSGhrOTFCSXRDbnhfTjZWWnppU3E4SkJ0S25CSWQ0RllROHhqT3V2d1U3TDQ5dWljSUM4a3JLcE5pc3hZNDc0dGNpTzBZcUxZdUZV?oc=5",
+      "source": "HELLO!",
+      "published": "2026-12-05T14:39:42+00:00",
+      "summary": "Taylor Swift’s loaded exchange with friend caught on camera at Chiefs Game HELLO!",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
       ]
     },
     {
@@ -1054,42 +1690,16 @@
       ]
     },
     {
-      "title": "Drake’s Lawyer Tells Appeals Court Kendrick Lamar’s ‘Not Like Us’ ‘Crossed a Line’",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSGFMVGl3Z3pERzl0aTZQV3NQV0xCX2l2OG9aTGdKYVBlRk9BZzRRclNKSHp2M1o1X2Z1ZDZKdzJJZEdCbjdWQ2tNZWtvTnVEdkVPTGNWS3E2UlltZ3hjNkN4amFJSll4cm8yR0JiYXBWeE1FUXo3VlJJNzB1clJPbnNXMlZlMzFHbmVxdHdVMWh5VFlCVW14M0ljdzY1alJtRFlyRUI2Zlhpa1pmTVNYczI3M0lCby1YR1hCSWJacWdpWEdN?oc=5",
-      "source": "DancehallMag",
-      "published": "2026-12-05T13:22:58+00:00",
-      "summary": "Drake’s Lawyer Tells Appeals Court Kendrick Lamar’s ‘Not Like Us’ ‘Crossed a Line’ DancehallMag",
-      "categories": [
-        "legal_drama"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Appeals Judges Skeptical of Drake’s Lawsuit Over Kendrick Lamar’s “Not Like Us”",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM1VUYVNHREdkUWd0M3R1dUU4MS1jV0FMc3gtM1A0OW0zRDU5a0VmRmMyQlIwS0d3RWNlNDdPRndyRzBfdFNwdXR5cWN4cGhPWUxlbU5oZ0RtSWlxX0RldGxlU2VNR00zWXRNdkxTV2VrQ3BoWkcyd1gwSDlvMnV2bFVSNHBqd2YxTlVpSUwzeWZLMUFUMm5WMnlB?oc=5",
-      "source": "The Eastern Herald",
-      "published": "2026-12-05T12:54:21+00:00",
-      "summary": "Appeals Judges Skeptical of Drake’s Lawsuit Over Kendrick Lamar’s “Not Like Us” The Eastern Herald",
-      "categories": [
-        "legal_drama"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "When did Kendrick Lamar’s GNX release? Details explored after rapper’s album disappears from Apple Music",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRVY0S3RzMHFCRGVFU20xbzcwcUNqTjZraF8xR1FfLU0wOXJ1SHJlUnJ4MWpMSXppcnlOekZ0b29DZUc4YUswLXFSWmxRdzdVOEh2eTZFWm1EY1hOY3FnM2g2SmdDU3BpSEdQc1picG5aWG1xMUlCZ1l3MFhXNm94alVlMHdYcmtwVjlUSlgxOXlDdWs5bmFhQk5wNUI2bi0xWmY4ME9LOXNHUnNZNUFidVZCVmlvcWw3dC1sRU9zMmt4aHQycXRaT3Mwbm4ta1FEOTY3cHFn?oc=5",
-      "source": "primetimer.com",
-      "published": "2026-12-05T12:54:00+00:00",
-      "summary": "When did Kendrick Lamar’s GNX release? Details explored after rapper’s album disappears from Apple Music primetimer.com",
+      "title": "Taylor Swift and Travis Kelce Guest Leaks New Wedding Detail",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZDhqMVM4R0xSeC1vbjVkbVd6UDRYc1V3aHJRX1BTZExDbFIzZEhvXzJDQjZoWFA4T2l4QkladjJHaEtPRGhURFZsd1JhZ3J0amdLWDJhY0VPMkk2dzM0Q2ZrWjIxR2VEWW9mZkpjQ0U5U19UYzczUHNyNjVXWHVCQXplUEF6aElHb25VM2tZSFVfTWZfNzBDTEF4NXBBTXJPaWlqYw?oc=5",
+      "source": "Sports Illustrated",
+      "published": "2026-12-05T14:00:00+00:00",
+      "summary": "Taylor Swift and Travis Kelce Guest Leaks New Wedding Detail Sports Illustrated",
       "categories": [
         "other"
       ],
       "artists": [
-        "Kendrick Lamar"
+        "Taylor Swift"
       ]
     },
     {
@@ -1119,19 +1729,6 @@
       ]
     },
     {
-      "title": "Drake Faces Judicial Pushback In Appeal Over Kendrick Lamar’s ‘Not Like Us’",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVlpyaUVfcERXRTVmWmVXUnN2c2dmdlNoNFJNV0k1V0tHVXhkZkFEOUpJY2hRbW5vZjV4UTlQUjlWZ1RocGJxNjRkX1I2bjBTMlpycFhhZjhPRXUzMmhmU0FRMnFOWkhJODl1dmotbkV4TkZZN1RFeDUwZXRyS0tzM1ZNMHlWbTNxUnpnT1dTczRNTkpfQUp1eUdfOA?oc=5",
-      "source": "LEADERSHIP Newspapers",
-      "published": "2026-12-05T11:44:45+00:00",
-      "summary": "Drake Faces Judicial Pushback In Appeal Over Kendrick Lamar’s ‘Not Like Us’ LEADERSHIP Newspapers",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
       "title": "Post Malone Debuts New Song During FIFA World Cup 2026 Final Closing Ceremony",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNEVLc2NJRklyUk1sZlRPcm1yX3AzU0JGNkRkZksxUkthZW51YTlEcENfd2pPeHQ1LTdoeHhhY0x0TGV6X3duWEpvckxZYXRWZ2hkYl9URXVsMUdOeTYzRUVzQ0g2Xzk0OXhOamlkR0psUHVIdWZZV3ZodVRyRHE4RWlSOTI3aHN1YUJJV1lzUXhkZmJjN2FkNS1sWER1UmJ5TG5pZmxvVWN5bDTSAasBQVVfeXFMUDRFS3NjSUZJclJNbGZUT3Jtcl9wM1NCRjZEZGZLMVJLYWVudWE5RHBDX3dqT3h0NS03aHh4YWNMdExlel93blhKb3JMWWF0VmdoZGJfVEV1bDFHTnk2M0VFc0NINl85NDl4TmppZEdKbFB1SHVmWVd2aHVUckRxOEVpUjkyN2hzdWFCSVdZc1F4ZGZiYzdhZDUtbFhEdVJieUxuaWZsb1VjeWw0?oc=5",
       "source": "Time Bulletin",
@@ -1145,29 +1742,16 @@
       ]
     },
     {
-      "title": "Drake appeals to revive defamation suit against Kendrick Lamar",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSHdVX0NNeTliWU0xUThwNlF6bndGSThOM05MODBick14UHNOcTlzUjZPUEYzVWZzb0oxS0hGNmRVZ2lCZjR1UXVDNUJEbjNPak9GbVBocDdKODBzZUdYcm5Gb1FTR2NzUlRZWFdHZ2tZcDk3WWRlbF91UmJlc2oyc3BjR01rMi1WZXF5cFhRWG9pYzRFenpORWljTnBPLW9ZTnhvTmpGbmVjLUk?oc=5",
-      "source": "NewsBytes",
-      "published": "2026-12-05T11:00:07+00:00",
-      "summary": "Drake appeals to revive defamation suit against Kendrick Lamar NewsBytes",
+      "title": "‘Insulting’ – Travis Kelce told his reputation has been hurt by marrying Taylor Swift",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONjhIcDBNakhoWWdYNHNIZnlKNk1EbXhnMmVFaThYUkFlYmx1cUdNaktycV9mTUFwNHpMQTRaeVdrVHRVZGs3c2lUNi1uSjZYUHMyTWp4VVJjazJtLUNWM19BejhUM2dDaks0R1FLYVp3UE9Yd3VYUUh3WVBkRGQ2V2prTjF0TlBjVGcyN3cxQUlxVkNBOHc?oc=5",
+      "source": "Yahoo Sports",
+      "published": "2026-12-05T10:35:00+00:00",
+      "summary": "‘Insulting’ – Travis Kelce told his reputation has been hurt by marrying Taylor Swift Yahoo Sports",
       "categories": [
         "other"
       ],
       "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Drake's lawyers hit back at Kendrick Lamar's 'Not Like Us' in court",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQklqWGprTG9scFl0MGdvdnVNTFFYM3pudm84ZzB5LXVzbUV0ekY4bTY2Mkhyc0JTQjBpTTZPVDFVLWFoUlEyTnU0d3lJeDJtdVRpQ3VMRVpkcV9KVl82eXdwQ2xkZWNhM2s2ZlJ2VWJ4bngwb2FCeVFqM2NTZjBScnpNeG80Rlh3OWRuaHAzRERUcUt4d3luaXg4d0hIZw?oc=5",
-      "source": "Jang",
-      "published": "2026-12-05T10:20:45+00:00",
-      "summary": "Drake's lawyers hit back at Kendrick Lamar's 'Not Like Us' in court Jang",
-      "categories": [
-        "legal_drama"
-      ],
-      "artists": [
-        "Kendrick Lamar"
+        "Taylor Swift"
       ]
     },
     {
@@ -1197,11 +1781,11 @@
       ]
     },
     {
-      "title": "Brian May thinks Rory Gallagher is the greatest guitarist of all time. So why wasn’t he more successful?",
+      "title": "The guitarist Brian May considered the best of the 1970s",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0JUeHoyRlN3ZUgtd05vaUNQQVA0UEpWMTdsM1Y0SWhfM041b3RUVW9FWEpHdnZQSDE2NFV1UUZZQjR3UVNBM2N6TURZRlZLc2VkQldFT2lnSlQ5WFpaRzlWbmZlejV2R1R3eFR4SU1naGZDYkNOZHhZdXR4bVNxOG0xXy1jRWRDNU12elJPZG15NGQ0THZFVnNVM0RzX0drTzZSYXRwYXZUMDA3bGtXZkxRaVNVSDJMeUlOUlE2c2VsVFNRTklJZzEwaw?oc=5",
       "source": "Far Out Magazine",
       "published": "2026-12-05T06:30:00+00:00",
-      "summary": "Brian May thinks Rory Gallagher is the greatest guitarist of all time. So why wasn’t he more successful? Far Out Magazine",
+      "summary": "The guitarist Brian May considered the best of the 1970s Far Out Magazine",
       "categories": [
         "other"
       ],
@@ -1223,19 +1807,6 @@
       ]
     },
     {
-      "title": "Appeals Court Throws Shade at Drake’s Attempt To Sue Over Kendrick Lamar Calling Him a ‘Pedophile’",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMUZ2N1lPU0xUSU9MZHR6RVEyN0wzQ2ItU0QyTWxuQ2stU19DMDBrRTNud0JTblJOdGtDQWNxaTl6WE9tLUJzUU15S2tFM3gxZnl6dHVjLXctV3hYMU1yM1BPTWNaQXNuRmRVUGg2VEljOGJvVXJ1Vl92MEtEaTdKOVlrVWFxeGtmRXV3V2NKN3hRcWcwblJlNmtKcUdsQVJjdVd0ZUhUVC1MSEd2QlhSVWt0bzZOanlveEs3TjExVmROUG8?oc=5",
-      "source": "The New York Sun",
-      "published": "2026-12-05T02:50:00+00:00",
-      "summary": "Appeals Court Throws Shade at Drake’s Attempt To Sue Over Kendrick Lamar Calling Him a ‘Pedophile’ The New York Sun",
-      "categories": [
-        "legal_drama"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
       "title": "Post Malone, HARDY Set to Headline Salute 250 Concert in Columbus",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYlVHRUpHNDkxckhnSExCZzkyXzAxUzhqZ3hkVUxEN1daWFMtUVE2QkxZeU5Nc21VTDNCV3ZZT1dLWDB2VUNZeTRjdHE0eWRZSFJjbGVqVGRqRW9JM1RDRnVkTjQ1MGd5Ry1yNGcwUnFsZFVhOERWN21rY0hTSW5QUkd0TWRDLW1N?oc=5",
       "source": "TicketNews",
@@ -1254,6 +1825,19 @@
       "source": "Hung Up | Hunter Harris",
       "published": "2026-12-05T00:14:30+00:00",
       "summary": "Taylor Swift Makes Her Triumphant Return To The Written Word Hung Up | Hunter Harris",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift pregnancy odds: The internet is betting on a bump",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDh0Z2puQkpjX2tGRGRaWENwalZtbWNJZmtUQ0h5M2RSZHlfWjdRbXFPNUVDRHQ3Sm4wNzhOZmRpUHdWLWVUaGdkamthZS0ySUpXMDRlUThWUTZINFZJT0JEVk1GbENHU0NxOHFFM1BmVTFCUkJZWUpOQjBHWkZxR2tNbGg2WlRpS1Nxa2VRcnNZeFk?oc=5",
+      "source": "Fox News",
+      "published": "2026-12-05T00:07:10+00:00",
+      "summary": "Taylor Swift pregnancy odds: The internet is betting on a bump Fox News",
       "categories": [
         "other"
       ],
@@ -1340,16 +1924,16 @@
       ]
     },
     {
-      "title": "Drake’s lawyer tells court Kendrick Lamar diss track crossed a line with ‘pedophile’ claims",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRXlPcG41MVk0M28wUFVYMXJiRlJzekl1VXM2Y1VNUDRyd3d4MGVjTkY3QjNtNHFtZnFPZmtVTVpzSlhYZkNZRkxOZkdNZG9faXNfcXlmaXlFMHlRNnp0Z08tclV0MHJXX2hlN3Q4SGxnckZXbk1lUDNVT0ROelVKMV9KN2RLWmxPVEpaX2ttd2FsYWltVF9CZFhxQXluSkpWS09ZeUpaa0VEd1U?oc=5",
-      "source": "The Independent",
-      "published": "2026-12-04T21:43:00+00:00",
-      "summary": "Drake’s lawyer tells court Kendrick Lamar diss track crossed a line with ‘pedophile’ claims The Independent",
+      "title": "The Lessons Taylor Swift and Pedro Pascal Taught Us This Week",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeVRxNjZKTlc3M1pVX3d1azVBUXBEVHFsMGJhWUdWTkFaT1ZBRnhaV0JCcU1hTVlXQ2hFTTZvcFQ5UFNTaEx2M2ltWXRfSEpIX2hUbGdkaWFIQ3IydUUzazdEQUdYX3pZMUxjTFFJVko0WFZZM2tsM0ZPRERpNkVDMVAyRkNSajV4TTVrbFFBNE5CUlg5Tmw0TDE2V2YtRWdjVGc?oc=5",
+      "source": "The Daily Beast",
+      "published": "2026-12-04T21:35:13+00:00",
+      "summary": "The Lessons Taylor Swift and Pedro Pascal Taught Us This Week The Daily Beast",
       "categories": [
-        "legal_drama"
+        "other"
       ],
       "artists": [
-        "Kendrick Lamar"
+        "Taylor Swift"
       ]
     },
     {
@@ -1358,6 +1942,19 @@
       "source": "KCTV",
       "published": "2026-12-04T21:30:00+00:00",
       "summary": "Want Taylor Swift’s Chiefs sweater? Kansas City shop says there’s a chance KCTV",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift wore $12K earrings with connection to Travis Kelce wedding at Chiefs vs. Rams game",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWGhNTUV2VXB1bHdtczk1Y0hfUkVvVVV2UmVUdXJVU2s4YVd6dzgyZHltNEhqcXdXT2dpNmtFUi1hVmxwY2dLNE9MTGtJLTc0aklfMnFXalBLNzFILXZIQkVPdGNFZFpvdDhQaXJka20yUEVXUEkwWW1QOWN6Q3BiX0xXcjI5T25Mdl92dmRIb0tZOGZfQXo3NUMxdkVpek9TN1JzckdwRG1OSWM0bkNERFhvNmIxUFlqQVhkVFVBbXoxWmhqV2cxZjJ5S0U?oc=5",
+      "source": "Page Six",
+      "published": "2026-12-04T19:56:00+00:00",
+      "summary": "Taylor Swift wore $12K earrings with connection to Travis Kelce wedding at Chiefs vs. Rams game Page Six",
       "categories": [
         "other"
       ],
@@ -1392,45 +1989,6 @@
       ]
     },
     {
-      "title": "Judge Grills Drake and His Team Over Kendrick Lamar ‘Not Like Us’ Lawsuit",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR3hNNzRpZ1hKaWlHMkdwOFh3UEltbkt1VTZMNlhNM1Y4NklYTURkSTNXUWRNb25uaWNMS2hnSlFJLWI0cmlrUkVITkZLTV9pcXc3V0p4cC1IUkFaTkx6a3pCbF9SYXE5a0tSdHJoYUhSUFdiOWxZSFhZNzVUb3FxTTEtUi1kREdmSGZQQnNxbFVkYllEb2Jwa2s4bGl3UGFtM2syNFlFVQ?oc=5",
-      "source": "VICE",
-      "published": "2026-12-04T19:13:58+00:00",
-      "summary": "Judge Grills Drake and His Team Over Kendrick Lamar ‘Not Like Us’ Lawsuit VICE",
-      "categories": [
-        "legal_drama"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Drake faces appellate pushback in bid to revive suit over Kendrick Lamar diss track",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMVNfdlRXT0VjclNxZTN2bFBTMW1YSy1pUTgxQk13ZnlTNVNiUVJxaGlnVWVEX2w1Vi0teGI0a3JaODd0M1M1WmU5X2RNSzlLbkh6N1dYc3ZubWZSaDlLNC1nSUFtY2NNSlRXakI4NjRzSkVFQTJDT3VYNTFIWWZ5WDRzYzVUWmF1N1NFR05iWUdaZENjZkFQQm5mWHBVLW5CUm9zTkEyNU9ZYnB2ZUhXeVVjQUZsQQ?oc=5",
-      "source": "Courthouse News Service",
-      "published": "2026-12-04T19:00:43+00:00",
-      "summary": "Drake faces appellate pushback in bid to revive suit over Kendrick Lamar diss track Courthouse News Service",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Music Drake Kendrick Lamar",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbWF2cFRtTDRPbHhoMGZKN0dUZGtaRnROZG5ZcUpCZFRzUjlmN0ZqN2M5LUtMZmtmV2lqTFE3R1VObzA0Wm01Wk5LSVhYRmFFTllKeXdWZmRza0dOQXZFdm8zYWVxN3VnMHl2LU1xZ2hVZ1VfWUpSTGtiMkY3N0YzU1l2LWxPNXp1R1FQeDdGWDhZZzZZVG1pYlh3LXo5enVRTlQxOWwyMjlYbktMYjRRMkFIR3ZEdGQwRlV6akQzdjJ5SE0?oc=5",
-      "source": "Washington Times Herald",
-      "published": "2026-12-04T18:35:42+00:00",
-      "summary": "Music Drake Kendrick Lamar Washington Times Herald",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
       "title": "Taylor Swift Video Sparks Debate Over Pregnancy Speculation",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLVBoRVBxakQ5MGhtaEpHQVRjNWl2X2ZIRWNwZnRWYlduSTM5OEQ4S2E1U0s5b0h0c2R3TXJFYkNvc05pRzJKM0xoYUR3ZTRDdHZSR0hhX0d6OWJLQzNWOFJOcDl3bXNSRnVVZmtqdVVfUm9weWhkeUo5akNaVnltYmtDR0VDeUI4T2ozb0ZLNUo3RGV0cVlYbg?oc=5",
       "source": "Newsweek",
@@ -1444,11 +2002,11 @@
       ]
     },
     {
-      "title": "Taylor Swift’s Baggy Sweater Sends Rumor Mill Into Overdrive",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFVkTVJBRXVLX0FISEhKUE84NW8wc1d1SUF4MjA3eXV6SWhTaEdIS25Bb002aUlqRlV0VEFZNFFZeUdVcXlMeWI3NlNsaU05enh4OHZhTnJtclRlSnBxX3ZIdGR5dUVEdkFsVDBkVnN5aDFZVmFXUXRITHVtdXBwRTBZMk1iLUZWdmJNUXJtd1BXRE91?oc=5",
-      "source": "The Daily Beast",
-      "published": "2026-12-04T17:33:17+00:00",
-      "summary": "Taylor Swift’s Baggy Sweater Sends Rumor Mill Into Overdrive The Daily Beast",
+      "title": "Taylor Swift rocks oversized sweater at Chiefs game with Dakota Johnson",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWTFtZ0stNks1OEdCSExKbC11enRMeU90S3VJaW92UHpVU0V4TjliQlAtdHlsNkZILWZGQnFSYlloNTNNRXZIQjhfZk9idUFoWW9WZWIxajFWaDh2QkRlcWJKaldQWFlhc1FMclZkNlB0SE96LUlKNXY5U0thU0tNY3JDd050SzYzTklrRzZFN2pkWFN2RG1YQzdsM0RMNWktVVlQdVluS3BvcHZCUkNMWXM3NWI?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-04T18:18:00+00:00",
+      "summary": "Taylor Swift rocks oversized sweater at Chiefs game with Dakota Johnson USA Today",
       "categories": [
         "other"
       ],
@@ -1457,16 +2015,29 @@
       ]
     },
     {
-      "title": "‘It Would Be Crazy’: Judge Questions Drake’s Lawsuit Over Kendrick Lamar’s ‘Not Like Us’ at Big Hearing",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0hBbW91eVpkb05OS09ZamdDd3l6djZjd3dXTllFM0NpT00xNTlpOHFSZUMwN0FURFF6WDRmM1daczJCdFQxTTRVNWlWXzQzZ0hlRmd4eEE1NVFYa2M1bFdWdXZlTmxubkNtdWQyOV9ib2V3NFRsLTdydmNfNTA2amR6aGtQZko5a0tfdUJzdllQejEt?oc=5",
-      "source": "Billboard",
-      "published": "2026-12-04T17:19:57+00:00",
-      "summary": "‘It Would Be Crazy’: Judge Questions Drake’s Lawsuit Over Kendrick Lamar’s ‘Not Like Us’ at Big Hearing Billboard",
+      "title": "Taylor Swift’s Hair Bow Is the Perfect Holiday Hair Accessory",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVUVWd2tRMDZuYWxMRURQU3g1RHRJUW5mb2FiSHZnUVl5RnJWMEhMLU1yZzR6M1F4QUR0OVJQVTBGdEVQdGd6dV9BMmFadWFBZmFUaHpscmJUWFM3RjU5Sk1SamEtTm1rQWNXVHQtWFNnbThtMGlZNWx2a0pwd0l1Qg?oc=5",
+      "source": "Harper's BAZAAR",
+      "published": "2026-12-04T18:14:22+00:00",
+      "summary": "Taylor Swift’s Hair Bow Is the Perfect Holiday Hair Accessory Harper's BAZAAR",
       "categories": [
-        "legal_drama"
+        "other"
       ],
       "artists": [
-        "Kendrick Lamar"
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Pregnant Brittany Mahomes Hangs Out in Taylor Swift’s Starry Suite During Chiefs Win",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTVNLcmwxZ2xxUU1zZUN4UWhma2g1SFNtWWYzZHY0cUpocTRpUldpR0YxckF6dG1sNFdmclpvUnVhTUZBOXhBNHZCS1JLUVlHQWV0YmZjbXFuRm1mQ2dvWTFMTWRLazZRcHVjWGQ0VnhkTlBQb2s0UndRQTZYMXBEQTdkLXB4WmdTYURMLW9ndFA1SGlqYjd4TEFB?oc=5",
+      "source": "People.com",
+      "published": "2026-12-04T18:01:29+00:00",
+      "summary": "Pregnant Brittany Mahomes Hangs Out in Taylor Swift’s Starry Suite During Chiefs Win People.com",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
       ]
     },
     {
@@ -1480,6 +2051,19 @@
       ],
       "artists": [
         "Breaking Benjamin"
+      ]
+    },
+    {
+      "title": "Taylor Swift Dances with Matthew Stafford’s Daughters at Chiefs Game",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU0tjZ3JZeDJidnNaaENKUmVTNzJwaXpvcWMyQUFudHBaQVdKTVNyR0ZUdzhnQ2xQZTBpQmRyV0JVWTNlUjVsNGt5d2FGbGRMd2VDMXZrVUxoMGJaMzg2OXQwY3B5N1FMbElKUWJNS0FKUGE3c09HWFhEVk5xOHc0XzdfYnpTVmFlM1M5b24xSnViWDVGSTZvcF9lUGlCa1hnMXdzTk54T21kME53?oc=5",
+      "source": "People.com",
+      "published": "2026-12-04T16:39:55+00:00",
+      "summary": "Taylor Swift Dances with Matthew Stafford’s Daughters at Chiefs Game People.com",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
       ]
     },
     {
@@ -1627,6 +2211,19 @@
       ]
     },
     {
+      "title": "Max Strus’ random appearance in Taylor Swift’s celebrity-filled suite stunned fans",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMGNaQWJvOGFpQkhPdHFhVE9hTHR3WmdjUndXbWZGLTZnNE9oaFNEeHl6N0laT1BnZFRMaHFRM3VmSnB6SUduM2xlanpYZWVMLUxIS3BRRGpqR0RFbVB2Mmc0eXZPMHAtRVBuOXVZSE9QZ3BLWVItLTEzbEtjS09uTjBRc1ppMXpvUEd0TTZHWGd6LXd6cGV2dU0tcG9xSHZIVkgzbnp6TFkwWEJQQkVzYWczWld2QXVCUHc?oc=5",
+      "source": "New York Post",
+      "published": "2026-12-04T14:03:00+00:00",
+      "summary": "Max Strus’ random appearance in Taylor Swift’s celebrity-filled suite stunned fans New York Post",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
       "title": "Breaking Benjamin Announce First Album in Nine Years, Unleash “Through the White”: Stream",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT09ZS2ZiMmdMZlA4MmxZSmZGWmhXbThnQnF1cEN6MnlVX0RnUEhyTFF2b25scHB0LVY1dmNLVmp4em1kVTJncG9ocUhxT29aNElWRG9fd1FzZnNROVlQMWZsTEFvWGRzNFh5QzZzRHdNT2JMZHJmSzBiSk5pZ180V1NSbzBOUjVYMEhv?oc=5",
       "source": "Consequence of Sound",
@@ -1731,19 +2328,6 @@
       ]
     },
     {
-      "title": "Watch: OZZY Performs with POST MALONE At The American Music Awards on ABC",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXYzMDRNRm51QzlGaXlWcEFlbmU1aEhOOE5hOTNJNHlWXzV6emltQjU5Sml4NkVoRloyX0RBdmRiajkwU2Ria2ttNUtkU1pEQ285S2tuVzdMVzI4TGxUWnZvNy1nc3R6T1VkTWppMS1RRWNYbENFbFZuMFIxWEJMTmQxQ2VveWxMdHVTM01ndW5MUDdWd0RnU0hYbnAwazFhd3hSWW5Ccw?oc=5",
-      "source": "Metal Injection",
-      "published": "2026-12-04T08:00:00+00:00",
-      "summary": "Watch: OZZY Performs with POST MALONE At The American Music Awards on ABC Metal Injection",
-      "categories": [
-        "awards_charts"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
       "title": "Breaking Benjamin Announce First New Album In Nearly A Decade, Debut New Single “Through The White”",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaa0JuWm5SQ1lnbjk3TmVBd0E0ai12VkRGTmJjS09DTk5VS0pRaWtMRTFDdlVVTlBqUjRHN29MaktJR0FZVkdCVDNoMjBsMG5mTHVESlV0UzhIcW9pWHptVV9MR1hOSkRRd3VYcnQ0R3dkTDNFZTRTR3Zn?oc=5",
       "source": "The Mosh Network",
@@ -1770,11 +2354,11 @@
       ]
     },
     {
-      "title": "Taylor Swift celebrates as Chiefs take sole possession of AFC West after edging Rams",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWWJSZUJGOGp6bC1BNXZXVHdJbThyNUlEem5CSmsyYnVjSExpNUYtRVNhZjd6UHFZQURlbTAwV2VFVndndHpsT3FwUUtHanV2cFJtWVNwZWEtS0dWaEk4VHBOYjlLWEgyc21VRDc4SGZBTXRoRzY2VFNQeUhSd0s5Yl9McVAwR3NsSG5KSWlTekdDUQ?oc=5",
-      "source": "Yahoo Sports",
-      "published": "2026-12-04T04:49:00+00:00",
-      "summary": "Taylor Swift celebrates as Chiefs take sole possession of AFC West after edging Rams Yahoo Sports",
+      "title": "KC store blown away to see Taylor Swift wearing their sweater at Chiefs game",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYmg0ZnhxZUZMTDlqRzE4OHc0Sk5VTlRhd2tWaDVyd0dCeGFmQUI1UmpMNHNDd1dKMUs1ZkdINmg4dF9GbnFraWV4ZTMwbDRjNjJSaHM3dzcteldrZTFkTUNZUWF3OURMTi1ybS16X2p0TUI0ZXJpMzRwS2pVLWpDcVI0YTFGSDVFUWo2S3psNzVVZ9IBkgFBVV95cUxNTDVMVkpBejJKVS11d0xONnBMbjAtNzZPeDNYRldpTUJnWml5NkdJcEZFTWc5U1FhNTNveFkza1RGZnRsY1VJMkVkcTV4M3Y5MHczRFdmc2dpdEtaR3pULWhaVlVVMmJidUlOU3V6XzhXT014ek9VMTAxdnVzSlc0WGpZem5NTFJhdHoxbEh1NjhWQQ?oc=5",
+      "source": "Kansas City Star",
+      "published": "2026-12-04T04:05:00+00:00",
+      "summary": "KC store blown away to see Taylor Swift wearing their sweater at Chiefs game Kansas City Star",
       "categories": [
         "other"
       ],
@@ -1783,11 +2367,11 @@
       ]
     },
     {
-      "title": "KC store blown away to see Taylor Swift wearing their sweater at Chiefs game",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYmg0ZnhxZUZMTDlqRzE4OHc0Sk5VTlRhd2tWaDVyd0dCeGFmQUI1UmpMNHNDd1dKMUs1ZkdINmg4dF9GbnFraWV4ZTMwbDRjNjJSaHM3dzcteldrZTFkTUNZUWF3OURMTi1ybS16X2p0TUI0ZXJpMzRwS2pVLWpDcVI0YTFGSDVFUWo2S3psNzVVZ9IBkgFBVV95cUxNTDVMVkpBejJKVS11d0xONnBMbjAtNzZPeDNYRldpTUJnWml5NkdJcEZFTWc5U1FhNTNveFkza1RGZnRsY1VJMkVkcTV4M3Y5MHczRFdmc2dpdEtaR3pULWhaVlVVMmJidUlOU3V6XzhXT014ek9VMTAxdnVzSlc0WGpZem5NTFJhdHoxbEh1NjhWQQ?oc=5",
-      "source": "Kansas City Star",
-      "published": "2026-12-04T04:05:00+00:00",
-      "summary": "KC store blown away to see Taylor Swift wearing their sweater at Chiefs game Kansas City Star",
+      "title": "Machine Gun Kelly and Dakota Johnson join Taylor Swift at Kansas City Chiefs game",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUFkVkJ4OWlXV3BIYTRJMGtCS2RuN21LdThITl9uZDdRMUtrSjRZZUR6UVN6WC1QR2ZaSHJ1R3QzekhWQ0wyWmhlcWcxeUtnZ0pBa2g5QVQydTNDcGNvYkpUcDNZTnJsSVptUU5kVlRra0tUX2lYZjRVZDJldkJfTUpQY2MybjdlblNkUFlIYjRiUnFlX19nWmhSaGIwck0?oc=5",
+      "source": "Entertainment Weekly",
+      "published": "2026-12-04T03:57:25+00:00",
+      "summary": "Machine Gun Kelly and Dakota Johnson join Taylor Swift at Kansas City Chiefs game Entertainment Weekly",
       "categories": [
         "other"
       ],
@@ -1835,16 +2419,42 @@
       ]
     },
     {
-      "title": "Post Malone to headline New Year's Eve concert following NHL Winter Classic in Utah",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeFFDaWVhVkh4NFRzSXN1X2dXZ1Roek41ZEdxZnRSa2trSlN2ZXR2NnZBRy1lMGNGLVBIQXo0Mm5kSHBpMmZaQlhnU21ZLThIeGxpRDY5dS10SDZLVXR6YjVHbVZrRkdXQS1Vbl8yZVh2endVQXhhNGkyaV9fYVFha2xkSjRGcTNPWDZSTDFZaElaZDF3VTFVNzBlRTZ3UllMSFFEUkY0cFpLWW1tbXJRLVBQRlBNc0c0eGNYUjJ6TFpVR3l5blE?oc=5",
-      "source": "KUTV",
-      "published": "2026-12-04T02:29:51+00:00",
-      "summary": "Post Malone to headline New Year's Eve concert following NHL Winter Classic in Utah KUTV",
+      "title": "Taylor Swift Scores Front Row Seat to Dakota Johnson, MGK’s Chiefs Date Night",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTNuRTEwWVdwWlp3YV9nNnVSTkhiaGZXV3RkNGdkNlBudEluam53R3lRMnp0UjlfN21fZmhsb2FNNUFQeXM4UmN2Nm1aRjNQYkJmWlEySE93RTA4LVh1UWN6UUNzUkpBNHJnRTZmWDRkVzJ1R1Q4Z0RJVGlvRXNVVjY3TEx5NjU5bWlrZXlpbXJnNURkRm1fNExuSTVqTHJaWVdTWDhBekZObUNL?oc=5",
+      "source": "E! News",
+      "published": "2026-12-04T02:33:00+00:00",
+      "summary": "Taylor Swift Scores Front Row Seat to Dakota Johnson, MGK’s Chiefs Date Night E! News",
       "categories": [
         "other"
       ],
       "artists": [
-        "Post Malone"
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift beams as she and A-list pal Dakota Johnson cheer on Travis Kelce at Chiefs vs. Rams game",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUlpzUzhaZGN4NVk0TVFDV01CbHFMdUNIRXllNUJ6TC00Q0phNF9ERk8zWWhTTGh5N3JCcldlWGhtT0dOUHV2ZzRuMFloaHloWVZwbUZhMnJJMVEtV2Y4eldOYTQ5UmdtNGxQcFNJWjYyN25ScVhFajROMWx6UjRTeEw4Y2tYRjE4QWFac2d4OXN4aDNYZ1JXUVJlYTVyV00tYXlTOUYyNmJBR2hBTVNiX240dEdLc0tkcTNCM2VTV2lSNzktNUhrcUQ5eW1kbWRhREt6WTZYQ1BWaUxQcDRJ?oc=5",
+      "source": "Page Six",
+      "published": "2026-12-04T02:20:00+00:00",
+      "summary": "Taylor Swift beams as she and A-list pal Dakota Johnson cheer on Travis Kelce at Chiefs vs. Rams game Page Six",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift gets cozy in vintage Chiefs sweater at Rams game",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYnlKaWZuQVFOWkUtVHUtVDJDY21KekRNUnhCSnN0eHdNWGt3R3EyLS1nemxLR2l0MU5LSkpIbkw4Uk1RSFR1c3FKWkUtRmNoa0tVNEI2LS01eGRqV1hwN1ptWUVNQnBZTlgtRDBuclhWVjFjR2sza3FrOW0yVENvTVBQMzV2ajNlN0ZoM2ZEZW5pTHlUZWlwYkFLTG1XT1B6?oc=5",
+      "source": "Page Six",
+      "published": "2026-12-04T02:19:00+00:00",
+      "summary": "Taylor Swift gets cozy in vintage Chiefs sweater at Rams game Page Six",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
       ]
     },
     {
@@ -1853,6 +2463,32 @@
       "source": "Kansas City Star",
       "published": "2026-12-04T02:15:00+00:00",
       "summary": "Why Taylor Swift attended her first Chiefs road game of the season Thursday Kansas City Star",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift in attendance as husband Travis Kelce’s Chiefs face Rams in LA",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSWZnNVVyNzdJU3d5NzlDMEswVVhQUlhWdWtZSVZ4YXJNUml0RWQzRllOVDRCcGFBWFdRNVVlNGU2Z1R3aVhEa1ZrczNlV0pEMFoyV0VVUk5FelNZc2pLMEdVLUNJZ0czakFQR0E2bU4zWVBIaV9EUE5lYXQ4alRkeW9icTYwbDIwRjFLbGRCYm43SlpyV1Zib1U3ellJa2RCQWRWUU9TZEpNVmk4T0VHaTZR?oc=5",
+      "source": "New York Post",
+      "published": "2026-12-04T02:14:00+00:00",
+      "summary": "Taylor Swift in attendance as husband Travis Kelce’s Chiefs face Rams in LA New York Post",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Surprise! Taylor Swift Arrives at Chiefs Away Game Amid Rumors the Stadium Was Preparing for Her Arrival",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa2s2UE1GQkpCUC1Ja3N6ZGM5TmphUGgwUjZFR0Y5Ulo2TFFyZ3BDbVYzNGNBMVR5Um1TNElpMmVHZ2R2Rlp1UUo1ckpmanRXZldLNmRxcXY2eld5dlNlZkY4ZnBzYzJoa2NwZnNsdE50bzZTYVdsd3RaZlZ1eWIwTW85RE9ONUowb2ZJREVFUENHVjlvM0RIakN0dlBKYWduMVlFMTVPSQ?oc=5",
+      "source": "Cosmopolitan",
+      "published": "2026-12-04T01:39:00+00:00",
+      "summary": "Surprise! Taylor Swift Arrives at Chiefs Away Game Amid Rumors the Stadium Was Preparing for Her Arrival Cosmopolitan",
       "categories": [
         "other"
       ],
@@ -1887,19 +2523,6 @@
       ]
     },
     {
-      "title": "Nick Fuentes on Kendrick Lamar’s songs: “There's no melodies. It's not soulful. The production isn't good. It's a bunch of woke, conscious, rap fucking bullshit, Black people bullshit.”",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSmFGOWZDUERWcUdyYXlvSUZuMzVaUlZwVDRteDR5VkZZdEJqVkxfNzZNVkF6X1dqY1p4dE8xRGkzV0VDSXJVU0I0b1RHT2l1aUF0QWNQMW1rM0MweUdzZFo5YlpmV1cwaUJNOXZzUHJlUEQ5RjRPTXRmNDU1T3o2a05HdVBYMnN2TGp1RzNDbXdFNmVSZ284VDhEWXM1ZW1tUmdxMWFLelFSMnNxdThNYWtCdi1SOXgxQUFLVW1uQV92cG9raWc?oc=5",
-      "source": "Media Matters for America",
-      "published": "2026-12-03T23:30:06+00:00",
-      "summary": "Nick Fuentes on Kendrick Lamar’s songs: “There's no melodies. It's not soulful. The production isn't good. It's a bunch of woke, conscious, rap fucking bullshit, Black people bullshit.” Media Matters for America",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
       "title": "Breaking Benjamin brings heavy riffs and dark visuals to West Palm Beach",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQzZ4SERUSjcxY2p1VVpEZ1ZkSTFzOGx5QnN6RXJTSFRBeDBtc2RQNm5aT1VuLUNDYUdpTF83QkExOXpkODBiSFdjSGc2TWo3X2locGt3c2puUDRPM3ZlcEFjam1XcUFjRkU0MTJiRHVzUUt3cy1QZXQyRkVXdF9Jb0JNTVZ3djJDOS1vUDhQZjQyRklza2x1UTRncnJ1VDFMRXZTcFhWYWp6STRLaWpYTmVaUEo0U09Hdm1LQ2tHRWUwa0xjOVJFWEdIYUdNazZZU3pIZ05qQ0dlbm5DNGM5OEZlSUhEcE45RVhGZzlwSEYxRnd2NFZ1UXFXSkx0OHZXSEFZTm1OYw?oc=5",
       "source": "WPEC",
@@ -1926,19 +2549,6 @@
       ]
     },
     {
-      "title": "DAYSEEKER drop a version of \"Bloodlust\" ft BILMURI's Gabi Rose remixed by The Midnight",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMWNTQk5CSG92ME9oTUNaSWxRNkN5SGFjWTdUTkFtTklUX29YdUVsSk51N2pNTGFaeGdPRXVhaE9XNVZKcnpjQnJLZG1BZkRDdHR1OGUtVXBadkhsMkFyZmFEQ1ZkaUl5bHRqYjlLYmF6T193ZXhnR2w0RU53MjBNSjlpdHAxRmYxT3dKNXJHSGJNVXdqbW5odHJGNkx0STNLNGpiUGxwZU5DaTJYSlYtajYyMnJqX2s?oc=5",
-      "source": "Lambgoat",
-      "published": "2026-12-03T22:03:00+00:00",
-      "summary": "DAYSEEKER drop a version of \"Bloodlust\" ft BILMURI's Gabi Rose remixed by The Midnight Lambgoat",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Bilmuri"
-      ]
-    },
-    {
       "title": "Travis Kelce, Taylor Swift sang duet at their wedding and Chiefs star was 'good,' Julian Edelman says",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWhsZy1lUEZ1cDFXSWUyV2pvSVlyTWg2Q0RRSVNYZC1GRUlCNHhwSzBkeUlrRDRLSmEwaHNSaUc1N2ZKdjFWMDV2NGpPZG8wbFZwMkkweWN4d1BGYnUtV2tRZHNwblpwZXRudjIwc1pGYk9OVGF2WDhwOWFqOVU2bHlpNUduOEdHd25XSTVubHM1UUlHamQ1ZUtkUkZLWTZTT3N6MHZhcUZVX0taQ0RUYQ?oc=5",
       "source": "Fox News",
@@ -1949,19 +2559,6 @@
       ],
       "artists": [
         "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Can Drake Save His Lawsuit Over Kendrick Lamar’s ‘Not Like Us’? His Lawyers Are About to Try",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUFIzRXlvYnFlaVFpY2lEVE84ZUtxYWlyT0NpQk9YRWl5aHRacEN2YVZlalNMTXhnTGZGREU4Y20wTzRsRm5ic2tpaEdEeDZlQWFOVkRIQXNpQTU4aF9QZXlHNWxuMUdkNEpQS2J0NnI2TFBFb2NoT29DWFgzWUxaQmJaZUU3QVJMQnBYdndMZ0g?oc=5",
-      "source": "Billboard",
-      "published": "2026-12-03T20:46:50+00:00",
-      "summary": "Can Drake Save His Lawsuit Over Kendrick Lamar’s ‘Not Like Us’? His Lawyers Are About to Try Billboard",
-      "categories": [
-        "legal_drama"
-      ],
-      "artists": [
-        "Kendrick Lamar"
       ]
     },
     {
@@ -2004,19 +2601,6 @@
       ]
     },
     {
-      "title": "Kendrick Lamar Shares Thoughts on Wack Rappers, Ghostwriting, and Drake's Music",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZkpNajlScF9Sc09XWkZhaHJtcFMtUmtSTTVJQWxnNEkxV3p3UkhONks3bC1oNXBiRGQ5SFh1d3dYbGVGTEFPU3RjTk15SEZ0WVN2U3V5NURtN0RkN1UtbUZBVC00TFpoNXVVejZvSVNUUDItd1lXdWxqUUd6bXFQbVlEZG9qV3c0cEUyN2lVOW11ejk3OTF1bVNTdUw3dkN5YVl6U2ZYSjJYaDZ3NUpxN2t6T0tFQVl0NFE?oc=5",
-      "source": "Complex",
-      "published": "2026-12-03T15:25:02+00:00",
-      "summary": "Kendrick Lamar Shares Thoughts on Wack Rappers, Ghostwriting, and Drake's Music Complex",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
       "title": "Taylor Swift reveals the 'dumb' football question she asked Travis Kelce on their first date",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbXlybHhHR1ZWOEZlay1zbjlpMWl2OXBIaE85T19HZjlCS3l6WThWVmlNZWVmVU5HN2toZVBENWxHdlFpSFVrdjM0Q1gwbFp3QTRzVTF1bFpRaWNrcy1ic0JtV184RUoxVENXei04cC1tUmhaMmZWV0cyQ3E5cXN0dTVaZnVPZDhIZDllcWoxVEJGazNOeG5qbDNyeW5WSF9qMktaNHcxWXJYWFlqOE9wNFRrcWZrbzZCaXhoR200c1ZQZElvekdxSHdNUVJsWkRaZE9KVzNydWJOUQ?oc=5",
       "source": "Yahoo Sports",
@@ -2035,6 +2619,19 @@
       "source": "Ultimate Guitar",
       "published": "2026-12-03T13:29:55+00:00",
       "summary": "Don't Expect to Hear an Unedited Performance From '86: The Last Live Album Released During Freddie Mercury's Lifetime Ultimate Guitar",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "Watch: Rami Malek in a Freddie Mercury 'tache will allay all fears about him playing the Queen icon",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNalBCMmwxa3JxbkxJTmdNZHpLMEpPX01hSE5PVFBvS1dJcUNzbFdkSWlyb1I0VmRha0F6ZGkzMkd0ZDczSHRXdnVfdFBNQjRDOVl3VmdMZEFWa1FZVFdlN2p6bmlhQkFmeHJRaXdYMG90Rnd2dnVoZ2ZvQXNUT0pIaHpzX2V2T21MMTY5c2VqX3J1WGJkbHJDWmFzVlowSGFtT2d1VjBGMDNvWTF0Y25JZ1BydHZnaUs3WV9Xd2FFbjBMd0NPM255TlF0UTA3MUtjZGRlZEdXcWZYcG1ES3ZKNm1B?oc=5",
+      "source": "Entertainment.ie",
+      "published": "2026-12-03T10:29:40+00:00",
+      "summary": "Watch: Rami Malek in a Freddie Mercury 'tache will allay all fears about him playing the Queen icon Entertainment.ie",
       "categories": [
         "other"
       ],
@@ -2069,655 +2666,29 @@
       ]
     },
     {
-      "title": "Greta Gerwig References ‘The Screwtape Letters’ in Taylor Swift Tribute",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZGNtbnpGQXIxNFduWHBtTmdGVV9YMk9QY0UtZ043N013RmdyUFJsSDR2eWF5ZjNQaURTN1BzOVBNSkRkcXBQRjlYd0dNWmRkUEVuQi1Tc2pITFBDaW5CQkUtQWQ3MlBFMUxmZEV0RmpBZlRHNjBDMFFvOUJOZXB4R0J4bUZHTWZ6YzRvYVZTWFdtN1JUTnBBNlFoZktRR3dUOWUtaWs3QQ?oc=5",
-      "source": "NarniaWeb",
-      "published": "2026-12-03T02:51:17+00:00",
-      "summary": "Greta Gerwig References ‘The Screwtape Letters’ in Taylor Swift Tribute NarniaWeb",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Celebrity engagements of 2026: Savannah Chrisley, Post Malone, Tyler Cameron, Sam Smith and more",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMmZZOE5ybFhKUVo3UDMtb0xOT2pibFF2bHdIRVJHbkZCTmZPUWtFXzdrdk1nb0JETUxkN2RlTkVnS2lkMTdsWVFTdkozWlhZX1RkcEdUTjZyM3puWHNrX2JseHNzWm1IV05OV3pPeWJDSC0yWmFEQkp5WmpRejNDY3pvNHhaU3piT2hxTnp6VkZwMWZYTlFFM21HWGEyd1dlNWVhbg?oc=5",
-      "source": "Page Six",
-      "published": "2026-12-03T02:18:00+00:00",
-      "summary": "Celebrity engagements of 2026: Savannah Chrisley, Post Malone, Tyler Cameron, Sam Smith and more Page Six",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "I’m Rethinking My Holiday Party Outfits After Seeing Taylor Swift’s Latest Look — Similar Styles Start at $35",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOemRMOGkzNU9zRGtFN2N3eVRidXhvT2d5U3czQi1VLW5GRlNFWUJDM0t6dUxvcUtEMlBPbl9xUTVvVF9EMk1UMVoyZUZDcWlEeFFRaWNlX1VLM1RJMUhuMUttSnBLbkVlLTRQaGNucnhkN0RxaDBVNHlXdnFQazBId0ZHdw?oc=5",
-      "source": "People.com",
-      "published": "2026-12-03T01:30:00+00:00",
-      "summary": "I’m Rethinking My Holiday Party Outfits After Seeing Taylor Swift’s Latest Look — Similar Styles Start at $35 People.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Went From Being the ‘Least Experienced Person’ In a Room to Superstardom. What She’s Learned",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd2ZGNGtwOVM2ekE5X0d1dlRDV1pDVFZGRUd0TzYtenV0QlhHMTJySkpSUW5aLUhuNndNYUl1MktwakVuWU9LSWpKREtQRGJ4YmoyZTN5TDRBa05ka004ZGV5OElrT21hZkVuMjZXbE5pNGRLRXhXUExQVkpiaWtSMzdpdzF4b05JdEtsTUtWOXVmOTJGX2V6WXA4WmhtOWZMRS1HZVBRNmtETzkxTzdES3psbVJsNktVVmtF?oc=5",
-      "source": "TODAY.com",
-      "published": "2026-12-03T01:19:00+00:00",
-      "summary": "Taylor Swift Went From Being the ‘Least Experienced Person’ In a Room to Superstardom. What She’s Learned TODAY.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift talks Travis Kelce, wedding photos, first date in new interview",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT2pDNi00SVNaUFVhUTQ1TnlBUVVRRE5OMTkzb3FCZF9kS3h5RnBOY21aVkR0Y2E0NFgwZ1pIaGdWTXFCUzkzZjE5bHJHYW10bzFVRkE1RG1ydjhnekJWZFJPVzk5WEtnUkhoQmhXTWhXNmVWdmhvZUVNcWVzaXFLREpIWnkwMGNKREkyaUZNNmtuQ2hQNmhlVVY3SjQ?oc=5",
-      "source": "ESPN",
-      "published": "2026-12-03T00:43:00+00:00",
-      "summary": "Taylor Swift talks Travis Kelce, wedding photos, first date in new interview ESPN",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "How Did Queen Get Its Name? Freddie Mercury Had a Surprising Reason for Choosing It",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FZ05QSDdWMkVmS3FCVlhkMkN4My04S3ZjTEZHbEphZFBxNlY3MmtXUHdCNjNITUJHcVZnVEZ3aVRUUkh6ME5CVFdBdGdhSVhsVEx1ZDVSWU4tNlFsUnFPZFdpek03OWt2Qkdz?oc=5",
-      "source": "Parade Magazine",
-      "published": "2026-12-03T00:00:00+00:00",
-      "summary": "How Did Queen Get Its Name? Freddie Mercury Had a Surprising Reason for Choosing It Parade Magazine",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Greta Gerwig Says Taylor Swift Is the ‘Fastest Responder to Texts’ She’s Ever Met as She Presents Singer with Award",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTDFUekF4clFDUUM3MG9qZ1VVdlNMNDZrb0x0N3VRbHdfQWdmMjJjWXVwdmxnSDg2YUdXVzFsYmQyVU0zb2FLRFpVUjl3VmVSdFhSM3UyaFBmLUJxUE9ETzhMN216RzMzQmhtRF9iR0JxaEp1ZEwteDhYVGdIRUZWMXp5UQ?oc=5",
-      "source": "People.com",
-      "published": "2026-12-02T23:23:38+00:00",
-      "summary": "Greta Gerwig Says Taylor Swift Is the ‘Fastest Responder to Texts’ She’s Ever Met as She Presents Singer with Award People.com",
-      "categories": [
-        "awards_charts"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift’s Icy Pink Sugarplum Fairy Glam Is the Perfect Pop of Color for Winter",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNckZvV09yaXhhS1lDY0JmUk9KUWFvSEtEZF9obHBOQVpWT0MtMklnM2N1TUhDYzE2TXVoUFdacVdGNXpJUjJQOWVTalZyTFdkdGFqSW1jcl81c3lxbkdKbnRqVGNGUHBPUU55clh3WWd0djV6OUxKNGNoSVFBWGdTeWdRV1I1em9NdmN4ck9iSTdJOWJXTzdHaUZobE82RTBSZWc?oc=5",
-      "source": "WWD",
-      "published": "2026-12-02T23:02:08+00:00",
-      "summary": "Taylor Swift’s Icy Pink Sugarplum Fairy Glam Is the Perfect Pop of Color for Winter WWD",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "What Taylor Swift Thinks It Takes to Be a Leader",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTNwdExzZzFpYnQyT19JbVlWRVZIaW56MmZWNHZhVXFHUWFtMUlDejhfWk4wZHVMVTZXOWdpY21yV3FFZ0ExbXdIS0w5RHVFWXNxX1NLakJHVWs2OUNOZEE3UW04eE1WcmQyU3FubU1EQlN4dTR4ZDJzWm1NcE9udTFvU0N0MmF1VkhJNVVFazBnM1ZxZ2ZZOFg0LV9Kak9qbXp3ZjZfb0g4Y1NxQXJBZ3Utc1E2dw?oc=5",
-      "source": "Rolling Stone",
-      "published": "2026-12-02T22:54:33+00:00",
-      "summary": "What Taylor Swift Thinks It Takes to Be a Leader Rolling Stone",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift wins Hollywood leadership honor with Oscar in sight",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYTZRWTVvRldCcTBLUFlITHVCNXBjLTVkMkk5QkhGc21JV3diRkVKNklkVE5DZV9lSXVvUmluc1E2WUF2aGtzSDhISzZzZU5RbEtNTnhEMVM2eWJnNE1LSzlsTnRERDJlck9wbkRhU04za3NxMC0xQnU1cUFNZE9sSER6M0Y1Q3BqY19uMHBmRXFIR1ByTnBNMjFBV3M4ZmlPcy11OUNpWDk1ZWdRSi1Gc19xVEZOY0JGSmJweg?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-02T22:52:00+00:00",
-      "summary": "Taylor Swift wins Hollywood leadership honor with Oscar in sight Reuters",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Mary Beth Barone Pokes Fun at Taylor Swift’s Wedding, Says Her ‘Fans Scare the F–k Out of Me’ at THR Gala",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2F6Y2diR0ZWUVNfbEtXQzlIUXV4X2NHM01wbzJ6QTVVUUNKZ0FVUllUeXhweFBjcXZoVVJXNEJ5UFdzZDZUbUtZSTNQUFp0WXZiYmJieVZUbUtzallNeF9CRDFwRXV0LUtwcDBDTUVJYzBoTnEzNkdzdFRDc3daUWlfMGs1bzFzMnIxSXVfYmVzbEl3XzNkOGctMnFGQ2t6RUpvYy1FS0I?oc=5",
-      "source": "Billboard",
-      "published": "2026-12-02T22:41:15+00:00",
-      "summary": "Mary Beth Barone Pokes Fun at Taylor Swift’s Wedding, Says Her ‘Fans Scare the F–k Out of Me’ at THR Gala Billboard",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Opens Up About Travis Kelce Wedding For The First Time",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcnpBaDIxVG4yTTY1c2NjeS1YODJmWWkwYk1GZ2FMX3lZMFlRRmE3Wmp4cjJXZTlrT0lwLU8zbGZKQnFYNERWMWc2Wk9Vckl2bjdfd3JtOXBoaU5UenhRQjVtZnNDWHNZdjZkVUEwclBWOHJQSU9RZDR2b25tQjdDSXlIUkxUc2ptSjAzM0VTaHBTcV8tUEd4Y1NvMHpnZmotWkJTZUV6VTdVVlpWU1E?oc=5",
-      "source": "Sports Illustrated",
-      "published": "2026-12-02T22:33:00+00:00",
-      "summary": "Taylor Swift Opens Up About Travis Kelce Wedding For The First Time Sports Illustrated",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift and Mindy Kaling Reveal Their Leadership Lessons at THR’s Women in Entertainment Event",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0c3ZTI4VXRPSXR4OHlNN1dQWllzb1BORXRoY2FfSmhEaDRZT3dpQUYyZ1ZqYVJmbzJoUXZjeEFzTGJocUFpczJFS1NJQWNEdDNtNHlsc0ZmU2xXT204TDJWaDlhYUJMbkVVeFBjOENnOVFBUTJKc0YyVW9FTnRjMHVvQ01iX2xNMlZvMC1Qem5Ja3VBQ1ZmQ0hFMmZ3V2dXaHNWOEctTHRROF9hcEh0NnBQcmRNbFY0TlE?oc=5",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-02T22:23:03+00:00",
-      "summary": "Taylor Swift and Mindy Kaling Reveal Their Leadership Lessons at THR’s Women in Entertainment Event The Hollywood Reporter",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Women in Entertainment: Photos of Taylor Swift, Mindy Kaling, More",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbm80Ti1aaVEyM0N1eXRUWHh5S2RSWXE3OVhqeHZVYmRudndVd2F3Z3FxdF9oZ1RodTRVbjhjdHpZTUg2SldKRjlEcGRPT0lDQTg0QXNOd183SXhpaDgzNWl2WFc1eldybVNSM3FOd3hFNWZzRXhTcHdyUEwtVlF3U2N2SXlmclJSX0pHcDB6MzI2b0hEWWlGNENTWWloMlMwYmhnSnZIcUhfaTVabVE?oc=5",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-02T22:16:28+00:00",
-      "summary": "Women in Entertainment: Photos of Taylor Swift, Mindy Kaling, More The Hollywood Reporter",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Sherry Lansing Award Speech at THR Women in Entertainment",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObk92bW1LNGxqbTIyVXRXYUV6aWNUbTZ1aE4yTDI1UXNvamNucHBsS21iQU56ZHN2Z2tPRHQ2VG5DbzBFYmxyMUhIZDJIU0I4a3I2ZTNNd0JybGdBR05xTk12WXdsZHp6cUdYQjhfYS1ncmlwMEVYc2d1MnJjVVJTRF9lT1FKS0FFdUo0ekY5dVVvcnRZc1BwVGh6SmF5TkFkM2pXVWQ1MA?oc=5",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-02T22:12:28+00:00",
-      "summary": "Taylor Swift Sherry Lansing Award Speech at THR Women in Entertainment The Hollywood Reporter",
-      "categories": [
-        "awards_charts"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Does Taylor Swift Plan to Tour Again in 2028? She Says...",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONEpGZTBDYjFQNFNlQ29EekZXV2ZsSlZfZ2lXYzBGN0FHNkJKZTF3U1JuZktmdWRoRE0yZlRlbGZ3R2Vwc1dlT3FlT0pGMldGaHZpOFNHMXBrNVJTR2d5VGw2cllXa1VtS0ltODFGTlotYjBMX25OM3F5ZDZCeFB5ZDZmX3lJWV9DSW0ySktoUktRM3hCNG9VMENiMWNWNV85TDRydQ?oc=5",
-      "source": "E! News",
-      "published": "2026-12-02T21:38:00+00:00",
-      "summary": "Does Taylor Swift Plan to Tour Again in 2028? She Says... E! News",
+      "title": "Taylor Swift makes candid admission about following up Eras Tour in rare interview",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWC1MQnZtRUotdW15MXo0MG93bGVZeVdXeWFnaUI1b09FWDhiMXpXOVpickFHcGd2ajRtVEpaZHBrWFlOU0JvcDZ5RnZXZHVXV0c3UU1mck95TUw3QWE2Q3gwdkgwcGxXby14OU82SUpkYUV6TVFrbnkxMFV6QnJXTFowaWxVTGlVY0JYb0VVVnZWYmFvZFZPSFdhRG5MWHhyUlc5TlpnZG9YWDZNb2hobA?oc=5",
+      "source": "The Independent",
+      "published": "2026-12-03T05:13:00+00:00",
+      "summary": "Taylor Swift makes candid admission about following up Eras Tour in rare interview The Independent",
       "categories": [
         "tour"
       ],
       "artists": [
         "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Award Speech at THR's Women in Entertainment Brunch: Read",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObmVnRzN2OFZuVkFPVjdZY0RtSTdHSWNYdm42cUJqSnJWYXVkd3ZBU3BYcWhoUVZnM3RNcUloUWxyZGxuRHVlSFZ1RTA4WDdsa0dITUZ5NlEyWlpnQ3ZRUFNBRl9FRnM4RmFMVzNxZlJQMzFobzNyZC1yUFFjaVVpVFdZX0xROUtnU1pmMDY1RXZ0ZUxRZHlvN3VaaDFmejN3cl9tWVlPVWUzOVhadU9J?oc=5",
-      "source": "Billboard",
-      "published": "2026-12-02T21:11:13+00:00",
-      "summary": "Taylor Swift Award Speech at THR's Women in Entertainment Brunch: Read Billboard",
-      "categories": [
-        "awards_charts"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Jokes Being a Leader Is Like a ‘Team Sport’ as She Accepts THR’s Leadership Award",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMnpidWROMWJtenlUOXdrTC1ZbkpJcU5Sekh2WnczTzNaTXNpRkhkQTRwSGFiWFhQbVVRUTN3Q1AwU1ZaMUx6dTlVN2d5bXJGVkJIcHpZbzBVVTZtTUFhV3NyQnAtNlJrbFBXUW1GZDR6Z3p4NG54cndVMTVYQWRleHM3aXllX0k?oc=5",
-      "source": "People.com",
-      "published": "2026-12-02T20:55:45+00:00",
-      "summary": "Taylor Swift Jokes Being a Leader Is Like a ‘Team Sport’ as She Accepts THR’s Leadership Award People.com",
-      "categories": [
-        "awards_charts"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift talks women in power at Hollywood Reporter gala: Full transcript",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPT0I4WDg1YjBudjNXRWtWemJaU3lZbHU3UzloM1NGYm5pNENmOEZMOHpkeWlVMUtydTB0QkdXaDA0Nm1NQ1lVTURzellkZ2NySkpuUkdsa3piV09KT3UyQXFCcElSOTBlZGxxSEFBNXhiNWdLX1lVVVhoRzd4Tm9FbHpqZmZpNFZwVUh0bWExNWd0ekFhdGQ4QUh4TlVMb3FhZGJPWVNDU3B0Q2s5Q2FjNlp3MmpoWFdDcDZManA2TUtFTUdveG5BajZMSkU5VTlOU0gwUmp0X3ZOZUY4SEFKSA?oc=5",
-      "source": "USA Today",
-      "published": "2026-12-02T20:51:00+00:00",
-      "summary": "Taylor Swift talks women in power at Hollywood Reporter gala: Full transcript USA Today",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift opens up about wedding photos, next tour and film plans",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQzByazk1ZkxHcDZLcW56cDdkOE51SThoUFctdXBOOHZVQmJDeWpUWDQ4RUNwa1ZWX2dxZnEybG05UVRjQzJpZ0tzQXgtNVUxTG52UjNwcG5yWDlkQm90NmJudDNOSXNTQzhySzRTaHpSVFg1bTZRWGJvMndrVUs1ajN5ZURZNmhuSlV0OFI0cjdWMGxadTJIWlhqWVlGMm9uaTAtUld4ZjF6UWR6VmRRSEdSbVdHN0Jqem9KRTVpbVZjRkUw?oc=5",
-      "source": "USA Today",
-      "published": "2026-12-02T20:28:00+00:00",
-      "summary": "Taylor Swift opens up about wedding photos, next tour and film plans USA Today",
-      "categories": [
-        "tour"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Is in Full Bloom—and the Proof Is in Her Latest Manicure",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nOWVYTXdfNmkzRzhnSFJ1cms2OGk2LXMxWEZRZm4zVjdUM0dnYUZsZzYxN25hdlZJS1d0ZF9rQlFCcldFb20wWXY1d1AwcUxtTmtGN1NmMHlaOGxiN0M4Z1pUMUI?oc=5",
-      "source": "Vogue",
-      "published": "2026-12-02T19:58:25+00:00",
-      "summary": "Taylor Swift Is in Full Bloom—and the Proof Is in Her Latest Manicure Vogue",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Mary Beth Barone Opens THR’s Women in Entertainment Gala With Hilarious Speech Referencing Taylor Swift’s Wedding, Pete Davidson and Elizabeth Holmes",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3NwSkc3Q05acU9qS1BRekJVUVhCTEFFSmsySVd5c09JY2YyOEh0aEc4SGVSV1JseURTcWROdDZYeUFsdkpudFNuZy1vR0hwU0hjWkVjRkl3SjNrRUVaa2VybGhRZ1dkdDZEbzM1UlBtVUJ2ZVJBem5wRmMxeTFzN1ZPNVdaaDNEV2NOVEhMc1FYWmFPcGU0U3VxVWRNMFdaNk9rR25GNUxzcUROZFBvc2lWdDZSZW8?oc=5",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-02T19:36:08+00:00",
-      "summary": "Mary Beth Barone Opens THR’s Women in Entertainment Gala With Hilarious Speech Referencing Taylor Swift’s Wedding, Pete Davidson and Elizabeth Holmes The Hollywood Reporter",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Channels Her “Lover” Era in a Pastel-Pink Minidress",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeHF4RHdNUElUMGMtdnFTUlpRVXotZU84NGRrcjFCeUZJc3l0enQtN0xjZTV1YmxjWjItVm0wZF9iV3JYdlVLZ2R3RFF4a19yWDZzMGhQaWhlYUc3TVV0VTNmc0hHdTNiUzRWOGkzU2R3cmpWSzJNMlRxNkh4Ui16cy0yRm03cEdlRDJSckNVSmRhaW5XQ2Z3WUFmYUMwRzh4SHdSc0xzQkNWX0FGRWowMXlmTUp1eHZnaGFnNU5QX3hQRVpfREFHMnhkRGpEckVGa0UxOEF3S1BkNGFEUUh0SnVNZkZFRG81?oc=5",
-      "source": "Harper's BAZAAR",
-      "published": "2026-12-02T19:36:00+00:00",
-      "summary": "Taylor Swift Channels Her “Lover” Era in a Pastel-Pink Minidress Harper's BAZAAR",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift speaks out against AI — and the internet?",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81VzA0bUo4dkNET2lJblVEdENyM1RXUjdjQV9fNlY2OXkyWVdnbFZYOGxibDRCaTJ6RkZGTmxKenRlZW9kaXBnaGV1aThYd2JxaWlCX2oyNGFXUkVRMWxnaEJ2YU9SY0Nvd29tNlZrdndEUkhTeFFBV0oyeTVpVHM?oc=5",
-      "source": "CNN",
-      "published": "2026-12-02T19:30:15+00:00",
-      "summary": "Taylor Swift speaks out against AI — and the internet? CNN",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Shows Off Her Wedding Rings in a Bejeweled Minidress at a Women in Entertainment Event in L.A.",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb0NpMXZLbXVOSEFhUXo1b2Z4YldrSnotcndua01VeEpROXF0SGV1QXpIUnJxYzNiaFNjdDBRWEhVSEpXMjhJX3NxclpRc1QzR0J0aTNxcjJpS0luRzJ0MThxUnlWTkdNRGFVTjFOaTVvOENTcndlX0dTNDljTmE2TldhdElRQ1JKaVFUVlp1c1hkdEZLbVJaemlVcEx2VjdPNWJyRmd2T2JIOU0?oc=5",
-      "source": "ELLE",
-      "published": "2026-12-02T19:22:00+00:00",
-      "summary": "Taylor Swift Shows Off Her Wedding Rings in a Bejeweled Minidress at a Women in Entertainment Event in L.A. ELLE",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Gushes Over Travis Kelce’s ‘Warmhearted’ Qualities in Rare Comments About Her Husband",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWnNCaEJlNjhFYk5YTGFjckU0bFZZRHFpUzgyZzhwUkxyeE55NHdsa2d6TERGeUN2M0ZjaGZ5VlNiSURMMV8xYm5sa0hyeXZfNzcwN21mcFFVZ1A3NDQxSXdxTS03bmlVZXhtSW41TjZTZm8yNzR6eVozQTR0T2xfYnc1QXpMdU50RGZoRkk2YndDMFFPcHVnNHFMRXQtc0o5SWc?oc=5",
-      "source": "People.com",
-      "published": "2026-12-02T19:15:45+00:00",
-      "summary": "Taylor Swift Gushes Over Travis Kelce’s ‘Warmhearted’ Qualities in Rare Comments About Her Husband People.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Forget Aqua Splash, Taylor Swift Says Baby Pink Is the Color of the Moment—See the Photos",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MOW1yUTdXMGZZMUhQUlNKNmRKaW5famZxcUJKUVlyRTN4aVdOZy1JY2N4R0RreWlJcEoyV3EwSVQ1ZmtQX2Fnc2d6eXotVHM1OFg3UVRPWUh3dGRvdU53bE9EdDBQS0h1UlE?oc=5",
-      "source": "Allure",
-      "published": "2026-12-02T18:44:18+00:00",
-      "summary": "Forget Aqua Splash, Taylor Swift Says Baby Pink Is the Color of the Moment—See the Photos Allure",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Gets Personal With Julia Roberts: “I Can Love the Moment I’m in Without Anxiety”",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTmw1RVpib1Z1U0lGbm1mdFJpa0pLcG9Ia3BhYjhhbWVLUjV4dEJVT09rb1lMRUI4c3VMOGpDSS1zSmZtNGdHQWItNnJCdFNxdnhyWmVNMm1QM3VuaHdCY0FRQWxtdmpfZng1ZzZiSFNDaThmZnlqNUo4bFJSTG1LVGJzbi13RExvMlA1bnVBdjFyeDdWWUdnazloaHpiVDJjdlFIVWVR?oc=5",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-02T18:43:06+00:00",
-      "summary": "Taylor Swift Gets Personal With Julia Roberts: “I Can Love the Moment I’m in Without Anxiety” The Hollywood Reporter",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Wears $5K Barbie-Inspired Minidress with Rhinestone Choker for Women in Entertainment Gala",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb09LMVhzM2pHVDB1c2YwbUZSbXVuRlY2bXZLQUQxWElyX2tTemlaSU51LWk1NXd3NU1weTF6blJJMXhxUHdUU3Z3QUlQajBIOGh1Vk9McmU4aG9nSXNTWVNpcTZWcTg3RGlLd3BIV1dORFFMYW1tbl9ERnJUc1ZDaF9fN1N4dnJIQUYzaHZWekxreDBvODNBMkFMY1ZYWm12OVlub2FXV3o?oc=5",
-      "source": "People.com",
-      "published": "2026-12-02T18:29:38+00:00",
-      "summary": "Taylor Swift Wears $5K Barbie-Inspired Minidress with Rhinestone Choker for Women in Entertainment Gala People.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift finally gives an update on directing her first feature film",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeEV0UWg1Z2UzWUN2b19MaUx0OW9aYWV3VTVkTDNPZzc3OXBQYXNoRU9oWVdxai1xV0dmNlduM3J3SXBQamxFeHZLREp5cFJ5ZlJ6Q21lWWpyQzJ4ZG9GUXYwdGx1MnZ5ZGNYYWZIRy1TZGNMbFBLdjQ0cWV5R0czd2dWUFN2NGo3bFBMWXk0VVN3NG8?oc=5",
-      "source": "Entertainment Weekly",
-      "published": "2026-12-02T18:11:20+00:00",
-      "summary": "Taylor Swift finally gives an update on directing her first feature film Entertainment Weekly",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Puts New Hairstyle on Display at Women in Entertainment Gala",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSTZibm8xR25OZWVqQlZtZ2ZCYjBDUXVxSmdxVm1NM0w5RnhEU0w3YnBKM0xxNFZJN3ZOZ21Ed2RFU1J3OTlGbHRXWlVrR3o3a2ZUM0dQeVU5UzhZa3Z0Ukg2bGVIOVRfZm9CMjl5a3hiaGdwbzV5enhraEhUQ2tkaGlpRElsVGJud3BSSEdIRkRISVpuQnZwb0xlbEF5ZFR2N3psVjMwTmU1Q0o4SFBlM2Rn?oc=5",
-      "source": "E! News",
-      "published": "2026-12-02T18:11:00+00:00",
-      "summary": "Taylor Swift Puts New Hairstyle on Display at Women in Entertainment Gala E! News",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "See Taylor Swift's pink Valentino minidress for The Hollywood Reporter gala",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUEhqM2VVODU5bUZuRHNHUlhxYUJYdkxGQ2F1a0pSZDZ4bmxGbHdCWTl2TWpRVmx2Y0h1ZVdYczhrMlBFVnk3S3JOcjBkLVlqZHo4YkVWeGkzbnhZeXdWQXVfYlQzU1FOZy1RUDNsQW9iRTkzUW1Pbzd2TDZjeGVEYktyN3ZPdTRyUXRib0NiTEVjdjd4RDVwSXJoN3puZEEwMUFPcVRaNGk4dzZ1emNVRDdCTHRhalp5d3E2bTZ4eEliOTlNdW5LZEo3MlRYTHFvX20w?oc=5",
-      "source": "USA Today",
-      "published": "2026-12-02T18:11:00+00:00",
-      "summary": "See Taylor Swift's pink Valentino minidress for The Hollywood Reporter gala USA Today",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Seems to Address Why She Hasn’t Shared Wedding Dress Photos",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT2FKRXNITV9oN3ZXdTQ2azhEbFhXM1NpdlVGM0ZaWXBqRGdjMzh6Yk04NnFHdy1ETzU4Qm00WF9ULV9uTXVNT25NelJGb2E1RmFkeTB0QUhNTV9SYkZSY2pSWEQ3VDlRRnI2dDRvM0hSQkt2RE8tVjdjNHVQRHoxUVRUSURCMkdiUjVv?oc=5",
-      "source": "TODAY.com",
-      "published": "2026-12-02T17:56:46+00:00",
-      "summary": "Taylor Swift Seems to Address Why She Hasn’t Shared Wedding Dress Photos TODAY.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Talks to Julia Roberts About Her Wedding, Ignoring Social Media & Taking the Reins: ‘I’ll Live or Die By Being in Control of Every Creative Aspect of My Career’",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVml2Y1FpQUFCaTFHVWlWRC1wZDhWUlBkYnhDQlE1MEJIWFJQVnkwTDVxVVI0NjZUa3hnNTExREx3aGtEdGRscXJTcVFpMENhT1E2MllRZDZSYnZhNVBzRFBydDNjcmdBVDlJLUVVRWpXeTdPZkVGVWZSTlR5UVpyMmFTdWZ0b0dyMUx1bncwZVc1bC1fZ3U4SzJrRzF4bG5mbWdKMlAwSHZvQXBuUExDMFpB?oc=5",
-      "source": "Billboard",
-      "published": "2026-12-02T17:24:23+00:00",
-      "summary": "Taylor Swift Talks to Julia Roberts About Her Wedding, Ignoring Social Media & Taking the Reins: ‘I’ll Live or Die By Being in Control of Every Creative Aspect of My Career’ Billboard",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift speaks out against AI: “I’ll do whatever I need to protect my music”",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT2sxaEVSd1ZZNU9LazZldV9Jd2t2U1k3bjdobW8zeG9VWWVfaVFhZ2VtTVplRkppcktJb1NtSXhOSWJXYjluMWFSYURtdUJvYmZ6cV9heV9jemFTdzBDRVB1NTlfMXA2VVZ4aDNVMHk0OEFGbUlyU1dPRm1OSlpqOEJsOUlScFczdzR3?oc=5",
-      "source": "Paste Magazine",
-      "published": "2026-12-02T17:23:00+00:00",
-      "summary": "Taylor Swift speaks out against AI: “I’ll do whatever I need to protect my music” Paste Magazine",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift addresses public discourse around her wedding dress and photos",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAybjBONE9zZVlfSHE3RFhEdXhFSjZsMjQ5czU1RUZhUHNUbzdfYktueUZGRHVsY0Jrd0Y4N1lIUHhSMjRpenpRNFdCRmNOUWxiVmd5S1Rhcmd1UE5nX1VwNnVNR0JNSlo1dUk2LQ?oc=5",
-      "source": "Entertainment Weekly",
-      "published": "2026-12-02T16:32:59+00:00",
-      "summary": "Taylor Swift addresses public discourse around her wedding dress and photos Entertainment Weekly",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Calls Out Double Standards of Fans Demanding to See Her Wedding Dress",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMXJqRnJGUURSMkdGd01RT3FIQ0MtOUh5c2hnd2txUHZHZFZrOTR5TURPUHdsTUNLWi1jQlh0eTRHMnI4bUQ4UVVZSVdwYl9tc25VUHY4QThzeUdBNG9ZcC05YjNoN0MyRE9MY0dRWGhTOWE4OEJfSFZycno5aDU3THVxcmQ4dTQ2WW1oUWdNeFFibWZuZUQwbU84Y19FUXppSUtVbG1QcWNuMDljQW9r?oc=5",
-      "source": "People.com",
-      "published": "2026-12-02T16:00:25+00:00",
-      "summary": "Taylor Swift Calls Out Double Standards of Fans Demanding to See Her Wedding Dress People.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Slams Fake Wedding Photos, Demands to See Her Dress",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQmdYdF9ZUzh6Y2xtMGlnTGhHZmxoNnF4T3piMGo3d2E0Z2dJNi12VzFZWWw1c3pKb0FKNlY0ZGtteVJnTE5zeXNFYV9TcHVXUjBycVluNW5ra2lkZnF6alNsc3FlbDhSQnRxd0FxdVIxVzladlRWclZKQU9iLUd5WGxONm04S3R6VmQ4UkxSYXhhU0p4YjJQN0VXTUZhWTJ3VjdXck9fMG8yS1E?oc=5",
-      "source": "E! News",
-      "published": "2026-12-02T15:55:00+00:00",
-      "summary": "Taylor Swift Slams Fake Wedding Photos, Demands to See Her Dress E! News",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift on the ‘rare quality’ that drew her to Chiefs’ Travis Kelce",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMHVmX0hLZE00YlBORUhBUVJGcWUwRHByQVRwdGFsNFpGSE95Rk9ZS213Q18wUmVPdFhFckcySW41eGszUTRkb254ZWFwT0h3NHIwODlvaEZFblVselctcDdpY0FEN2RUcFNmWFJKRThZbkpCUDFpcnU5OVhvTFhiV3V5cjJPaTdybkhLZGRBOURCQdIBkgFBVV95cUxNMkVSMzJITjRmckVoZUF0Y3QyVlRyc2JLLWVlcHAxdFBrNXJRcjBEei10ZHpZUWlobFQ1dXRJT0lLSWlEQ2hvMVZTUHdXX1JYeFhvY3RMY3VXNXdmVzMxaWVnT0xtejU1TEJ2cGhwVEN5V1RXc1VHU1M5R0JYWkR3SXlGT2ZxSHd0MVlxNjVLbFZ6QQ?oc=5",
-      "source": "Kansas City Star",
-      "published": "2026-12-02T15:42:00+00:00",
-      "summary": "Taylor Swift on the ‘rare quality’ that drew her to Chiefs’ Travis Kelce Kansas City Star",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Is Playing 'Whack-a-Mole' Against AI Music and the Wedding Details She Won't Share",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd1dyYWFCbTk4RVp5UW5QZTlhZG9PRmgtQ2JMR1lHeTJLY2oxaWtXS0VMRTQzR1lCX1NiY3BFMnBQeV9MOTRDOGtXMXA5dGtjUWpyUm51WVNPS2N0M3V5dkhXQ1BNT2lZVzQtckZNWkFveDA4MGdlbEY4UDI1UHNhOExPTmpJSFNKTzJuNUtBeEwxTHRaWlg5WVVXNXYzZjNTR3c?oc=5",
-      "source": "Rolling Stone",
-      "published": "2026-12-02T15:36:58+00:00",
-      "summary": "Taylor Swift Is Playing 'Whack-a-Mole' Against AI Music and the Wedding Details She Won't Share Rolling Stone",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Explains Why She’s Yet to Release Her Wedding Photos",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRUdIdm9WQ3U0WHhlZ2Zmc1hGY0stYXhfWlloR2lXM091dmVCbGZZZ2F2ME1NRVJMbk01SjhZZTJMczRrdDJXTlhIaUZfQU5TUHA2MmVhMFBwblAtMTQ4d3NfV0ZEd0djVzdVc0dCaGpCdTV2cDV0cTBUR0pjcmRPalRvaUhlbk1tUk4tbjFrc0NqZHpsVFIxSkVWWlNEdw?oc=5",
-      "source": "Consequence of Sound",
-      "published": "2026-12-02T15:00:41+00:00",
-      "summary": "Taylor Swift Explains Why She’s Yet to Release Her Wedding Photos Consequence of Sound",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift shares ‘gentle, sweet’ comment Travis Kelce made on their first date",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY0diazJMM1FVS2hzbWN4MlBHMDNNUmhuVlJ3RDhuaTh4bVVJVnFnUllOamN2WFJTUy1INXFJRkxTNTE2TVNqS3czNDVxMmtpdmotNDgxNHhTZTFaOTI4VmlzUm1NSEFZd0NlUVFOOV9Sd2Q2emR0WVp0YV9icFQ5YmkxUnE5N1hydDQ2cTV5TEhpZUppbHN2cENvYXlHRGZrUWJRR3pEbGdydVlSNmI2WWRvZ2FZLWpNRVZ2a3J1c3V4STg?oc=5",
-      "source": "Page Six",
-      "published": "2026-12-02T14:37:00+00:00",
-      "summary": "Taylor Swift shares ‘gentle, sweet’ comment Travis Kelce made on their first date Page Six",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift dons dramatic fringe and sharp suiting for the Hollywood Reporter",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOam52RVY4cjFmY2ZrN05lR0xXaldqZnVoN0tOWTZ6Z1E0Q01XMVdESWRUSmRDQWlTTExKRldrOGhLcWRPcU9XMVg4LXVobTBpVjJjbU5ueTFkYXhMVlZMbUtaOFpYNVhyeHE1UHRBbDY5bW5XX2NYMnF5T3RPd0t3QjRJS292cnRiZFpualptaEVzdEVmWDlJQ0x5ZjZZREJHd2J3MUt4N3dzamlvdl9raklra1kycjJhSVNmNm5xUDdPZEU?oc=5",
-      "source": "Page Six",
-      "published": "2026-12-02T14:35:00+00:00",
-      "summary": "Taylor Swift dons dramatic fringe and sharp suiting for the Hollywood Reporter Page Six",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift stuns in new Hollywood Reporter cover shoot",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPM01zTGdNaHEta0lvM1ZFQ0JieTJ1TlNDQU1Scm1JbjYxd2RTcFV2QnRYaEhNMWpwaG10cmxTeHFBN0JOUTZkaXMyZkdQckduMkptMEVmX2pNM09DcXlzVjh1UWRnNjVxTGRQRkhGTEVJX2FlRUVCVUtVNDctUUNmRW9hY0x3dm9WOFd5SkZqSXU4S3pXXzZNOHA0M09xYzZUVkdFaXRfdWdSRkptR2ZhdzRhSlNoci1UVGpmbUQyVkRITE1SaURSUnlOQUg1bXlFUjBETGF3Z2Y2UUVHbUNZQVphNHNTVVhaaVpzYQ?oc=5",
-      "source": "The Tennessean",
-      "published": "2026-12-02T14:29:00+00:00",
-      "summary": "Taylor Swift stuns in new Hollywood Reporter cover shoot The Tennessean",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Wait, Is Taylor Swift Actually Going on Tour in 2028? What You Need to Know About the Rumors",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUkpnczJmZHR5aHBXZDJnaVhRTXhmdHNUXzB0WFZvTEoxeDlOTEJaTkhiM0FPSUVOcU1lN2xNekszcmdYeDdWem5VRHNZRHZSNEhGMTZoUzRfN2ZQZVJ5Q2dLeTdnQ2ZDRXB1S0xGSzVWTHIxMGtEU0VTVlVIVEtrNDdHS3ZrVTZBQWVB?oc=5",
-      "source": "Cosmopolitan",
-      "published": "2026-12-02T13:31:00+00:00",
-      "summary": "Wait, Is Taylor Swift Actually Going on Tour in 2028? What You Need to Know About the Rumors Cosmopolitan",
-      "categories": [
-        "tour"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "In 1976, Queen wrote a song and Freddie Mercury “refused to play the damn thing”. Now, it has 459,000,000 streams",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVHdFMW91UVVxR2xJLXRfMnRXNHJIa21GOGxrWThjVmVXbE5YQmZoYVQ3ZUU1YzhvU0VhTFJGQ0NnVjFZcWFNSS1JendualFwM1h5UVNRa0hKOWtEYVBUVDVfWUFQZzJHUnRkdlVucjhHRVNoVWNXbzMzRmhfTDViUUVHaDdPVGdlLVcwNkM2d21hdw?oc=5",
-      "source": "Far Out Magazine",
-      "published": "2026-12-02T11:41:21+00:00",
-      "summary": "In 1976, Queen wrote a song and Freddie Mercury “refused to play the damn thing”. Now, it has 459,000,000 streams Far Out Magazine",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Post Malone Net Worth",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0dVd20xRVNnTlVFT3JRTjZXTF8tQVRFVUZ2Z1NQVlVJbG85SUNVMkp5b2V3Zzg1U3hsVnozNFJySHU1aW1NOFFBc19ZclAtdlh3RXdyRnM2X3B6ZVhGTmx5Sl8zbG0zRjVqTXhfWkVjQXhDQ0syb1l0UHFrajg3U2M0YWs1ZzB3VEtxS1FvMEJlZTB1NHpZ?oc=5",
-      "source": "Celebrity Net Worth",
-      "published": "2026-12-02T08:00:00+00:00",
-      "summary": "Post Malone Net Worth Celebrity Net Worth",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Freddie Mercury Net Worth",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZXFoZzItNHRkaXdnUHhITm9XVndSVks1M2hrOVNrU2tfVmpaMDVsMDFJMXU4cE1vYXcyZVZRUDhfVEhxZEFKdjF3c0l6eEVNNE1PWWc2azk3Y0FsOWRienYwN1pnWG1qR1RUV016TlBkSWdPdTREUmJhemVERXBpc1dmcWpiVVVLdGROdE9FSE13MXVFR2c?oc=5",
-      "source": "Celebrity Net Worth",
-      "published": "2026-12-02T08:00:00+00:00",
-      "summary": "Freddie Mercury Net Worth Celebrity Net Worth",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Brian May Net Worth",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdC1iV0xBVW1kZXplRTdnLTZHQlJQSExPTjBPLVdadUZwTnRuZmZKNmllZjlKRE9ldHBHTXlwbzZwN3JiQ05RQVFnNFprczItbUxvVU8ySFBaQzZMS21mS2xKa0FBWDEwMXlIQjZ2eERLTlRGOW5LU3FGbUJNNjYwZDlpMTY1Y3FtdExRTS13?oc=5",
-      "source": "Celebrity Net Worth",
-      "published": "2026-12-02T08:00:00+00:00",
-      "summary": "Brian May Net Worth Celebrity Net Worth",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Queen: Beyond Freddie Mercury",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mTU41T0M3Z3hfRy1vZ2N4V2JxUnZ4czhuS0V6SF9fY1pPR0Zxam8xVlRiVk1nRTJfU0paajdEb0xWY3Y5N2pwQVREa3JLb1B1OUVCUWFrd0FJdlNSeWJETEtlNlNxcWdUWEE?oc=5",
-      "source": "The Strange Brew",
-      "published": "2026-12-02T07:03:20+00:00",
-      "summary": "Queen: Beyond Freddie Mercury The Strange Brew",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
       ]
     }
   ],
-  "feed_errors": []
+  "feed_errors": [
+    {
+      "feed": "Google News: Bilmuri",
+      "url": "https://news.google.com/rss/search?q=%22Bilmuri%22+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "Google News: Kendrick Lamar",
+      "url": "https://news.google.com/rss/search?q=%22Kendrick+Lamar%22+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
