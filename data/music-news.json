@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:56:05.043542+00:00",
+  "generated_at": "2026-12-12T05:55:25.653924+00:00",
   "days": 7,
   "watchlist": [
     "Post Malone",
@@ -31,13 +31,663 @@
     ]
   },
   "counts": {
-    "new_release": 39,
-    "other": 225,
-    "awards_charts": 11,
+    "other": 215,
+    "new_release": 23,
     "tour": 7,
-    "legal_drama": 5
+    "awards_charts": 12,
+    "legal_drama": 2
   },
   "stories": [
+    {
+      "title": "Travis Kelce comments on viral clip mentioning Taylor Swift pregnancy rumors",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUU1OMzZBTktzUVlUUlR2cTZyUjV4aHRyaE5xRkwxYnlNLWFYV0xKS1J6Z05wbXdaMy1YQ21Qd0x4MjRSY095MUxKNE5XVDdvSG1CbHB1SkxGX0JiOFd1RDJSUWRmWkdVQWdLblRzWGFzVEFpRlg3YzJqZEJHM0J5RUpTNXU5NTNUUmJLWnNESk90ckgzMlkxdkZWWTF2bk9PT0Zieko3eVMwSm55a1JHbXdOcElTQXhnY2oySUROd25QSkZD?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-11T23:27:00+00:00",
+      "summary": "Travis Kelce comments on viral clip mentioning Taylor Swift pregnancy rumors USA Today",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift Attends Brittany Mahomes' Chiefs Holiday Party in New Photos, Video",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd0tHbUF4NkZOVXAySXNUQmx0c2pjbm0xR0I0Vm1oWU84YmdPaHVDbmVwWDZQMWJxN0otZFAyR3JaNDBzaGhxT1pGbnVMM2RUTUxhZHBOSFVWZ3lvTVlkTFJyWkIxaVdfZWVSclc4R1BUdkNJSHBXX2EtX2c2bmw5dTFuRzJzb3J1ZFdkcmpiSWg4enJONklBYmpNS0tTZV95dXdwcVFQUWJPVWZvQ1Rlekk5aWZqa0w3OEZpMg?oc=5",
+      "source": "Bleacher Report",
+      "published": "2026-12-11T21:56:20+00:00",
+      "summary": "Taylor Swift Attends Brittany Mahomes' Chiefs Holiday Party in New Photos, Video Bleacher Report",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift Fans Believe a Big Announcement Is Coming on Her Birthday: ‘Hope Everyone Is Ready’",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT2IxOXNYUHVXSHBENnFfRzB3cTNpWFQ1MzdtSkF0R3huT1VVbkVlbmpuNHE3Rzd4cWlfWS1IQ0dlZDZuMERNdWlxZXBrR3hIanZjRUx4QjdwTWxRbUQtZUFYMjYtSnUtN1h3T2g4dVcxZ0ZrWnl6Y1hSblFVdXlvQzhwVDhwVXdBYkM3Q3p0MzdJQkpXNjIzQ0pBYjl1T0NjUkdaU1hZNmFlZw?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-11T21:47:18+00:00",
+      "summary": "Taylor Swift Fans Believe a Big Announcement Is Coming on Her Birthday: ‘Hope Everyone Is Ready’ Yahoo",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift Is Adorably Excited About Her Gift in Footage from Chiefs’ WAGs White Elephant Exchange",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVGxzX3J4MmJQZHZvdGMwa3RsS0ljM05aT1pwVXQyTFJPX1R0UVR5bVF0b0lBRWZKSUctbEd6bVdhQUNZUlc0d2JpMnV5WlJwdVlzeEpDVFQ3alpNMDE5NkNUR1IwSUJxeHV3SndlZXV2SjdXZ3B1NzVxQk5QcFdQb2dkbmFYYmt2alBXXy01Qk1kOWJ2X29xNWMxMmpxT0hEUU1jLTVySm9CTEVsN0ZPQVZMMHIwTzZ2TnJFYWt0OXEzWGxWY0E?oc=5",
+      "source": "People.com",
+      "published": "2026-12-11T21:25:00+00:00",
+      "summary": "Taylor Swift Is Adorably Excited About Her Gift in Footage from Chiefs’ WAGs White Elephant Exchange People.com",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift gets festive in McQueen LBD at Brittany Mahomes’ Christmas party for Chiefs WAGs",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcmlvdE4yV0dfZm1tYUVuWVdPV0RvS21QRUhQcFcxeWJBY05xTXhsRGRWcE1pUFVFYl9Rb2xhMzg4VnNXcm9pOWY1cGFDX3N6dzdFaWRjek9XWV9GX3lfck5GT29sdzU4MDJGSWhhZmhEZFRpNXg0X21RNnhKbTY3blFiczFGd3AyY290bnhqU0MzelUwaGVBMUhHNkZ4RHpkR3ZaVjlVckczbXNYZ1FQREtuOFgwQUNtRGZpQ0J2RTVBbU1sa0JF?oc=5",
+      "source": "Page Six",
+      "published": "2026-12-11T21:21:05+00:00",
+      "summary": "Taylor Swift gets festive in McQueen LBD at Brittany Mahomes’ Christmas party for Chiefs WAGs Page Six",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift Lights Up Chiefs WAGs Christmas Party With Pregnant Brittany Mahomes",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONW12UGVYRUE3a3U4WjhIUDJ0Q0xkSm1sR3hZUTJwT0UwamlfelZGRDVBSVl2aGRZN3c5SDlOTWNKeTB2ZmtIaURrRzA3RXJFYnJVVE9ESmFKRS10WlpvWVlVYzRqNkxMLU15ZjRSOVhfRGgtU2lTMU15VW0zeVUyb0hKWmx4UzhlMlVRakJvS2Qya1laX2R4cXh2VG53TWNocFFxRUVUZUhkX3Vlbnc?oc=5",
+      "source": "E! News",
+      "published": "2026-12-11T21:20:00+00:00",
+      "summary": "Taylor Swift Lights Up Chiefs WAGs Christmas Party With Pregnant Brittany Mahomes E! News",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "From JADE With KATSEYE’s Lara Raj to Jack Harlow, Post Malone & More, Which New Music Release Is Your Favorite This Week? Vote!",
+      "link": "https://www.billboard.com/music/music-news/jade-lara-raj-jack-harlow-best-new-music-this-week-poll-1236403881/",
+      "source": "Billboard",
+      "published": "2026-12-11T21:17:12+00:00",
+      "summary": "Justice, J. Cole and USHER also dropped fresh projects.",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Cincinnati's Gylee Games Unveils Post Malone Game Sundown",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRklPQ2NJeGw0VUNOZnBhLUlYLTBXT191Nlh6NWs2TnNTSTNiT25fSDhoVmNSdko1WUlJQkk0SnVzeHN6NnJqdDlOcW5YQ2I4ZTZIWHhhNjV6Yk9iLXhNX2pucFFYaXpnZE5neWF2TmxtVDF4dTVsOGJ1cGMxNFVla0wzXzU1Zw?oc=5",
+      "source": "Hoodline",
+      "published": "2026-12-11T20:55:05+00:00",
+      "summary": "Cincinnati's Gylee Games Unveils Post Malone Game Sundown Hoodline",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Strummingbird 2026 Announces Post Malone As Headliner For Three-Date Australian Run",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdnZDS1FlemJWV0xtcTZLMExLUi1Edl9JTGs0X3NYS0sxSm82ZHJhbm1hWXpfelVGdU1LUFN2RWZyeHl5M0RWOF95LUh6RFAzc0d1ODBoV3Y2UU5IS29EUnZ4WE92eFEyMEJzNnhCcHptOWlSZGdkdkhiN18wZ01zbVdB?oc=5",
+      "source": "TicketNews",
+      "published": "2026-12-11T20:42:24+00:00",
+      "summary": "Strummingbird 2026 Announces Post Malone As Headliner For Three-Date Australian Run TicketNews",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone Announces Asia Tour Dates with Don Toliver",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWkZPcm5FMlZIWnR4aXNvQURMRmUzSnNrRWRwYUYxTWx1RzVHYVJWLW9FTG9JN3JTRUNLbjJNZXFsdnFLUHBNRWNPXzhNRWdIUktvdXplcEVBRjVqREpaWXl0VzA2TF9HcXRudDhsNUZHM1lkNVJabUNoWnVWWFZHclZ6U3dDVVdnS2JHV0pHNW1QMW5u?oc=5",
+      "source": "TicketNews",
+      "published": "2026-12-11T20:23:26+00:00",
+      "summary": "Post Malone Announces Asia Tour Dates with Don Toliver TicketNews",
+      "categories": [
+        "tour"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Taylor Swift’s Bejeweled Alexander McQueen Minidress Is a Rare Look at Her Holiday Style",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZXAyNWVrYmcweW5CLVdVOUEzYnpld0dZWVIwSHBURjBiWk9WWWpBY29sRFpsQ1NFcTh6SW92MDc1QWowZkNuVE9qaFpXVUhEWFFfLVZzaUdMN3YzeE81NTd5QUp3ZTJ6bm9yS0xkaVJQU1R3V00weDlNdEpjVE0tclRnbkZJR2ktNFdjRjNXQXgtOGdobHZhY0gzaWJXS0dFZ3NVSFBCZVdReUV6a0pYUXI2OFZQeGM?oc=5",
+      "source": "ELLE",
+      "published": "2026-12-11T20:15:00+00:00",
+      "summary": "Taylor Swift’s Bejeweled Alexander McQueen Minidress Is a Rare Look at Her Holiday Style ELLE",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Square Enix Pulls a Kendrick Lamar After Dropping Two Back-to-Back Surprise Reveals During The Game Awards",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRFctdndPUWkwdXN0MVlkMWpZZko4aDdHNzNLbEdlUHF1SFBqTkNZZFkzUlU1RUtVZU5idkhLS3FuVmdQUDhaNk1OR3MzaG9Mdmx0M1R2QUpwUXZYQkp0WHM0dFJPWnZnaVNsSUhSemFqeWoyaTZSUkZHb3R3eF81NFlpRlhxeVhBTEZURDEydTlzaHdIaGJiMktuN180MkdYajFfYW1USmhvX1J3TUU4MFZtd3pybFVTTmlaTERJcjNaVjQ1VklncE85R2s?oc=5",
+      "source": "The Nerd Stash",
+      "published": "2026-12-11T20:07:06+00:00",
+      "summary": "Square Enix Pulls a Kendrick Lamar After Dropping Two Back-to-Back Surprise Reveals During The Game Awards The Nerd Stash",
+      "categories": [
+        "awards_charts"
+      ],
+      "artists": [
+        "Kendrick Lamar"
+      ]
+    },
+    {
+      "title": "Taylor Swift Makes Her Fourth Unexpected Appearance of the Week...Wearing Yet Another Little Black Dress",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaXZVX011UDI0OGlpRmFFTFFSS0JnVkgyLVpkZWhSVnZmRDBDOEQxTXhCbEFrTFhPY1NwWlZkRFo2b1pPd2w0cGE4V1lkY3c5VkNjZk9OLU91dE52TnlyMURWbWlEcldrUWRYY1p4SFRjcTZFT2ZnS0xUUXdPb04wWXlJUFRDeHZqdHdvOFJ1SjczaGtrd2JYOE9zNVJNUVU?oc=5",
+      "source": "Cosmopolitan",
+      "published": "2026-12-11T19:15:00+00:00",
+      "summary": "Taylor Swift Makes Her Fourth Unexpected Appearance of the Week...Wearing Yet Another Little Black Dress Cosmopolitan",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Here’s Why Taylor Swift Fans Think a Big Surprise Announcement Is Coming on Her Birthday",
+      "link": "https://www.billboard.com/music/music-news/taylor-swift-fans-birthday-surprise-announcement-theories-1236403800/",
+      "source": "Billboard",
+      "published": "2026-12-11T19:12:50+00:00",
+      "summary": "The pop star will turn 37 on Dec. 13.",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Cincinnati startup Gylee Games partnering with rapper Post Malone on upcoming video game Sundown",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZGtscTUtNlVhZjJ4dElwSWVteHdMclNNU0tFZ1FnRm5MQ2RRWmtyLUk5ZWpHcXZIYnBJTUx3OXFiaDdvZHVkOHFkSXh1U2hGUmxPTlBnSDFxZnlRWnJUc3pmWlJkUkU2S09QQjZOVWtUMjJKNWpJNWJNX0piWm9MR1lKNnB3cmNXd0hHXzFWTGttTU1rSmU4TEZPdzY1NU5mbC1qbE1xanBsUnl2LWFr?oc=5",
+      "source": "The Business Journals",
+      "published": "2026-12-11T19:03:00+00:00",
+      "summary": "Cincinnati startup Gylee Games partnering with rapper Post Malone on upcoming video game Sundown The Business Journals",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Travis Kelce Reacts to Taylor Swift’s Star-Studded Squad at Chiefs Game",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT1h6dm93QXNnRnJFQ2tTX0NzZEFsLUhOMHBNVEwyeTZOU3JxU0Z1cGFIVWdob18yenh2RDBqQllsRi1PTm5DX1VVQWNSMnpRZWFGcVhoa3BBR044UGpzUTBQRmc0bXBnaFR6MnVGcmlyZS05cmxaMXh5R2ZEMVRaNXdZNG1mU0pHLU5ZbTRwbndPTTI3d3M0dThybFkybk4xLXFlMFdiNzlDMlE?oc=5",
+      "source": "E! News",
+      "published": "2026-12-11T18:53:00+00:00",
+      "summary": "Travis Kelce Reacts to Taylor Swift’s Star-Studded Squad at Chiefs Game E! News",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Post Malone Adds Eight Vault Tracks to ’Stoney’ as He Looks Ahead to His Next Album",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWm9iUnRGTWZtZFRYbTBiUFlrU0tjdnM3V1NLSjdWQ3VoeXpkSmVZZGtPOG5sSmc4VzA5TzU1ZkIzRHFDTmJidlpmakZIS1FJcEN4ODgzZW5UaTJtcjFDMU51dXBQekxmR1NsY2tGWlNXQXZfUlhRaTRMZmtfelhtN3FoalRhUGpjcFRvZUtCQThiaXhhXzZGbGRJa1Izb1dFRVl3ekFrUUFnc05MT2RjcU5vVXg1YjhSSndoeWpBdHR1OGlMSE5V?oc=5",
+      "source": "Music Times",
+      "published": "2026-12-11T18:39:31+00:00",
+      "summary": "Post Malone Adds Eight Vault Tracks to ’Stoney’ as He Looks Ahead to His Next Album Music Times",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Travis Kelce responded to Taylor Swift pregnancy rumours with a social media comment",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVXdUdG9JbjctbmJ5a0JxU0cwNjZwOUh4eWtMRWlGX3c5dUlsQUN2UXNJX2ZydVVINkhSMlZUOHZoSUlxU2tRWHVWTGRMbE8tY0xLVHlMRUotWExfMGJ1MnZQaDR5TVRBRlAtYTdZZ1FlODM3TUtteUJOQ1doWE9sNnFOOVNYS3RNZllhTmFCOWx5REZ1TWhROF81dHY?oc=5",
+      "source": "HELLO!",
+      "published": "2026-12-11T18:17:35+00:00",
+      "summary": "Travis Kelce responded to Taylor Swift pregnancy rumours with a social media comment HELLO!",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift to “Pull a Gaga” With Pregnancy",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY1pfOUwyeVFpV3U3RXhJV0NEZlZaanMtM2xaZkRnYTl3WkVBOFYxd0VXZGtxY29IR09xN2dFaUM0RGtLOVJRU3F2Z2pKWUZFV01Td1ZCamM2SFRRV2RXcDhYNlVjZVJLX2lYbXEyMjhwQVVmd2k3UnRmVldDYTE4UE9ROEdMVTVhYnR3?oc=5",
+      "source": "Paula Froelich: Uncensored",
+      "published": "2026-12-11T18:15:31+00:00",
+      "summary": "Taylor Swift to “Pull a Gaga” With Pregnancy Paula Froelich: Uncensored",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Post Malone – Stoney (10-Year Anniversary) (Quick Review)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVnA3TTdvRE1PcHhRbDF5ZktNY0xRRFk0N1owUGhrNzQwNTUtMlNpMTVuVFlUa3ptYkpsNUFPbVRYQXRuWjZMT2RQdFFYMG5tbE1tMDc1bkJFOTM1Q242LXVzME9pRnp2QlZ0MUswS1dkNWVwQ0plbFVGR2g4aF91aktOcVRYSUU?oc=5",
+      "source": "Ratings Game Music",
+      "published": "2026-12-11T18:11:44+00:00",
+      "summary": "Post Malone – Stoney (10-Year Anniversary) (Quick Review) Ratings Game Music",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone Announces New Album Is Finished During ‘Stoney’ Anniversary Show",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM0hZNmtfOTVHSjRQeU9DTjRzMHl2ZHY1UGhvSHNnNnliMTRQYnRucWNsOUJGX3lUMTl0TklSUjJJUUtQQmpOa09vZHdyM19Ec184RjlNei1TRlVBVi1VN1ZYdVVYTTdkeVVmZE1HR2RBVjAyX24zdDNwdzlXX1piYmtIcHp6ZHZaRE0xTUlST2d4UWZ0WVdyZlpyaURuaHlYZkdiZGZmYw?oc=5",
+      "source": "V 101.9 Charlotte",
+      "published": "2026-12-11T17:56:51+00:00",
+      "summary": "Post Malone Announces New Album Is Finished During ‘Stoney’ Anniversary Show V 101.9 Charlotte",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone Stoney 10th Pop-Ups Hit Three Cities",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdUZMNHMyWFpLdGRCcUZkS1B3U2ZDakhyV1dRYlZmeGpMdkotWTd2VC1La0ZXM1BESEdzclpKQUg1Y29NSnp1R1RrQ3g5MzZDb2N0Z3pDWDVTV09aTS1PWEhRenZxOUxTUFdhUXlfbllPVVBDRnNhSl8zd2dkclRCaHZ2ZVk4NGJzeEM4RWZFZktqSWFqZXYw?oc=5",
+      "source": "The Hype Magazine",
+      "published": "2026-12-11T17:21:18+00:00",
+      "summary": "Post Malone Stoney 10th Pop-Ups Hit Three Cities The Hype Magazine",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone Paid $2 Million for One Magic: The Gathering Card, and Now He’s Building His Own Sci-Fi Western Card Game",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUm9Bckt4MWsxNWVkZXIwcmtOUEFLNlZEZjZDd1JwRk5yVTRvLWxMdmJFbWZBdFlmcmFLaUJtWnA5SnlYYWVydEFiak1KVmpJVUFmU2R1d3dhRFhSM1BxUGlGSVNub0xRV1ktU0gwUERMcUZURnNxMmptM2JVcVB1UTIwQktUOXNKQVJ1UFo1dGxybVpJX3FETUt0a2lYYTdDbEZuTXVsMlFhSm5ick9TNldpaEp1eUNTZVhOelF6ZUJaT2NDOHVxUzFIZ2VmRVByN0hQWjBoUQ?oc=5",
+      "source": "Creepy Catalog",
+      "published": "2026-12-11T17:15:41+00:00",
+      "summary": "Post Malone Paid $2 Million for One Magic: The Gathering Card, and Now He’s Building His Own Sci-Fi Western Card Game Creepy Catalog",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Travis Kelce mysteriously reacted to rumors of Taylor Swift’s pregnancy — interest is growing",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGxpdk11ZjZvdU9sVUx4VHhoUjhsM3pXeThyTUd3WDl3NEZyb1B2ZEREQlA1ckxreURYU0pGTmxYRXdZaUNrcWVLa1JFTUN6NEZhRjFEVFF6UldiSWV6NWdoaGJ6cFdkZTVCcWE5OUxKaTNtZHRhRkd4TDRkeWdlOXFYYW93eTc1aDFaS21vRXBQZmM3VlFlZ2VtZGZ0WmhUc2lKcmdiTWpRVWJ3dVRUaDRqQdIBsgFBVV95cUxOZXlDUXd5R1A1bTNXTWpXc2gxaHlwa1h0cFpnTk9FbVRrM3M0eWlBVTFiTlhPZUFvWjNhb0h2WDZXYXBhZXhwZHJkMmR5Y1o0YVVPNXFpbzIyaFZlcGd5S0VEZVg1OEUtSmxkZURubkU5aUdlcFc4c3FSSTlKTGJobldrcU5BeXhzNVlLaGZScDBhOU9VeGk3dGJMcEh3UkNEMDNic2thZjk3NVNQUGVINEtn?oc=5",
+      "source": "Українські Національні Новини (УНН)",
+      "published": "2026-12-11T16:47:07+00:00",
+      "summary": "Travis Kelce mysteriously reacted to rumors of Taylor Swift’s pregnancy — interest is growing Українські Національні Новини (УНН)",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Travis Kelce Acknowledges Taylor Swift Pregnancy Rumors With a Subtle Comment",
+      "link": "https://www.billboard.com/music/music-news/taylor-swift-pregnancy-rumors-travis-kelce-reacts-post-1236403601/",
+      "source": "Billboard",
+      "published": "2026-12-11T16:38:06+00:00",
+      "summary": "The tight end replied to a video talking about the speculation.",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Post Malone’s Free With Leon Thomas: The KAYTRANADA Song From the Stoney Vault",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90em04bHNUbVVlaXA0RmMyR0NkTDlzdXB1S0dzeUQyTDI3UExfNkE4Rld1Z3U5Z1l6T21qUHJ6OGNPWVNreTBwZVpqamlZQzZFNVhUdFppREZmVGVV?oc=5",
+      "source": "Neon Music",
+      "published": "2026-12-11T16:22:36+00:00",
+      "summary": "Post Malone’s Free With Leon Thomas: The KAYTRANADA Song From the Stoney Vault Neon Music",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone Curates Metal Setlist for Fortnite Festival, Honors Texas Rock Roots",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdHFqTDRhVzVUbGRJSkxucTFrallDc3k5WlZOcU5QVkU3ZmhuZkJMTDMtOS1PZFZoR3I1d291SGlQOURHUHpRNURWZXcybWNtVjJ5QWJxYlVVSlMwT04wSVVFR2pDTE9fOWFkR2QxRE9vU19WaUxwZV9ydm1IM3ZHaEdQSWdiaFhmVmU2azlsZFU2R2J6R0Jfb3J4RVJiNWFUUzJRWWJCd3oyR1dxNEE?oc=5",
+      "source": "Hoodline",
+      "published": "2026-12-11T15:50:05+00:00",
+      "summary": "Post Malone Curates Metal Setlist for Fortnite Festival, Honors Texas Rock Roots Hoodline",
+      "categories": [
+        "tour"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone brings a deck to a cowboy duel in Sundown, Variety reports",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yWTBqVVVKR2FPTDlQWWNFNjNUYjZxNHVZbV9oSW0zTW5sQV9abFlWOW80aVREdThBNEx6enpqd1lHWW4wd1pTQ0FURmpCTTN2?oc=5",
+      "source": "Digg",
+      "published": "2026-12-11T15:47:48+00:00",
+      "summary": "Post Malone brings a deck to a cowboy duel in Sundown, Variety reports Digg",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone re-releases 'Stoney' with 'Free,' 7 other new songs",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd1pXTW52c1h5TFF3NDFwMFg5TkFEM1NrNmV3WTd0ZHZ1aDFGVjFVNlM1M1pmUW9LbFU3UExMRGR2RFlRcG9HM1J4Y3JOZ21aYThvRnhzaHJFejBJTXlfcWhJdnVteTRGdFRjbnkyMUY3ZFBXbTB6VzBBVU9kT0hfWnYzZk5YNVlsNk8zZU5rTlVUYkF1RHdFbUVWekltQng2X1FoNkwyZWcxQdIBrwFBVV95cUxPV1pMV09aX3I3UXY2alprdFNVWVlnMEZmY2lIQVJlSURZaXduZFhSbC1XUmVOc2NZdE10SmNpSnRLLWFSd1VfNHQ0emtDS2V0R1IxZXNaOGhWRWtxX0lEQjM0S1FrRlhyX1ItZjVoTFdFZi14S0VOSFdQeDllV2tGX3dOd2ZyMUxYX0QydVBfUXJzMEt5akxYdzFfRXpZY1lCTlp2NVo2VGMxOWpWVlNj?oc=5",
+      "source": "upi",
+      "published": "2026-12-11T15:10:17+00:00",
+      "summary": "Post Malone re-releases 'Stoney' with 'Free,' 7 other new songs upi",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Sundown’s Game Awards Trailer Twist Was Obvious, If You Know Post Malone",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtdFVycFZMRlV6NlFUSV85NzkwLXJkYTdnaEFUNl9vbnNGVndvUno1TjJyMWxubzZxZ3ZwTlhjU3VvOFJPQ01oVDBhaGhXbEprak1VYm1OelVROEZIVy1BdEdKTm9NNDZGX1M5M2NjbURndw?oc=5",
+      "source": "TheGamer",
+      "published": "2026-12-11T15:04:02+00:00",
+      "summary": "Sundown’s Game Awards Trailer Twist Was Obvious, If You Know Post Malone TheGamer",
+      "categories": [
+        "awards_charts"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Claire Kittle Recalls Taylor Swift ‘Asking Questions that Matter’ the First Time They Met (Exclusive)",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUG4zUmRLNVViU1lMd21yeUFYaW56N1o1LWhkMDZ6b2wzbkY2eHJTNENqN0YtN1gxWU1ETzJzdy1mS1JGMXY5MFVRTDU1eWczQkhnM1l2Y0ttbzJ3Y0YyenVqV1JxTVNHNWtYMFhCRlhrMURyOHpzZ2tDaUZJYkNyaVd4N0hObFNDNnNjcFRFUElfc2VNNUdZbUtFNDBYcXBFUzdoa1hXMnJaQXVoTk41bGYyWWpjdEVLS19nSktvWVNmTzg?oc=5",
+      "source": "People.com",
+      "published": "2026-12-11T14:59:39+00:00",
+      "summary": "Claire Kittle Recalls Taylor Swift ‘Asking Questions that Matter’ the First Time They Met (Exclusive) People.com",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Music weekly: The Weeknd, Post Malone and a week of musical milestones",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPalBaV2RVUzY5ZWo2dENmazNkOE4yX2J4eTk2UkRfci1pLWFKbzJlallWSmlGalJHZmJmeHZZUzlhOVlFX0VzWnVEME9SRGR4WHRBcFNERkZyRFRaRTZKRlNKMVp4M3hiaUF1VC1qRi1xZnE0eEZCVC1oWXVIeE1hRWFlTkNFbW9ESURvaTBxNHpmWW1JUVhoMjhXS2dtWlpHNm9qQ9IBpAFBVV95cUxNSHNoSXEyc0l2b1MwdjdYODVta0huVnk5Y1FydTdqdWZxX19QZ2xkamVpcnB3TFVoZU16am9GaUx0UVUzU3M3bGw3cUZpWl9RWVRTZDRyNmQxQUVGSTJxQTNKVG14eWVFMnlhQzIyUWdGbS1JN1VldVZycTBZaHBYck9WS3I3OTlhc0JZNjJNbzJEWXBGX2dOeGNMSjcwdGpHYktTdA?oc=5",
+      "source": "Qazinform",
+      "published": "2026-12-11T14:42:04+00:00",
+      "summary": "Music weekly: The Weeknd, Post Malone and a week of musical milestones Qazinform",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone Gets His Game On As ‘Stoney’ Turns 10",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZRGk3NGJ5YmpnNk9VLXlodXdRY1RsbldfbUZHeEYxVEljTThTV2VQVXBOMG9ocTBteVo1ei1pcUhJc1F1TzVJY0wwYVUyTGFEdEFWZW5kbW93dFlWNHVJMXVhMTNUeVhVbTc4LVF5Mkk3ZzAwUnc?oc=5",
+      "source": "SPIN Magazine",
+      "published": "2026-12-11T14:11:00+00:00",
+      "summary": "Post Malone Gets His Game On As ‘Stoney’ Turns 10 SPIN Magazine",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Taylor Swift Incorporated Yet Another Bow Into Her Outfit and I’m Convinced It’s an Easter Egg",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVVBtZWJFYVdPZjdubWc4SVV6NnpsQXZpODBVaFpwTnNCc0dZeUdkMWJ6TlZEeUhRbUN4TldnQjVSM3ZLRC1YX2xCN25EOGhrUm1RY0RzUG1qYmZ5REpaQVFjZnR6al9rUFo3YXdIYnk0bWJ1WkhDLXVMaTk3MEV2VmFxR0NicVpiTnNKU1FCTGUyYTQ?oc=5",
+      "source": "Cosmopolitan",
+      "published": "2026-12-11T14:03:00+00:00",
+      "summary": "Taylor Swift Incorporated Yet Another Bow Into Her Outfit and I’m Convinced It’s an Easter Egg Cosmopolitan",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Travis Kelce Comments on Podcast Clip Talking About Taylor Swift Pregnancy Rumors",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQUxBNkpaVUY3ZGNsZjFUUU5HYmh0aXVEalh4eDV5VHg3S0gwVFhxUjcyX0VNRThTMUROcVRxZEsyNzFzRlQyOFNBa3hWdGI5QXlyd0NvXzl4LW9xRi1jX1d3NHZrTFktakp5NUFPOG5NakJ4ckNTOUgyOWdEeVZiMTNkN3Nndmw4b3ItM0tWOV9nbFZVeTNWdWk1TlBodjdIUEtfMVA5TFVHaFNpR3dUUzh4dWJnOVNaQTA0cjVzSXU?oc=5",
+      "source": "Cosmopolitan",
+      "published": "2026-12-11T13:37:00+00:00",
+      "summary": "Travis Kelce Comments on Podcast Clip Talking About Taylor Swift Pregnancy Rumors Cosmopolitan",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Post Malone and Leon Thomas Open the ‘Stoney’ Vault With “Free”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzTzV0ZV9Nd1NIMlZ5UllEaGRBZUU1c0l2MXZyMTBQd0dxbW5tZl9XZ2R0U0NDLTNsV0VFZm5sQm9lczdXZC12NXN2aEhlRkdJSmhzbDlCR09LQmlEbEQwWjVVT2l2dkwwa0E?oc=5",
+      "source": "24Hip-Hop",
+      "published": "2026-12-11T13:31:55+00:00",
+      "summary": "Post Malone and Leon Thomas Open the ‘Stoney’ Vault With “Free” 24Hip-Hop",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Colin Farrell Praises Taylor Swift After She ‘Did Us a Solid’ Licensing a Song For His ‘Slightest Touch’ Doc",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORlU2T2NjdWJWQzR0TTRjcHRMcl9UZ0dxWnI4VGd1amYtMHEwazZUejVlM1RBVkV3RzZUXzFBOHNjQ2FwNmJESm5XTG9aTE9tVTlYVjJoRXJkMDB1QVlLNHF0dHZuaDdrZU11TDNxWWV2Yzg3WGRIODYwWmlrenA1ejBXeFd3M3dpMEgwUVRxV2VPWGxQeE0xZXc5QUUtMVZEVnZXSDZtQjgxdnlBNTItRFhn?oc=5",
+      "source": "Billboard",
+      "published": "2026-12-11T13:05:41+00:00",
+      "summary": "Colin Farrell Praises Taylor Swift After She ‘Did Us a Solid’ Licensing a Song For His ‘Slightest Touch’ Doc Billboard",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift's $5,000 'Bib' Dress Teases Travis Kelce Baby Rumors",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWmRXOU82a2JCdEJacWFkaUdVVnZDYWFGbVV0TTlrS2lyX2Q3R2RSWUVCRlJfakNheGVDaGRpYlZFLW9jWkdWeHRjbHoyM2l4V3d2NXJMTU0wenBIVnNNMjNnR09FTmtrQkRVaUY3X0RGZV9hZUNuVHRsNGdQanJUeU9qa3pzeVlUN3AzdmdwTzI1LXRYOXdFZDJfU29ZLXlOeVd0SA?oc=5",
+      "source": "Sports Illustrated",
+      "published": "2026-12-11T13:05:00+00:00",
+      "summary": "Taylor Swift's $5,000 'Bib' Dress Teases Travis Kelce Baby Rumors Sports Illustrated",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Max Strus shares what Taylor Swift is really like after meeting her in person",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUHZKUjB0NHdhcng1WGNYU2IxbHRodHdFanZnV2xjdXBvdXFTNF9tcHVQU204cEtxVHBwd3lWUmtwSGk5Y1FCdlBKS3d0anZjVjdzZ1JIUk1LTmRvYTR2c0w0REdYUXhxUWt4aTRnNTNLdnFtZmNGaEVBcE12emNGdy0xb2RzYkhOeWFTOERFbUJad04zeGJ3cThleS1CdEZr?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-11T12:42:00+00:00",
+      "summary": "Max Strus shares what Taylor Swift is really like after meeting her in person Yahoo",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Lamb Of God, Black Sabbath and more are part of Post Malone’s metal Fortnite Festival playlist",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPME1hSTMxZy10QXlhZVAteGx1RE9zLUpSOWRKQjhzNXcwdmZjSGhIMTB6MHNnWDJVT2swSWtIa0cxdXktYkV5TzByUzFCZ0ExQWhmX0pYLWxzNkQ0akU4Y19rcDdHNlpvZy0yMzRzYk04dUVWSFZMMVpneVdBNWN2NTV0RjQ4cHRxS3lBaEkxX1JVOFBuTHR5b1B6OUpKNTFRRk5CeFpKbS0ydk1nYThYRmdUX1VqZms?oc=5",
+      "source": "Kerrang!",
+      "published": "2026-12-11T12:32:57+00:00",
+      "summary": "Lamb Of God, Black Sabbath and more are part of Post Malone’s metal Fortnite Festival playlist Kerrang!",
+      "categories": [
+        "tour"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "This Week's New Releases: Ariana Grande, Post Malone, Noah Kahan, Justice And More",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoLWhZeXZiVUxIWjlXZXhBTGoxUm55eTRlU0xjZkdwS0pRUlFlbmZ0cEtyM2M3cm5Jdy1UNWhad2hmenhKcHk4eUFPWE0xSGVhMHVaZTEzOERXWG5yckE?oc=5",
+      "source": "Stereoboard.com",
+      "published": "2026-12-11T12:05:57+00:00",
+      "summary": "This Week's New Releases: Ariana Grande, Post Malone, Noah Kahan, Justice And More Stereoboard.com",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone Celebrates 10 Years of Stoney and Teases New Album",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNEV4VVotX09tYnFzak5DSGNhTmFSb0ZOVVl0OEVOWmlsSEZTMVEtZ20tUTY0N3VNNUhORGxMdVRyMXZEcm9SSDB3eTZWZ1BCR1FXeTJ2b2I5Z0Fvc2xHekVraUp2WkpxUXVjczVHQWRfeUVINDdQVDdNalUzNTdGZjBhT21EUU5uMVFpc3AzcEVTS1FxNXJBSkxLSF9oOUxs?oc=5",
+      "source": "Power 106",
+      "published": "2026-12-11T11:29:46+00:00",
+      "summary": "Post Malone Celebrates 10 Years of Stoney and Teases New Album Power 106",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "All 262 Taylor Swift songs, ranked for 2026",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWUEyY1ZOejZlOGZVMWdqakRfWDRrTnVnVDRiSFdmMTJoc1dQdVZuNE9nazRMTlI3dmRuQldMajlZNG1LQUpSNFhkTlZLWGRoZzNuWjB5bWhkOVg3WFp5OVlUZmdhMUpKWDRWQkR3UGVoMmQwSkRIWDdkSWxvaE1odTNqcHk5ZXFpV3RxOW84VjNzdw?oc=5",
+      "source": "NJ.com",
+      "published": "2026-12-11T11:00:00+00:00",
+      "summary": "All 262 Taylor Swift songs, ranked for 2026 NJ.com",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Travis Kelce, Taylor Swift praised for handling of Ohio mansion dispute",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNazRSdjhyeVBTdDNTeDlhVjVQMl90Y2h6NElLZ0NmU29URGY1Q2hVYWtZM2RsSG1HdUVVVkZwREFLWGo2S3BnaUJYam9XWmVBX2hxRnBtVVVxenpUWnl2c1Q5eERBTXYzZW52U2MyNE1CcDJzQW1YSzJ5M3p1Y0ZpajZPZ0hFcTBodkNoVFBOUWRLZUZSeUJGbHJHcEVQMERDaWxBeGZSNzhXY1Y2d1RkcGEwdXJDQTJxSk1rbjZTLW94WXEtTFdneFljVDRmdw?oc=5",
+      "source": "Akron Beacon Journal",
+      "published": "2026-12-11T09:19:00+00:00",
+      "summary": "Travis Kelce, Taylor Swift praised for handling of Ohio mansion dispute Akron Beacon Journal",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Post Malone and Gylee Games Announce Sundown, a New Collectible Card Battler Coming in 2027",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVzFRY2lHY0dnMEhtS3ZHb2c5VkcyRVUyS0UxLU03S2xsLVBhMGpYek1vY09vVEN3cDZ0VGpsY1FEX0I4emRibFBEejNGQjZGSC1NcUtVUUpHSGcxZU9VLWUwQ2VXV2xoNjZRYk9oX3ZQR1M5aWhoY2hqdE1fMXZLZGZYcjMwSlpiaVBMRVVGU2VhejA3NVpXLTZsa1c4a1h4eDNsdi1n?oc=5",
+      "source": "Games Press",
+      "published": "2026-12-11T08:58:26+00:00",
+      "summary": "Post Malone and Gylee Games Announce Sundown, a New Collectible Card Battler Coming in 2027 Games Press",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone Takes His Cowboy Era Into the World of Video Games With ‘Sundown’",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUHV5eFRMdWMwc3lsUmdGMG9tRkVHNTdGeDBENzF4bUtEWllNRWVXUlhIUlNsVWUxMmJYdFo4XzFZRGdVbWdPR0lSV0R4X0hITTBGZjVjMWYzb3BvaEhxUk1XZDVZTFl1MDU4N3c1ZDNDYTh6eWxaME4ycXR2ak43aW91c3l5ZVNnUHRXcmZHMFRtX0s2UGdCeXI3YlY4S2M4OFloMDZEUE1mX1VU?oc=5",
+      "source": "Rolling Stone Philippines",
+      "published": "2026-12-11T06:42:59+00:00",
+      "summary": "Post Malone Takes His Cowboy Era Into the World of Video Games With ‘Sundown’ Rolling Stone Philippines",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone’s Sundown is a Western gunslinger game with robots",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNDd3ZDZFOVVKTVBFVnc5QzJfaUZESTV0MUxHZ3hROTRJS3NwN2w5NDdKMzEyYzVZVDRBeldNdGpXX1NTM2dwWmR2dUtCdXNVNEJVX2MxRW1sQ3BjbGZWT1lwdFc4OG85cHJHWFhCdDlrTHZuU24wMzZtYzIzS3pxby1fQWtka2tPa0pBcA?oc=5",
+      "source": "GamesBeat",
+      "published": "2026-12-11T06:39:56+00:00",
+      "summary": "Post Malone’s Sundown is a Western gunslinger game with robots GamesBeat",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone, Jade with Lara Raj, Jack Harlow and more: New Music Friday picks",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMmpVT2JBN0VTVmlCZ1RtWEt6VHlKMDZyLU5sTmFrTktTSWxfcTR4RTNic3JIUF9Xa3JwRUJIakxtYi1sa0ZvRndMV1BpM0plcnVRZDlfdkhWdHRfMTQ3Q2s0Qkt5aFFBU0VqeUUzWGpQc1hrc0cyd2pzUGRfVGJHODA4NDZzTnA2WlhTa2dqNVFvSEFkdGtLSkZQV20?oc=5",
+      "source": "Periskopi",
+      "published": "2026-12-11T06:29:39+00:00",
+      "summary": "Post Malone, Jade with Lara Raj, Jack Harlow and more: New Music Friday picks Periskopi",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone, Jade with Lara Raj, Jack Harlow & More: New Music Friday Guide",
+      "link": "https://www.billboard.com/music/music-news/post-malone-jack-harlow-new-music-friday-guide-1236402149/",
+      "source": "Billboard",
+      "published": "2026-12-11T06:11:38+00:00",
+      "summary": "Check out the must-hear releases of the week.",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "New Music Friday Guide: Post Malone, Jade With Lara Raj, Jack Harlow and More",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWHhGMkpSNnVLODM0MHo0Q1gyS1dVMlEtRENDM3dNVXQ4VDhpQnkzS0F5cmt2SW51R1NxTExqcEM1eHJUdUFmUXFFV1hBOFQ4dWR4eDZnTXBZZi10bm51X3FxbVJyeXlwR1d0aGR3dE9SQkhPVWhXMFZlYktBTEtZeUE5NnZEM1hUcEp6WUVPRm10SlRUNGZncnEyUVpKMXNIZXc?oc=5",
+      "source": "se7en.ws",
+      "published": "2026-12-11T06:11:38+00:00",
+      "summary": "New Music Friday Guide: Post Malone, Jade With Lara Raj, Jack Harlow and More se7en.ws",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
     {
       "title": "Fortnite Post Malone Skin Out Now, Comes with Over Thousands of Customizable Options",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HUTNUNlNPZFZ3UGhiMFNiYS1KcGFJUkZFUEZIZGNaTXpiN3MyTXZubjVWQVVEWk5DZlNFd2VQdXllUXdlZXp3R3Y1ZVo5c01QSDI4WllrSFZqeWc3NWFsZ3BWQ2PSAWpBVV95cUxNQ05RRHhFek1iRGdCdWZUQklHb0YxNjk0eEswTURFUlN4OWwyNWx4MW41dzYtWDhRdnJMNWJQbW10RlBQSFJITG85VmljQ1VuXzZMZGlDYWZuU1hKWkt0eFZ3WGxyZmtXUmJB?oc=5",
@@ -52,26 +702,26 @@
       ]
     },
     {
-      "title": "Melbourne Producer Dugong Jr. Teams With Post Malone",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONDZ1NmNpUzJHQUxxT083NjNjUTFENVB6djJ5MXdaVHNSVXZNdTNvRmRRbHBMVk5qZUFDT1Aya19wWHNUVDVwYjdJQXpIY25FRmd0Wjk0aEJFRHpfblhlLWw4bXAwV2ZGbV9fck85V2x0dmY3dS1GZkhmTGdSOWx1Y1d2aExQeGl3bWdn?oc=5",
-      "source": "Rolling Stone Australia",
-      "published": "2026-12-11T05:12:22+00:00",
-      "summary": "Melbourne Producer Dugong Jr. Teams With Post Malone Rolling Stone Australia",
+      "title": "Post Malone Celebrates 10th Anniversary of ‘Stoney’ With 8 Unreleased Songs: Listen",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZDd5VG91R3pqc3RKRkdfWGJnRFM5cjFDQnN2VDZHZWJLck9ZQmV6ZTIxS2IzQ25ybUxXVEMweUEyQ1VneFh3OUdkUzJ2M0xJSWlsLXhxWnZKRUh4XzlwdEYtZHd4QXJlSF9DQ0ZOLXZJZWJVWm5LQ2pnRUh5MVdDR0RfNHc1cUtsYWx3ckl0MDQ2NWJxQ1F0dGdHNA?oc=5",
+      "source": "Billboard",
+      "published": "2026-12-11T05:13:21+00:00",
+      "summary": "Post Malone Celebrates 10th Anniversary of ‘Stoney’ With 8 Unreleased Songs: Listen Billboard",
       "categories": [
-        "other"
+        "new_release"
       ],
       "artists": [
         "Post Malone"
       ]
     },
     {
-      "title": "Post Malone Celebrates 10th Anniversary of ‘Stoney’ With 8 Unreleased Songs: Listen",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTVU5ejdadzVSUlMtNTJLY2xEYVlQOTNfMmpBM0FSUjlMS2QyejhTMkR5RUppaU8zUDhydjQzVk03NTFhbkw0MS1MOTNic0xITlpzUEdiZGJsU3ZyajZzZXdESlJVaFd2enJqamtrX3ZEUEQ5ZjBaQmpEeHFvekhtREJ4TmQ0eWlzX2VwbGhkNVVxT0ZiSlQ1dWIzWHNfM25tdTdRWE5vaHBkRHBxN2h0ckVXUndDS0U?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-11T05:04:00+00:00",
-      "summary": "Post Malone Celebrates 10th Anniversary of ‘Stoney’ With 8 Unreleased Songs: Listen Yahoo",
+      "title": "Melbourne Producer Dugong Jr. Teams With Post Malone For ‘Stoney’ 10th Anniversary Reissue",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONDZ1NmNpUzJHQUxxT083NjNjUTFENVB6djJ5MXdaVHNSVXZNdTNvRmRRbHBMVk5qZUFDT1Aya19wWHNUVDVwYjdJQXpIY25FRmd0Wjk0aEJFRHpfblhlLWw4bXAwV2ZGbV9fck85V2x0dmY3dS1GZkhmTGdSOWx1Y1d2aExQeGl3bWdn?oc=5",
+      "source": "Rolling Stone Australia",
+      "published": "2026-12-11T05:12:22+00:00",
+      "summary": "Melbourne Producer Dugong Jr. Teams With Post Malone For ‘Stoney’ 10th Anniversary Reissue Rolling Stone Australia",
       "categories": [
-        "new_release"
+        "other"
       ],
       "artists": [
         "Post Malone"
@@ -117,63 +767,11 @@
       ]
     },
     {
-      "title": "Post Malone Reveals Sundown Card Battle Game for 2027",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55aTBxQkwxeUIyb0YzTENxaUszVjE5dm9mLWlyZm1VVmtzU1RDTlBUOEhPS0tKRGNueFVFM1dfRi1xZ2RCVkp6VFBUaHBmTW5xRkpFRktSWW1RU1MxTGpZblJvMlhZZw?oc=5",
-      "source": "cwibc.co.id",
-      "published": "2026-12-11T03:35:49+00:00",
-      "summary": "Post Malone Reveals Sundown Card Battle Game for 2027 cwibc.co.id",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
       "title": "Post Malone Reveals Sundown Collectible Card Game",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mRkNFTHlXQl9jWFhvOHdjUnM2OEJ6a0ZhaGU3Q015bG96enMyQlEtV3BTcWJCME5oXzlBOWlvRGxnSTExbVVGcnotaVhqY2QyaUQ4MDRvZ1RKUmZXQnpseUpMTmluUjdO?oc=5",
       "source": "Demokratis.co.id",
       "published": "2026-12-11T03:29:02+00:00",
       "summary": "Post Malone Reveals Sundown Collectible Card Game Demokratis.co.id",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Post Malone teams with Gylee Games for collectible card battle game",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcUpLOURPQUZHWDJTZ0F5NnpqcEFINnl2aWVtNW1mTHNlREtGUzRHR05QZEVCM3I2NVVLLS02R2pyS0NCUHM0ZmxveDA2QkthLWhCOFlxcmh3bGtfSmd2b0VEUU5samRJZGtPanFESGpNaTZnUjRCLTNxRlZSbXlRekFSMUdBUUN2Y2JRejdvS3ZfTjlGb0lZc3ZhWktsdw?oc=5",
-      "source": "The Music Universe",
-      "published": "2026-12-11T03:27:53+00:00",
-      "summary": "Post Malone teams with Gylee Games for collectible card battle game The Music Universe",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Post Malone Reveals Sundown Trailer at The Game Awards, Game Set for 2027 Steam Early Access",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDhoNjNrY0dMUml1T2ZRWnVCdTJLVk1FZ3FIQi04MnNmU0FZVmZPVzZfTjc3RzBqYW44YWJPUWFMNkVqZHZ3ZXdVaFRvS0M2X2tMOU1Ld2RMdFdEMkVIaGdYeTJRX0kxcDB0SjhkbFV3TUF4eE5JM2hwNHFFZFNJR0RDcm1yQ3Jl?oc=5",
-      "source": "Wisevoter",
-      "published": "2026-12-11T03:20:00+00:00",
-      "summary": "Post Malone Reveals Sundown Trailer at The Game Awards, Game Set for 2027 Steam Early Access Wisevoter",
-      "categories": [
-        "awards_charts"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Fortnite Adds Two Post Malone Icon Series Outfits",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYY0FxcW9TeTJyYVA4Vm5Ta3gtNU5CMjc4OC02ZlF4Sk5nUHZ5TTFqMHZ6QXN5cDVjT05IQ0JWcmRERkZoTFBrYktKaVg5a0ZmZDlSc3JMMXlqanVlUF9LbjdmVGdhMHQwWlJobU42eDVTdw?oc=5",
-      "source": "BeritaJejaring.co.id",
-      "published": "2026-12-11T03:16:18+00:00",
-      "summary": "Fortnite Adds Two Post Malone Icon Series Outfits BeritaJejaring.co.id",
       "categories": [
         "other"
       ],
@@ -221,50 +819,11 @@
       ]
     },
     {
-      "title": "Fortnite Adds Two Post Malone Outfits to Icon Series",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GZmQxQXFuYUd2S2VFVWRHYlNXNFBNby1hUVhzcDIwUE1EMDdjODhWVVB0QTZFT0ZIQV90WHJqdzhIUWJpQnlxYmd2NW5fSmFmdlkwT2M2ek0zUXM2dG9kekZFYjN3NWQzYzIw?oc=5",
-      "source": "Limapagi",
-      "published": "2026-12-11T03:12:39+00:00",
-      "summary": "Fortnite Adds Two Post Malone Outfits to Icon Series Limapagi",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Post Malone’s Sundown is a Western gunslinger game with robots",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNDd3ZDZFOVVKTVBFVnc5QzJfaUZESTV0MUxHZ3hROTRJS3NwN2w5NDdKMzEyYzVZVDRBeldNdGpXX1NTM2dwWmR2dUtCdXNVNEJVX2MxRW1sQ3BjbGZWT1lwdFc4OG85cHJHWFhCdDlrTHZuU24wMzZtYzIzS3pxby1fQWtka2tPa0pBcA?oc=5",
-      "source": "GamesBeat",
-      "published": "2026-12-11T03:10:22+00:00",
-      "summary": "Post Malone’s Sundown is a Western gunslinger game with robots GamesBeat",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
       "title": "Sundown is a sci-fi western card game from Post Malone and Gylee Games",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yWjZsV2FWc0JjdTJ0TDltaFdPUnpYVWJnMy1tdHNpeXd2YmEwNjBmSHNIdzF0S0ZteXdIWlNVMTBZekpUOFFkWTFYbFpfVnVwbEM4VGp0T0t5dVllQlIxcXE3N2IxNV9LcTd5VlY5MkFIeVI0bmhpaHhucXFnZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hXzlJV2hFcS1HS2xlYjJkRjBMVXBCOGQ2QlNYQUxIeXl5aE9NbXVoY19NdjM5N3lWRVI2NUNhZV96Zk10R0pFanNfb09lbnJhTmZmSmoySHZrRkd1ZDk5VTFWZ3ZLTWEwMkg0dGg2eW00VmJTQzRBZkozY0U?oc=5",
       "source": "Shacknews",
       "published": "2026-12-11T03:07:00+00:00",
       "summary": "Sundown is a sci-fi western card game from Post Malone and Gylee Games Shacknews",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Post Malone Game: Fortnite adds 2 outfits and 3 Jam Tracks",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MQk5ENEhuNXJkU01hcE9aY3hhQVc3MFc1ZFdNdGVtWmpiUG1WUGt5bDI2QWtsVTBNeHhOV2ttb3ZKZ3VpX2M2dA?oc=5",
-      "source": "El-Balad.com",
-      "published": "2026-12-11T03:04:41+00:00",
-      "summary": "Post Malone Game: Fortnite adds 2 outfits and 3 Jam Tracks El-Balad.com",
       "categories": [
         "other"
       ],
@@ -312,13 +871,13 @@
       ]
     },
     {
-      "title": "New Music Friday: JADE x KATSEYE’s Lara, Post Malone, J. Cole, and More!",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdUZURHNidVdvN3JYZVMybHgzS3JPQmJObWdPWjlvSzVzOUtYTGY2WGtjaklpNUxaLWI3bF9mSFJINUsybGRxY2VFTDctQVQ4QXlsVTAtUEdENE5mMzc5cUlVM3c2OVZudm5lRUpKbUc1QzJQQ0lia0tFTDR3b2xQYnUxLW4tZzlRZ2ViNEs2V2lSS1Z2?oc=5",
-      "source": "InMusic Blog",
-      "published": "2026-12-11T01:13:18+00:00",
-      "summary": "New Music Friday: JADE x KATSEYE’s Lara, Post Malone, J. Cole, and More! InMusic Blog",
+      "title": "Post Malone, Jennifer Hudson and more to perform at 2026 FIFA World Cup closing ceremony",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYnZaZ2hiS3BfSG9lVU44bHNjQUI2R3I3anBjbERtTUc3OWNiSzY1TDlLdEozSUtGOXlrV0ZURW02WEdJS3JCSk1Ec1pFVGdhLUlXSl9BREp6OEp0bGt1X2F5T19KUFl1SmVubnViTlBfRHNoQWt1QzdfUkdqNDR3b3B4dHBHcTdReHAzam5MREtEa3E4V3pEdzdDcG9SbDNyNzlBZNIBqgFBVV95cUxNRUNVZzNvdi1tempHUzRHOWp0cExUTHlUbUtacjN2OFRDdlFFV0FlRTl1TW5TLWxPdkVMMGVNR2NqdmFhRm1OSF9rc04tdEN4dVNScERibjc3MW0zUldnV3R4UU9pXzRnY3Vjc1FITGpMMVpabEJ5RUF6X0hacGZOd1ZTczJYWUtVY1ltRFR6NWRjMVRDN2VSVkw3UUtqcEpjazM0RE5hOEVhQQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-11T01:26:05+00:00",
+      "summary": "Post Malone, Jennifer Hudson and more to perform at 2026 FIFA World Cup closing ceremony ABC News - Breaking News, Latest News and Videos",
       "categories": [
-        "new_release"
+        "other"
       ],
       "artists": [
         "Post Malone"
@@ -356,19 +915,6 @@
       "source": "AllHipHop",
       "published": "2026-12-10T23:02:02+00:00",
       "summary": "Post Malone Brings His ‘Congratulations’ Look To Fortnite As ‘Stoney’ Turns 10 AllHipHop",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Post Malone Celebrates ‘Stoney’ 10th Anniversary With Los Angeles Concert: Full Setlist",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTzZ1SXF3N2ZyanYyTXNFTUtFUnRmaUZrUDFpSHQ0bVdiQ290d3VnVHBRU2h0Mm1pRW5nbDViUHJzSE5BT01kSXI0QVBtVUtPVWZ6eXdFMFp1NVhYcXo0bm1UVE10S3BkMWRobXd0TW1EYVBnYjFjOUFKTkJTODNSYjE3NVc5eGJH?oc=5",
-      "source": "InMusic Blog",
-      "published": "2026-12-10T22:37:32+00:00",
-      "summary": "Post Malone Celebrates ‘Stoney’ 10th Anniversary With Los Angeles Concert: Full Setlist InMusic Blog",
       "categories": [
         "other"
       ],
@@ -416,11 +962,50 @@
       ]
     },
     {
+      "title": "Post Malone Shelves Asia and Australia Tour Months After Cutting U.S. Stadium Dates",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVDM3YktqS1NtS2ZUWDg4NjdZZWU1dWdIMmZVc3BwaGU4MEloNUhpeW1qM1BMdkduemtyeGsxaVlZUUlJOXdhclNQME51M1NveS0ycU5fajdVRG5KMU82QU9fRW1EeTk5cV9xdFlKVkhNYTgwdFNKVjJyRWpsdFBSc01PMA?oc=5",
+      "source": "TicketNews",
+      "published": "2026-12-10T21:13:29+00:00",
+      "summary": "Post Malone Shelves Asia and Australia Tour Months After Cutting U.S. Stadium Dates TicketNews",
+      "categories": [
+        "tour"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
       "title": "Post Malone Celebrates 10 Years of ‘Stoney’ With Eight Unreleased Songs, Rare Green Vinyl and Pop-Ups in Three Cities",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQUVZUmN5WWxTYWdLYXhHZGZTaU9sMU0yR3UtWUxNc0J3U0kzTTZRdlFNTGZHTHo2WWphOXVubUhyc0wtbHl1SWUzQU84T3BBU3Q3UEk5YVF6MERSc0FzUEgtbUhUOE4zT25yTTBrLUxsR0MtaHVCSi1kZWJLYWdlejlKOENYQmthdlBaNGRzMlg5ejFPNlJrMnFpWVFvSUE3UmhTSVA2OEdEZnVnVWxQTk9sdF9qMDU2dm5lbndGeHpXN2lRTlBZdGFLRVNQcVBxQVdpU3hXS0xQdFc2c05IVmozVl9xUEo3Z3BxWQ?oc=5",
       "source": "That Eric Alper",
       "published": "2026-12-10T21:06:40+00:00",
       "summary": "Post Malone Celebrates 10 Years of ‘Stoney’ With Eight Unreleased Songs, Rare Green Vinyl and Pop-Ups in Three Cities That Eric Alper",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone New Album: Finished, Announced at the Stoney Show",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPalJraHdYTEZTVXVwbkRwX05GajN5S3JEeGNYUFNNaHB1R2VDQlZRdWhsMlVpdGhVMkpRNE1sVThVcjNseElDQzJTMkVPbDFHS1U5eHNjR3FaTGg1czgtb2oxeDVfWC1EdHQzdG83MjNId1JBcDRicFhtZk1IS3otVWZlb3A?oc=5",
+      "source": "Respect My Region",
+      "published": "2026-12-10T20:59:28+00:00",
+      "summary": "Post Malone New Album: Finished, Announced at the Stoney Show Respect My Region",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Ohio Commissioner’s VIP Post Malone Tickets Draw Ethics Questions After $250K County Sponsorship",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQUYxYW1IZFBTczd1T3hLTEdDRG95MUdDSEVYMUtDc0t4c3lMY05xaWYxUFU2YUhyVWFwZkFpaTl0UmQ2QURzSzJKcXNaSXY5OFRLNnJSMVo5RjJNNDY3eHZXZnU1ZkhrTUNibi1OS1dGRk9HV0p1U2J5THo3aUZsclZB?oc=5",
+      "source": "TicketNews",
+      "published": "2026-12-10T20:49:21+00:00",
+      "summary": "Ohio Commissioner’s VIP Post Malone Tickets Draw Ethics Questions After $250K County Sponsorship TicketNews",
       "categories": [
         "other"
       ],
@@ -447,6 +1032,19 @@
       "source": "People.com",
       "published": "2026-12-10T20:47:43+00:00",
       "summary": "Randy Newman’s Surprise Song for Taylor Swift References Travis Kelce and Cleveland People.com",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift inspired a new Randy Newman song, and it has a Travis Kelce joke",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOUdobjlzbjVYN2FHNE5OSlY3d3laQk5Qa1k3a0lXVTNkcXVCWDFqMUpmbzRCTVpMT3ByUHFHVjVpc0Noek9qakwwSUw5SlRBZDVvMFB5ZjlqVXFORXJMZUh2NDd4MjM1c2ZoRmRycF9iUXJ6U004WWR1UkJWbkFQTlowNVVOWU9Ebl9YcDc1Y3NndmRTWExjZFVYNUxvUm9KSVR1R1dPMDVnOF9mWlhZaHJRUnc1M2ZkMlV5d1hsdXBWZw?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-10T20:14:00+00:00",
+      "summary": "Taylor Swift inspired a new Randy Newman song, and it has a Travis Kelce joke USA Today",
       "categories": [
         "other"
       ],
@@ -546,19 +1144,6 @@
       ]
     },
     {
-      "title": "Claire Kittle on Julia Roberts’ Phone Number Dilemma at Taylor Swift-Travis Kelce Wedding (Exclusive)",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMnU2elZ4c2NHOThySnZKWnhIN2Q4WXBiaHdTVHh4bTJLOUxOTmpiUDUxRzgwU2RzX2pEVXFvYkpKNjYxbGJOSGt3eUdfNWF2QXpVMUlxU2Y0UmIzRmZyT3dqT1A1eUV6LUtoOGRCczV4ZElaMTBGellDSzFvN2lCUTlyTkdjNk10YS0tUm83SmFlWm8tNEhoeGVvOS0xSXF2cGZLbE5pa1REWGNrUkNhSjNneDl1eHZ0ZGRWNQ?oc=5",
-      "source": "People.com",
-      "published": "2026-12-10T18:46:26+00:00",
-      "summary": "Claire Kittle on Julia Roberts’ Phone Number Dilemma at Taylor Swift-Travis Kelce Wedding (Exclusive) People.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
       "title": "Fortnite Post Malone Icon Series collab launches December 10",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aRG9ZeWJhdEtHUnZyc3JJYkJFdWdoZExIMnRzNnQ4NzJmM1Z4SkNoU1U1SkY4UmpmVHNKeHcySVhLYTh2Nm1UVEQ4eDlFOUJFYjk0VzRDWHAyV1lseWVHSUNKaS16Zw?oc=5",
       "source": "games.gg",
@@ -611,6 +1196,19 @@
       ]
     },
     {
+      "title": "Post Malone Icon Cup Battle Royale in Europe: Session 1",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40aVhMMWl4RHNvYXBKZUpxYWg5YUdWY3JhbDNYZE93SHJxNFQ5S2otTXNMSkJseWpsSlZNaU1hNFlQRGpvcEc4S3V6bTRCLWwtOEl4T1hJeWNQd1NTTGdJQkpVMlZiXzVsSklVZEZLVms?oc=5",
+      "source": "Fortnite Tracker",
+      "published": "2026-12-10T18:00:00+00:00",
+      "summary": "Post Malone Icon Cup Battle Royale in Europe: Session 1 Fortnite Tracker",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
       "title": "Post Malone Icon Cup Reload in Europe: Session 1",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLXFyQkU1dG1DQmRFNDJlQloyR19GRG9PUEVUU0t3cFhkbHRNLWNFcVlaRzc0Q0ZKZG5pYVgtQXYxSTNuenNjT3hrT0lkMmo0cFh0djlfN2tDSkNlNEkzd1p1RGJ2WTVhbVQxVTR5OU9VSEx0VTlwZU5KaTB4Tko3QXVQWkRWV1hLalk1LWlIam1WQ1h2dGFKMG0tQTNsZw?oc=5",
       "source": "Fortnite Tracker",
@@ -624,68 +1222,16 @@
       ]
     },
     {
-      "title": "Post Malone Icon Cup Zero Build in Europe: Session 1",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNGFnNmdpdFJOOVFWUWJ1UjVhRGxTOW1TbEgwSnUzTDFRUXdFVi1VNk5wLVhhVFprSzJNYTZ1bkdnbzRucl83RWE3a3VIRzdtbHVaUWNRdmpqS1ktaTIwMDZPNzVGZ3d0MTZiWjczRjl3T0UtWFNBakh0ZHV4V1ZObmlSSTVmR0tnNzBJUVhtOVhJYW5CQWZrOFNLZTh1ZjVYVHQwcw?oc=5",
-      "source": "Fortnite Tracker",
-      "published": "2026-12-10T18:00:00+00:00",
-      "summary": "Post Malone Icon Cup Zero Build in Europe: Session 1 Fortnite Tracker",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Taylor Swift Has Worn 3 Black Looks in 2 Days—Including a Prada Bib Dress",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXItdHlBdjBIWmpjdTJHc1NvZ3UwV3VidUM2RmxJRVVLUHB1SnRiWndZWHRtRDR6YS0xX2tTejFZYm5ZZW5TbVpwZEFmak9pWHFVZmtHZlhmVE5tdFNfZ1pGQm9DUU5SODhSVV9HT3VZS2lGLURJWWphM2FtcTc3OG54cmhfbm8yN1dsZ1FkblhROTZDanA2YzJyeTNHbVFVLVd1NVI5UHh1eEtTeHpENjdudTM?oc=5",
-      "source": "ELLE",
-      "published": "2026-12-10T17:50:00+00:00",
-      "summary": "Taylor Swift Has Worn 3 Black Looks in 2 Days—Including a Prada Bib Dress ELLE",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Post Malone ‘Stoney’ 10th Anniversary Pop-Ups Announced",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb21keEd2em8ycGZ1dm1VOVdmUjR4TENrZVozZ0xocElGVkoza1NqbjFCbnMzZjdnMV9kOEJ0bFdDUnhvTXc2VzlGX0I0YjhDUlREQnBXRXZ6X0VSTElGbDFXbVFsSUlMcW1UT0NwRFQ4VzBGakVrdkJwYXF6Y0VfSGJ6VEotQzA?oc=5",
-      "source": "uDiscoverMusic",
-      "published": "2026-12-10T17:27:44+00:00",
-      "summary": "Post Malone ‘Stoney’ 10th Anniversary Pop-Ups Announced uDiscoverMusic",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
       "title": "Still the Champion: Freddie Mercury, 35 Years On",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3pPZjFUSHlPeGhTclF5SlJEcmhYN203LUNjZEYzNm5Xa04xOHhzcS1Pcm56MlNqcy1oOUZoWXhSOUhZVGZsM3U0RlpXRUMxZFN6MFlmN28zLTVjR2xuWkFnWlFQM01mc2xpLUItenNuWUpkZEhSamxRaV9DUnNKMjhweXRNT0NPMEpoelR1WdIBlAFBVV95cUxPUDVfUnJhUG14UnNiOU5RbV9LUS11dUd1LXdxOEJ3bnhTOHROa00tbzhGUWo5QWZGWlEtbGtQYXNoZ0hZMS1WTnlZckN5WmNlTkxveE54RnBXcnBjUC1YSDNuSk1UMWpLcl9ueXYtNm5VNHUwYUpqQzV3YnlLYnhqc2Z1dk1mYzhCV0lBU204TTA0V2xs?oc=5",
-      "source": "The Mirror",
-      "published": "2026-12-10T17:15:00+00:00",
-      "summary": "Still the Champion: Freddie Mercury, 35 Years On The Mirror",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnSENzTUptTHY3ZDNTTFFTcUt1c21kTWVTeVZ3bUNLZVUxMlMxUkVheFZLaDU4LUZacmRBQlBYM0t0UEhzbjN1N0hOOFF3UDhZZ1laTWpoNGlwcWItdDV4cmZRTndJZjgtb2daSWhFa2ZVbFNpXzVZMC16ejdYb0U?oc=5",
+      "source": "Yahoo News UK",
+      "published": "2026-12-10T17:19:13+00:00",
+      "summary": "Still the Champion: Freddie Mercury, 35 Years On Yahoo News UK",
       "categories": [
         "other"
       ],
       "artists": [
         "Queen"
-      ]
-    },
-    {
-      "title": "SXSW Music Announces Class of 2027 Program Showcasing Emerging Artists",
-      "link": "https://www.rollingstone.com/music/music-news/sxsw-music-class-of-2027-program-emerging-artists-1235673375/",
-      "source": "Rolling Stone",
-      "published": "2026-12-10T17:00:00+00:00",
-      "summary": "Austin fest will put an “even brighter spotlight on the artists we believe have the potential to become the next Billie Eilish, Kendrick Lamar or Fontaines D.C.”",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
       ]
     },
     {
@@ -715,32 +1261,6 @@
       ]
     },
     {
-      "title": "Taylor Swift Honors Randy Newman at 2026 Society of Composers & Lyricists Dinner: ‘He Ushers Us Through Our Childhoods’",
-      "link": "https://www.billboard.com/music/music-news/taylor-swift-honors-randy-newman-composers-lyricists-dinner-1236401789/",
-      "source": "Billboard",
-      "published": "2026-12-10T16:43:21+00:00",
-      "summary": "\"Every new generation born creates new Randy Newman fans like me,\" the pop star said.",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Post Malone New Album: Finished, Announced at the Stoney Show",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPalJraHdYTEZTVXVwbkRwX05GajN5S3JEeGNYUFNNaHB1R2VDQlZRdWhsMlVpdGhVMkpRNE1sVThVcjNseElDQzJTMkVPbDFHS1U5eHNjR3FaTGg1czgtb2oxeDVfWC1EdHQzdG83MjNId1JBcDRicFhtZk1IS3otVWZlb3A?oc=5",
-      "source": "Respect My Region",
-      "published": "2026-12-10T16:41:42+00:00",
-      "summary": "Post Malone New Album: Finished, Announced at the Stoney Show Respect My Region",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
       "title": "Taylor Swift Surprises Carly Simon with Heartfelt Tribute: ‘I Just Admire You Endlessly’",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZGhIc2RRNS0yU3Q0X0VDUzV0ZFBhY0NVUnVQQ0JwYVNkTEM1Ukg4dUhOVXoydkxoODctc0VEVVA0T3E5S3pDVXZPSlBHcW9aVkRvR2pKNmJfam5KOUhEWGVBUERvRzh4QmM4eGNVcG9iN1JfRVlSaWtWYXFlN1hpTFlVbGhwdnotV0JTQ3Fn?oc=5",
       "source": "People.com",
@@ -755,10 +1275,10 @@
     },
     {
       "title": "Post Malone Drops Into Fortnite With Two Icon Series Skins",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMlZXclRIeU5SX0FESzR1Rzd2bFRQMXNJM2pvZkNaRERpM2g1UmV2MUYyRU40U3IzaTJ0NGluNU9nOXR6UDVicXVYMkhnWHZ5QlJlbDM0TndzUVR3SDRIMldkNFVHd0hEcm1kRFVTWlVUbnBuWjRxbEJwRXNMZ242RHlQeU1pdktFTzdWczhfSVZXMmNE?oc=5",
-      "source": "WiLD 94.1",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOXzlwSmtoRlZEd3Zna1BiV0FIR1JtM2xnZk5JN2toSnpNQUVSWklBc3FFdmZoUUhRTmxydjZTaEs2ZEh6SVZUWjdKbXR5d2FJMEhla2VYU0lyR3B6QTlMN0ZDNTdWM29DRU1mb3JScFhodFFiYlRXV0ZxY1VUbkRoalZPeGdPQmw3VHFZSXhTbTNWZHM?oc=5",
+      "source": "foxy99.com",
       "published": "2026-12-10T16:21:08+00:00",
-      "summary": "Post Malone Drops Into Fortnite With Two Icon Series Skins WiLD 94.1",
+      "summary": "Post Malone Drops Into Fortnite With Two Icon Series Skins foxy99.com",
       "categories": [
         "other"
       ],
@@ -793,19 +1313,6 @@
       ]
     },
     {
-      "title": "Taylor Swift’s Holiday Party Dress Came With a Bejeweled Bib",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdWRXTVVWZkJodVJOT3ppdFJMWU4xMVcxU29XQTAwdjJPQWVua2VfWW5KQW5yelBqcUlDbktINjdLOTBpTzNRZzd2Y183R2ZrM3VYTTlfMGQ1VlRmdDN5Q3Vyam9WTGRnWWRVUmRtalh0UUoyT0luRzVLUWtXNzNIMkdWckFBVnVham9udEFMQzNLSUVrUThjRHBhdUhCUQ?oc=5",
-      "source": "Vogue",
-      "published": "2026-12-10T16:12:03+00:00",
-      "summary": "Taylor Swift’s Holiday Party Dress Came With a Bejeweled Bib Vogue",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
       "title": "Randy Newman Debuts New Song About Taylor Swift",
       "link": "https://stereogum.com/2534481/randy-newman-debuts-new-song-about-taylor-swift/music/",
       "source": "Stereogum",
@@ -829,6 +1336,19 @@
       ],
       "artists": [
         "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Post Malone Celebrates a Decade of Genre-Bending With Stoney Anniversary Show and New Album Reveal",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeno0Vk9GaWhJOUd6eGVqeHZtaC15X1B3NW9RbVVvTXVTdlplUnNuaTZiSUFrMXo4VmF0MnNzTGhfMTRmOFV5TWlqdkVBQTBFMlVhX1BpMW4wcVlMcjdZNHdPYUR1YVl4ZE1Od0JRWGtFenBJeFdYanZuR2ZyQWowNmZtS3hwVnNRNEpUTFdnU3NCdndjYi1SYlJjRHA0MmdVTWV4TDR2TDZJN194aE41akpXd0xMZC04TU1iVldrNjR1aXJHN1g3V01SejRjUUl2dzQyU0RuRQ?oc=5",
+      "source": "The Hip Hop Democrat",
+      "published": "2026-12-10T15:34:39+00:00",
+      "summary": "Post Malone Celebrates a Decade of Genre-Bending With Stoney Anniversary Show and New Album Reveal The Hip Hop Democrat",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Post Malone"
       ]
     },
     {
@@ -859,7 +1379,7 @@
     },
     {
       "title": "Post Malone Icon Cup Battle Royale in Middle East: Session 1",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlBuSjZVekJDeDZvXzNINTVHMmlXMlYybGdDOElYQ0tiVVo3UFc2RTgwOVZRaUE0QWxZeWZaR3Z6OHcwZS1qWWVtcGRSd2tCbUlfa2NWZmZKQ1ZwaHhrUWw3WVA1UHpIQW9FNnB1VW1IWjZ6ZXFKc2Z2R09qWEFEeXhkdXNPaFNLTXJTNTVBRTdobGs?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUlRkUUI3RW5nNmtaMllrb0VTME5YSTl0c3VxNWZlOGg4SHl0bE1xVkRQUmdDcUpZVnJJLTFfS2RsWEdxeE9fU2pTeUQ2TDF4YzM4dUxFUi1zaDVRNnhBeTJwR25EaHJyYUsyaUtHZHQtQTlYSlB0VHBQd3JEZzB5bEhNd3dNRDQ0U21ndzQ2TVdibFk5X2ZWTUVhX0k?oc=5",
       "source": "Fortnite Tracker",
       "published": "2026-12-10T15:00:00+00:00",
       "summary": "Post Malone Icon Cup Battle Royale in Middle East: Session 1 Fortnite Tracker",
@@ -910,59 +1430,6 @@
       ]
     },
     {
-      "title": "E-News | The relationship between Taylor Swift and cancer misinformation",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdGlvSWNKd2xSUU1jVEo4NXJwRnBOVE1hQUpZVXlIdnBCcTBEZzRHMU91QVlMUkplcHFicHFDblhMV0JJSGFTUk5EZWp1TVZzVWpnc3NKQUlSUjVlUzBTQ29jSkI4SXp3NXRic1p4RE52bndtZDlJVlRvR1BNNTJnQ3ZueVVrbVVZNUtDOWlYQUdBZ1lrRVllNUMyelJYVTNPUWowbmozMHM?oc=5",
-      "source": "West Virginia University",
-      "published": "2026-12-10T13:00:00+00:00",
-      "summary": "E-News | The relationship between Taylor Swift and cancer misinformation West Virginia University",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin Announces Endless As Its Seventh Album And First In Eight Years, Due March 19 2027, With Through The White As The Third Single And A February Tour Alongside Starset, P.O.D. And Filter",
-      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPYUhvdFJvQVhmRlRPOVZIYnVocUVUcUxUcjZKdGpIUWstcEZSbVVBQWxfbXBkMGdnQzNtY0V5Y0NCMmVORUxjamZYeWhhMkU2RFU5ZmJSQUpseWV4d0o4ckNlcHZEUWw4VGRmUUFwSENpRXFYVXVwa1ItenBkOWpFcVpidExuV1FWZzdjNTFIMDFoXy1aMmxGOXBvQXY3TVBmYWpZVWVFR3pNZHlLZEhiV0JLTndNaGxtYkl6ZFljR3BKbkpBamR6RFRkUUhoSkpOTHV0dWFBMHQycmkwbWxlTFJJQjZaNFdCNlZYVDR1ZXYySU4ta0pZQ2pOTHlNMVRlOGw3ZHFRQ0lkMEdjVEQ1d2JvYTBqQWxmU3ZKYjVuaUItZVhaY3FDd1ctRExnWEZYT0lwQmZBWUNPZkxuUVN3dnYzZDRNdnRYY2tBajNJTEtWdlV2bzE0VmxpdGFPRGthU09JM01CUmwtR0FBYmtVSHVQUHNtUzdTSXgyOA?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-10T12:52:59+00:00",
-      "summary": "Breaking Benjamin Announces Endless As Its Seventh Album And First In Eight Years, Due March 19 2027, With Through The White As The Third Single And A February Tour Alongside Starset, P.O.D. And Filter NewsBreak: Local News & Alerts",
-      "categories": [
-        "new_release",
-        "tour"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "Taylor Swift attends secret Randy Newman show in LA – where he debuts new song about her",
-      "link": "https://www.nme.com/news/music/taylor-swift-attends-secret-randy-newman-show-in-la-where-he-debuts-new-song-about-her-3978463",
-      "source": "NME",
-      "published": "2026-12-10T12:50:02+00:00",
-      "summary": "“Heard she just got married to a tight end/I knew I should have told her I played tailback in junior high,” he sang The post Taylor Swift attends secret Randy Newman show in LA – where he debuts new song about her appeared first on NME .",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Post Malone Marks 10 Years of 'Stoney' With One-Night Show, Confirms New Album Is Finished",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSDJTbmM2bU42c3FFZm9iY3hNX2EtMFdGT296aDdlcmZQMDJVTFg0MXVkNXlkOUtZRmZsb1ZDNnMzQ2EyZEhyY3RTODU0U0dnLVA3S1RKanJROU5qQlpBWlBsak1qN2xXYzlHSkJtMnVvc2xZYUlNTGxSc0I4MktOaTEzaEtRWnFqaW9nek9ZbTQ0TzRJeEl1ejduRlZDNGdlQ3hGQmpfcVplQWxzNENrSVdwQzY2RFdxdVVKVw?oc=5",
-      "source": "Music Industry Weekly",
-      "published": "2026-12-10T12:20:39+00:00",
-      "summary": "Post Malone Marks 10 Years of 'Stoney' With One-Night Show, Confirms New Album Is Finished Music Industry Weekly",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
       "title": "Taylor Swift Delivers a Showstopping Performance on the TODAY Plaza in 2010",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdm51S2FwTVBFeHRJUWxnc2hUOEZiVWt4V04yM3o4YUIyTnB4YVdPTnYyYlA2dmtqckhmZEhRcjBqMHdyNUxLanRHSS1zTS03VXBBQS1zT3hJSDFUWXJ4VHYxazJDT1BIT0otX1p0Q0QtQVRTcFJiTWotVzFxWmc0NU0tR1pCa3kyZ2tueGwxV0ozM0d0bzBvTQ?oc=5",
       "source": "TODAY.com",
@@ -1002,11 +1469,11 @@
       ]
     },
     {
-      "title": "Post Malone Celebrates Stoney's 10th Anniversary With Hollywood Palladium Show and Album Announcement",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3hKWVZXUzViWVM5QkNFMDlGVU1CTzFnNUs3ZTZLTXdHRVk1dUx4V2dmbHVzVUgzVmN5endCMnhkU052VllnVjBuVXNRQVRkazQ5SlpNLVNhcTRDQjZsUzhzb251d0ZWUmtTYUxyOVNnYkoydmJJY3N0NnF5OUZjSUFlbFRnWDRkUnhwT3lIZ01wcm95OWFHaHhwa0U2WHJQa3c?oc=5",
-      "source": "Wisevoter",
-      "published": "2026-12-10T10:27:00+00:00",
-      "summary": "Post Malone Celebrates Stoney's 10th Anniversary With Hollywood Palladium Show and Album Announcement Wisevoter",
+      "title": "Post Malone Icon Cup Zero Build in NA East: Session 1",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSkU3dXZyc1dnbmtNb3pJOEFod3c2X21vZ1pDYjZMXzRQQjBaQnFydHBqOVFhNnhBaFM2akFVRUNHalkyR29GTk1sdVpnc19ONmk3SHpZVElLX2FBdDBXTW1KekU4MGpXZUZiWXJuTGJwSGdmb2laZDlXRTZ0WG9WWHdLclhtbXgtUlp3QVJJQ2QxckhTdC1Za2JIa2JiWUJpR0tCb3Y4WQ?oc=5",
+      "source": "Fortnite Tracker",
+      "published": "2026-12-10T10:16:53+00:00",
+      "summary": "Post Malone Icon Cup Zero Build in NA East: Session 1 Fortnite Tracker",
       "categories": [
         "other"
       ],
@@ -1031,7 +1498,7 @@
       "title": "Post Malone Joins the 'Fortnite' Icon Series",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BcHNGVkEyRG5jNDNVTU1WeDNJOHdoSS1hUkdySlRRb2t5dVEtS0dVeE1iT183M1JCM2lqTERTUzA3RUV5T1ZvYmpaeFBicGd1clZWOTlpVDR5QmpBc21EZjJldkZyaS0yUUZ3R3ROYkZuUjNDMS1TdG1fNkY?oc=5",
       "source": "Hypebeast",
-      "published": "2026-12-10T08:23:59+00:00",
+      "published": "2026-12-10T08:25:55+00:00",
       "summary": "Post Malone Joins the 'Fortnite' Icon Series Hypebeast",
       "categories": [
         "other"
@@ -1054,19 +1521,6 @@
       ]
     },
     {
-      "title": "Fortnite Post Malone Skin: Release Date, All Cosmetics, Price and Free Icon Cup Rewards",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOUQtX1REVEpld01wUG1weU0wcWg5ckNSMWJmS2M2cURzdTVCZmYzdVc0YXQyZkpJQXFxdW03X2swMnBvRGZQcWlVRmp4d1M4RDJaUFd2ZUxIcWVSbUVXdXJXZ1ZOOVBBZUFkQW55a2V0VS1VQ0dxYmEzTzlsd0lHZExEN3JIMXNJX2VxQWpFb1d5TXZES2l3cVM3MHpRRVZnaERLSDJudTZrZXBiMU1CVnlwaDhGSG5i?oc=5",
-      "source": "MMOexp",
-      "published": "2026-12-10T05:55:05+00:00",
-      "summary": "Fortnite Post Malone Skin: Release Date, All Cosmetics, Price and Free Icon Cup Rewards MMOexp",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
       "title": "Taylor Swift Steps Out in $5,000 Prada Bib Dress at 2026 Society of Composers and Lyricists Holiday Dinner",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWnU0U050RjRQVmFjM21zZFFxdVNnc2lQMlN6aUxSUjR2QWFEUnRXX1M2N1l2NkpHQ1l6S2ZVdmFuUno5Z1BYRXljd3JDWFBmRjhRTW1rRnZfMmtZbDVOLWZKX1hVNVdIX1ItZ0ptcWlXRWtYSkNIaUxrd3dyblEzVzNHSzZjSldja0M2NENOaHhyQ1JURFI5NWEtUVpUS3pseGNtSm1PTWNwY2ExZkVzQVpZaHRlZzByUWNFZE13?oc=5",
       "source": "People.com",
@@ -1077,6 +1531,19 @@
       ],
       "artists": [
         "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Post Malone Icon Cup Zero Build in NA West: Session 1",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWmNsSmExOFJuVnpNbEhiaGxlTFFPXzhiQzdBWjA1aDkta0FKZ2xvcmVDeFdmZXVwVmtlQXljWnlpXzFWdHA4Smt4RkIzdUZaU3FHYzlZbGpQR3d3bVUyMWVTUFEzSHVVam11anA4b3lyY0V1b0h5bUVJT0ZVUlBHUXZCbmJ4Z1VZaUVVWWlGX3FuT3ZCb1pOYS1faFM2ajVBNGNPV2FfMA?oc=5",
+      "source": "Fortnite Tracker",
+      "published": "2026-12-10T05:27:40+00:00",
+      "summary": "Post Malone Icon Cup Zero Build in NA West: Session 1 Fortnite Tracker",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
       ]
     },
     {
@@ -1093,19 +1560,6 @@
       ]
     },
     {
-      "title": "Post Malone Icon Cup Zero Build in NA East: Session 1",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlNmc2NqTFo5bV9OUHFhUDBkcnlXamhBN1Z3aTZnUklBWkczaDQ4RzBpWUVydzJEbEFFMXd1ZjhMWklkVnpUTHBrZFF2YkZJTHpZelJRNkd0RS1yaVFyYlFXNTlyR2N0VWNJV0NfaDEwdk9OcUgxUkJZVzJ4T0NXdElXTlVtMklYRW5Wd0NubnpfSHJUZ3hlazJMLXpGLUhiUUhMRjVCelI?oc=5",
-      "source": "Fortnite Tracker",
-      "published": "2026-12-10T04:52:27+00:00",
-      "summary": "Post Malone Icon Cup Zero Build in NA East: Session 1 Fortnite Tracker",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
       "title": "2026 Year in Review: Kendrick Lamar Became the Most-Decorated Black Male Performer in GRAMMYs History",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOejg3THZoeFhkX1ZsZmlydUEwdDBIR1lSM25NcjBSTzdpUm4zNFJuRS1QdjY3WlBUOTdCY25JeTFDYlo1azI2dnRxekNjTUo5MUpnTFVSTmFVUEFQTm1RbEpTUmVyTkRkX3lDTmpyN2prUktReURRQW1HSVJualpGb1JqVUt5aUNlNWdVczlxQjVsQkgxWlpHTlJxNFlWYkNyS1F5WmlieURNZ0JOSnExZmRlNjlMbWpORlR0NUFvMXl4MW5LV3hmSDA3UHBJc2lqMEE?oc=5",
       "source": "That Grape Juice",
@@ -1116,19 +1570,6 @@
       ],
       "artists": [
         "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Taylor Swift Makes Surprise Appearance in Black Chanel Dress Just One Day After Golden Globe Nomination",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSDRDdjVubEU4d3lBdFc0VXNKTkkzdVV6NUt4QkM2Qm5hdnotNFJRcDhQeHJISkJsMnlOVkRMREZOSDNNTEI1TXpLZkdNZXRNMDNHcXp1cHZnQ3dHbVh3RE9hVVJkNXJFVlYtamg1dnhmMllJM24tYVpMVm1EQXJNMUdZVVh4OHVUN2hES3RybkRMaUs2SGNjQVlZQjIwNnpNcDI0TXJYZXZqbnlEekxDUHRJbXNxWWs?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-10T04:30:00+00:00",
-      "summary": "Taylor Swift Makes Surprise Appearance in Black Chanel Dress Just One Day After Golden Globe Nomination Yahoo",
-      "categories": [
-        "awards_charts"
-      ],
-      "artists": [
-        "Taylor Swift"
       ]
     },
     {
@@ -1184,32 +1625,6 @@
       ]
     },
     {
-      "title": "Fortnite Winterfest 2026 Reveals Free Rewards, Post Malone Skin, and Upcoming Collaborations",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRoNUs1dHdEMWxyVi1ELTJ0OFRvWkYwMWhxc0pNVGF1b2Ytb0lkUTdaMzNHVTA5VGQzT3hMLUVkUi1XQjFxUGJVdXo4SUpjdWZqMjA3SVR1aHBtVDFYemZNbnJZbzdWNmR6N09WS192ODREVHM2VjVxY0FINzNoZUZhaWpaT1hyYXZmV0ZHd3ZmSG1aUE03bHhMME9nTUdYeUxCMzg0ckFqb3ZmVU44RnprX1p0MUdqN1pRT2ZqYjk?oc=5",
-      "source": "MMOexp",
-      "published": "2026-12-10T03:01:11+00:00",
-      "summary": "Fortnite Winterfest 2026 Reveals Free Rewards, Post Malone Skin, and Upcoming Collaborations MMOexp",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Fortnite Players Can Unlock a Free Post Malone Skin and Four Cosmetics Through New Challenges",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNDJIaENlVGlObDRTNERoblFhS0pOOHRBZEJXYXNkYml5Q2tOM2hxeVd1VUVjbGFTcWMwUEp4X0hONllqYXg3Q0FkaEljdzBnNmU5MGVFV0lEOGVwUlFiZjlhX2pqeDIzc3FfMnE5RDhXSF84QWR5ZTlwRURXQ3Y2YVk5QURxMkRHRGpWOW9YX1Y0LVphc2RsdWdxLTViaTVPSGh6dE5SUXpHcFBsaTNmaVVOaHdBZUt4Ty1J?oc=5",
-      "source": "inkl",
-      "published": "2026-12-10T02:45:14+00:00",
-      "summary": "Fortnite Players Can Unlock a Free Post Malone Skin and Four Cosmetics Through New Challenges inkl",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
       "title": "Randy Newman Performs a Song About Taylor Swift at Secret Show in Los Angeles",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObmwtM29ZQ1ZOSXh6dU9zX1hrMXROcDE5UlUtTWtHcThKMGprQ2RlLTM2VTYxUW1DU3AwazlSMXZKSFdyUjdPNC16aVlGUG1LMWJVSXZqbnhadEduZ0puOW90ZDkzNnNBbFRZVGlWbEYyQ3pJZTVfT0x5ejczNXZXMTFZTUhWMWtlRVdXeGRuWVRLQmtXYzBOOHRlOXZEZmRqREpSNXM5eXdyTThlQVVianh3?oc=5",
       "source": "Rolling Stone",
@@ -1236,42 +1651,16 @@
       ]
     },
     {
-      "title": "Taylor Swift Has a Friend in Randy Newman",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BMkNuTmZtOGJyaVFwaExfaGg3bFJBbVpta1NLQlBKRFpBNDZGcXFRY3U2SUxTYUt6YXQ0YzBvWFNhUHVsRmR3WWszRWp1dmZKS0JERWNtRC1ZSzlSY3dPQzYwVUJXd050T1U5WGRVVTJYeXNRRFE?oc=5",
-      "source": "Vulture",
-      "published": "2026-12-10T00:28:34+00:00",
-      "summary": "Taylor Swift Has a Friend in Randy Newman Vulture",
+      "title": "Jesse Eisenberg Jokes He’s Ready for Taylor Swift Showdown at Golden Globes: “I Think She’s Worried”",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRnkyNEtlRGc5Tm5CamI4YmZUUC0td05XXzlLbDgyM0Q0TzljUEdhNHlyeWpkMWVORlQ2VjVxRkY3NEQ3cFhrSVgxUjhhaWZNT1MxVXVqTWgxcTRRem5TQWo3eDVERldkUDFoa3p2cFdDS1o5cXo3WlJjbVlGSTdWOGxJSDRJYVlRdEJYcUhuVXdnbG40cFpJSlNYWjVkWHF2cnFzMUd4UnJxeFB6cXY1OFFzbm9ORkUxNzBXNXFycXNtTVo0TjVV?oc=5",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-09T23:35:56+00:00",
+      "summary": "Jesse Eisenberg Jokes He’s Ready for Taylor Swift Showdown at Golden Globes: “I Think She’s Worried” The Hollywood Reporter",
       "categories": [
         "other"
       ],
       "artists": [
         "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Post Malone - Mama (10 Year Anniversary) | MP3 Download",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uc0YwekRIWUR2TWE4RlloLThJVUxHZERZZGtVcXVFVTZxS1lIcHZTV2txYUw3ODdPU0pBZWpPRUpCQUt4aW9mUUVwMnRSRFd6cDlrTExqSXhQUGNwbEhGS2djZVVXU1FhT3gxNGdRSnB3N1Nia3BlbXoxM1NOdw?oc=5",
-      "source": "Voxtrendy",
-      "published": "2026-12-10T00:00:00+00:00",
-      "summary": "Post Malone - Mama (10 Year Anniversary) | MP3 Download Voxtrendy",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Post Malone's Debut Album 'Stoney' Turns 10 With Two-Day Complex LA Pop-Up",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVF80LUs5S3VxSGlLaFpJcjNXQ19wUTZUbXJfR01SQlhVcUprRXBlVW1lMkN3Snh4cTdhcG4wSXV5TFFrLXNKQUdhQjZLYTV2MWpHeU03ZUR6LU1ZQ2VTakxwT1ZVSUVsTEpWYUgySlpJYnd6WVN5MTY0RWZpcGlJT1M3R01KdHlLSGh5TlRsMEk0emprMkI5d3BkcTVnOWIzMk9lazRObHlXMnc0VnlDNGt3SVJOTFEzSUdYVGVTRXpVTldBeTBWNGh3?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-09T23:41:32+00:00",
-      "summary": "Post Malone's Debut Album 'Stoney' Turns 10 With Two-Day Complex LA Pop-Up NewsBreak: Local News & Alerts",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Post Malone"
       ]
     },
     {
@@ -1288,6 +1677,19 @@
       ]
     },
     {
+      "title": "Post Malone's Debut Album 'Stoney' Turns 10 With Two-Day Complex LA Pop-Up",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMVdwalFwQjVGbW5Lckc4NFprU3JtQ25Ea0ljZ0JNZjdsQ0cyUTFsQVJyYlc3NzAwN1hoMGVQWmt0dWp5Y2xjYlJQYTBTLUlVQkVxX2tXdVZkdXROM0lXWHpEUGx5cXdGbXZPRUpWQkM4YXM1UDFha1U2Yk5iWUstWHJUcVJUNmNJVkt1bFpIUkJoSV9RQUV4V1F3MVozZmdENG42TU9HOWJCZEE?oc=5",
+      "source": "Complex",
+      "published": "2026-12-09T23:24:28+00:00",
+      "summary": "Post Malone's Debut Album 'Stoney' Turns 10 With Two-Day Complex LA Pop-Up Complex",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
       "title": "Post Malone Icon Mobile Cup in NA East: Session 1",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzTkJzTDRURW8xMXV5UzQxeTR3V05Wc1NtNEljMzNjdVozUTJTdW5FZXhrcEI1T3JxeTY3b0pwc25mSkRwT1R0SHBpUXdKUmluLTdkeEhiNjhyWDFjaHhJT2RzNWNEMk1zQy13dTJkS3A3WFRISEM5M2plRQ?oc=5",
       "source": "Fortnite Tracker",
@@ -1301,6 +1703,19 @@
       ]
     },
     {
+      "title": "Taylor Swift's baby blanket comment and new clues fuel pregnancy speculation",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeUR4ZHNiYkpqYVR0ZVRCU2hyMTBVSzR0aXp4UHZZSnlaM01McWZyc0dpdjh1RENhdFBKSjZGbGRxU0RDLUxmbmJFa3BRQ29QUEdydXVNYTlzSVhJRlpmTk9KY0wtc05rVk54MjRlSTFic2JKWGQ3dExZalJHQ3l4bXp3QV93MDBCZnNvZnJQbkZqaDhRZ09sLWtBbkhjODVZcVJrUA?oc=5",
+      "source": "HOLA",
+      "published": "2026-12-09T22:43:40+00:00",
+      "summary": "Taylor Swift's baby blanket comment and new clues fuel pregnancy speculation HOLA",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
       "title": "Randy Newman Premieres a New Song About Taylor Swift at His Secret L.A. Comeback Show — and She’s There to Hear It",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb2hmWHQ2VXMyNlpSa2kxQVhXSGFfUUl4TXVYREppeTdVRnlKSkdPNVBtM2VRU3dvMHFxc2diMzJsU0FXUUpmREtQbFFia0cyVmtzdHh0dl9Ra1BnczQ0UFF5TjdJeDRuYmpMN0lrYVhDbkRPckhwYUE1NU5yUG5Ta1g2VGk2VHhGT3I1RkhBVkdKRmViZ0NLak5zQWNuVTVDbWgzcDlMeWQ?oc=5",
       "source": "Variety",
@@ -1311,19 +1726,6 @@
       ],
       "artists": [
         "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Fortnite Post Malone Icon Cup Runs December 9 for NAE and NAW",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZXBfaUdjdnkybmFabEVVSW9IczlndzFsc3lLN1lQdzgyal9ySUZfZ1B4NjRpaUZReUZMazJPZm9YOUdaZGFxWHRMZkFqWXd5cUk0UGdWWmRnd0ozVzNqSjlKY0YzZk50X3RYLXc1TlZ0d0dGdVFlWWNaSXBJTjVLcDR2M2lWdw?oc=5",
-      "source": "Happy Gamer",
-      "published": "2026-12-09T22:34:41+00:00",
-      "summary": "Fortnite Post Malone Icon Cup Runs December 9 for NAE and NAW Happy Gamer",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
       ]
     },
     {
@@ -1367,10 +1769,10 @@
     },
     {
       "title": "Music Critic Says Drake Is Sabotaging His Comeback by Refusing to Move On From Kendrick Lamar",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaXRYOU5oVWZpeHlmS3ZQUmp2SFp6azVpNEpkSExSX0NXSk5KNl9Wa01FOWt3U1Zyd1piTFNkNUppbml0M1U5X3RfZEpGaV9US0g4cmg5XzFUY1BCWVpsXzZVWFZhVHpJb2FpS05tUi1kaVJ0ZHd4RV9XYVZVcDB4cl9XV19yLTVwSWRaVFVnVWhkUnp4dXBScHN5WTBmdEIzUGZFSmdwWE9RdF9jaFJUYlJ4NzZCVVNNZlNNejBaYzJTN3ppajRncnJqZXBYZlhhejE3b2FMcWhaVUxsOE1QdldBdm9vMzUybWZhekNpZFE?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-09T21:00:54+00:00",
-      "summary": "Music Critic Says Drake Is Sabotaging His Comeback by Refusing to Move On From Kendrick Lamar NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUDBQdHR3YzVuMnc3SHkwWnUxbXFfdVJSTTV2dnpkbEo5R25qUFJuZEFoQmlRSGJGdXJsM1pQRG91eGdjMlNhd1FLNlVVQThHQlZiUDB0OUlMeGRfVEVNXzFRem00ZjB5dWtPalhWbC1RUFZjQ0RFTHhFaG9EUS1yR0I0cy0?oc=5",
+      "source": "AOL.com",
+      "published": "2026-12-09T21:00:48+00:00",
+      "summary": "Music Critic Says Drake Is Sabotaging His Comeback by Refusing to Move On From Kendrick Lamar AOL.com",
       "categories": [
         "other"
       ],
@@ -1428,19 +1830,6 @@
       ],
       "artists": [
         "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Epic Games to Release Post Malone Fortnite Icon Series Skin on December 10, 2026",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT2p5VGEyb1M0R1NIaDNKZ2RTbS1qLUlzbjJhTjlZMFNnV1Z5QzlraFpXVVdNVGNWUi1rY29WektoMXNFdzRLN2twZ1pWeVE2aE02WlFYOW5ENUxzbUdldkwzd29GNGVDMWNmNWZ1S19PNFBFQ3VvVG5heE0wM0FfUVdn?oc=5",
-      "source": "Wisevoter",
-      "published": "2026-12-09T17:22:00+00:00",
-      "summary": "Epic Games to Release Post Malone Fortnite Icon Series Skin on December 10, 2026 Wisevoter",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
       ]
     },
     {
@@ -1561,19 +1950,6 @@
       ]
     },
     {
-      "title": "Post Malone Icon Mobile Cup in Oceania: Session 1",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ERWtzN1lFUTJzVzdNV3d3a2lrVFY2d3E2S3ZCQnhwYWV4SktuY0M2aEhyLUZ3akVtNEc1U3BRYVdhXzdqalBLaElJLTBid3AxcmVfaWVodm5EeGp0Njc1ci1FT3dqMkNvQ2pCUHdWTWxtdXJWRi1yeE9FMA?oc=5",
-      "source": "Fortnite Tracker",
-      "published": "2026-12-09T15:26:01+00:00",
-      "summary": "Post Malone Icon Mobile Cup in Oceania: Session 1 Fortnite Tracker",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
       "title": "Fortnite Post Malone Collab Officially Revealed, Coming December 10",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MVDNHdUIxUDFRamprMHVNeUlONWo0cFVMbDRvZ25HMkJVRG00MUp6UVRVUkRZY2s4VlNEVEJqNVlUOW9CR2FZdVBQakFuNHpiUHZfODc0S0xrNDUxU3BGX0pMdnRZdmFidXE4M19zUXRZVDBEZWlRMdIBfkFVX3lxTE5mM2ZzNGxBUnhqRFZoa0lpc2ppVkwzc1ZoRzdkVjJ4Sm1FQlZsSjhQc0JwTDgtTFlDTnZzNDFnajJIR0FGNTdGSlRCaVRKNmtoN08wSzUwRjNjUGtVeGJHM2VuMzd5ZTRuTDRoQWRDY3NiUERSdzdjNmJMSDZqdw?oc=5",
       "source": "Beebom",
@@ -1587,29 +1963,16 @@
       ]
     },
     {
-      "title": "Post Malone Joins Fortnite With Two Icon Series Skins and New Cosmetics",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUnhUd2J4WVV1QWZIcEp5a2pRcmdEX1hSQXlDbXhOMngxcXByd1JveWkwRTN3Vk5CRkg4Wk51QlkzOVlNeXVDQ1NZTENQRVF2dVNId1NqaHpfeGh2cWhpU1RXeVJ2RU90YkV1NUlMVi0zWXRfcWtnbzgtRDVBazF5T09nbw?oc=5",
-      "source": "InMusic Blog",
-      "published": "2026-12-09T15:19:02+00:00",
-      "summary": "Post Malone Joins Fortnite With Two Icon Series Skins and New Cosmetics InMusic Blog",
+      "title": "Taylor Swift Continues Her Streak of Little Black Dresses",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWlpnUXdObjBsTktoWVlWRVRfYllhQ2x5R19rc3VCMlJWNVNpT0RsUmVoWEJ0MmFlcWQ0eTZwSzNHaFRpckNsdE4xYkZfdEx3WVAwUlVNTUlEZkZkVldZWjlRUmc1M2FVUGhVOEdCcGM5ejh3c2g5M29faUNPWWRfenFvSm9Cd2REOGg5NFZPdUFvN3BMVW5VWGVCaF9zS25YVHl1eWFkLUVtOHBvSDB4d2llV0lOd3FkRkFNYWNXVW96eGRoLUE?oc=5",
+      "source": "Harper's BAZAAR",
+      "published": "2026-12-09T15:21:00+00:00",
+      "summary": "Taylor Swift Continues Her Streak of Little Black Dresses Harper's BAZAAR",
       "categories": [
         "other"
       ],
       "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Post Malone Icon Cup Battle Royale in NA East: Session 1",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04VXFZbkVqbDQwdnp6VGtKdG1HR3l1SlRqNEhreUNGTmNFRXR6Z3JKcGFyR3JHMThwaWlLNGVvYmNFNDNmNGUxUjF0d1ZzeFhUbDVzMWJHaWxvOExFS241cUIyTG5Od05EZWUxdXo5bHYyUQ?oc=5",
-      "source": "Fortnite Tracker",
-      "published": "2026-12-09T15:06:11+00:00",
-      "summary": "Post Malone Icon Cup Battle Royale in NA East: Session 1 Fortnite Tracker",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
+        "Taylor Swift"
       ]
     },
     {
@@ -1623,6 +1986,19 @@
       ],
       "artists": [
         "Kendrick Lamar"
+      ]
+    },
+    {
+      "title": "Just Discovered a New Taylor Swift Easter Egg That’s Been Staring Us in the Face for Weeks",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMkkwYWF2RmpYSUttX1B3THc1Zmc1ekk0NW00bnY5c1dzLTNTNXVTcER3cmg2bldmWTZscjhfZzg4UmgzaV9JR1pnNTQwLWJtOTREYi15RHpRX3lQNXU1TVVJZnlVYlBfX0hrWkIyNXFIdExEU2dTZWk1RENVOVFrQ2dzWnZfODZ4ZmdWZEowdFRjQQ?oc=5",
+      "source": "Cosmopolitan",
+      "published": "2026-12-09T14:33:00+00:00",
+      "summary": "Just Discovered a New Taylor Swift Easter Egg That’s Been Staring Us in the Face for Weeks Cosmopolitan",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
       ]
     },
     {
@@ -1704,37 +2080,11 @@
       ]
     },
     {
-      "title": "Taylor Swift Made Her Hollywood Awards-Season Debut at the Academy Women’s Luncheon With Chanel",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeEFpZ29EVXJnMEk0TTU2WEg5ZHZEektGbnV3cS10cHN4SmNJR0hEY0JXNFJNMllHYmNZZ3pLb0N1cVVDc3ctYk13SnhiR0U4bEVrS0VUUXozNnBtNE1jaDNkMG0yUFpPVGpSNloyek10cGxHNVF4MWlmSThidkc2NQ?oc=5",
-      "source": "Vogue",
-      "published": "2026-12-09T12:05:01+00:00",
-      "summary": "Taylor Swift Made Her Hollywood Awards-Season Debut at the Academy Women’s Luncheon With Chanel Vogue",
-      "categories": [
-        "awards_charts"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Post Malone Concert Tour 2025: Dates, Tickets, Setlist & Support",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ldFhvSUZCMkE4THg3clJWckJyTEFRVS0xNlAwNFVjajdzMGJFVzBFTmJUcGduY2JfR3RKOER1dTFVR2NoQ2M1TkRic2JVbmFRbTB6dFVobkdqZ1RtTTYtVThDOVRuWDM2Q1VZMEFzczg3MzhYS0E?oc=5",
-      "source": "Holler Country",
-      "published": "2026-12-09T12:05:00+00:00",
-      "summary": "Post Malone Concert Tour 2025: Dates, Tickets, Setlist & Support Holler Country",
-      "categories": [
-        "tour"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Taylor Swift performs at CMAs for 1st time in 13 years",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdHRDVUpPMG9hUVBZNHh4LW5SWjE0SDdoRlo0LXBUTVAxWUg2a2dnSTZkVnRiY2M2Q3ZxaS1PNjR0bFpjYU9JTGQwVHoxRk5SNjh0aVZLejE4Q08zZGREVHVyeXlJQjVHaC1zZDV1V2NlTU1SMTJwWFVJNmxIWTFZVkk1WTRJSmsyUVFGVlc1Y0VuYUVlYTV4TEktVl_SAaIBQVVfeXFMTTF3NzEyMGZXUmNlbm8ycEhLdWJoRXB6aUk2VWlDc3BtVzdEMHh3UTRiQ2tWV29QVHJNbmZtSFBySlNuQ25TZENSdWszaEZ4aGZPa3I4aDBpUU4zS1FXRVVfQTRqaTZNREE3S1lEa1JFcGhDYXdpTkFnSWp2WjZUM3lMeUhLSG13RDQzT28zQ2wyRUxmZWx0NzZUbUtTX2dnRWJn?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-09T10:14:57+00:00",
-      "summary": "Taylor Swift performs at CMAs for 1st time in 13 years ABC News - Breaking News, Latest News and Videos",
+      "title": "Australians Searched For a Taylor Swift Song More Than Any Other In 2026",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON1lUOUZoUEFqVmVDeHdUTThGLVFtczlkTTY1UXZsNjZTMm41R2lHdkZ0dDZ2ZDRGbHE5QlhubVBKdEw5NktBSmxUeVdzLUROX0E3eTQ5bU5lR3dmWXc0SGhBcERQVDRTcTRDYlBNNkNvaHJtZUo5bjRLZENaWi1adTJwRVdQeWp1YmZDR1Rra2hZNUtEWHNucV9LRU01ZVNQZC01a0d3?oc=5",
+      "source": "Billboard",
+      "published": "2026-12-09T11:05:26+00:00",
+      "summary": "Australians Searched For a Taylor Swift Song More Than Any Other In 2026 Billboard",
       "categories": [
         "other"
       ],
@@ -1756,24 +2106,24 @@
       ]
     },
     {
+      "title": "Beyonc And Kendrick Lamar Delivered A Legendary Unannounced Opening Performance Of Their Black Lives Matter Anthem Freedom At The 2016 BET Awards #TooFunnyToScroll #CaughtOnCamera",
+      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQSTlsWmN2YkQ5VVAyaktKalhmZ0Z1ZGVNaW1zQnFydjlxR05YS25aTXZFQnhnaGJnZzRxYmV1MHBUX0pUdGNWRTh6OEQ0amdESVpVNUY4b1Rqemp4OU9xV1FSUnNJZHcwbGVZdnRKa1Fab09yMV9XRVdXeDlnUWNWZDdKV1p5YlZFbGh1NUcyWnJiUzR3UDFkY3ZCanpZczdOaF9uS2lXZVhvTmRDZ2dRYzBfZ1hWU2hNdjZNcTM0Z012VnZpWXhPUGlpVzI2eXdCalRHZU5lQ0Q4dUlOb2NpcmoxZVF1dGtCbDM3NS02bHJfdzRFNzZ5cGRGZUdSejJlOVM2OXh5RTl4N01RS09WRWpmdFNLYnlncHNYMUN0MzVCbFRDRGRTYVoyM21qbnJDYnlyOE53cDY0M0V6bEk2c1d3cXNYNDFvYU83elQwbzlBMTVRc3I4S1hXZw?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-09T09:05:45+00:00",
+      "summary": "Beyonc And Kendrick Lamar Delivered A Legendary Unannounced Opening Performance Of Their Black Lives Matter Anthem Freedom At The 2016 BET Awards #TooFunnyToScroll #CaughtOnCamera NewsBreak: Local News & Alerts",
+      "categories": [
+        "awards_charts"
+      ],
+      "artists": [
+        "Kendrick Lamar"
+      ]
+    },
+    {
       "title": "Jesse Eisenberg Addresses Taylor Swift Showdown at Golden Globes: 'I Think She's Worried'",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRExHUjJldGktOGJCdWVxaWZzZllfOTZ4VW9ESHFKRV9WcldlcVhxdnFVMDhibFk4RmZQREJ1WVN0UlFVVExDQzNKamF0QjI1cXRBRjNMRHN3YVI0S09mZVVBXzFFMmV5a2FKcTk1dThXUS1zWmJadTV6MGV0R0EtNHpnSVQyQ2tLWFo0MGpubzdqR0tZbmxjUzF3c2laUE1NWmZ5UVE0WjZxZw?oc=5",
       "source": "Variety",
       "published": "2026-12-09T05:32:00+00:00",
       "summary": "Jesse Eisenberg Addresses Taylor Swift Showdown at Golden Globes: 'I Think She's Worried' Variety",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift stuns in figure-hugging black Chanel dress at surprise Hollywood appearance",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRVBxRW9sM2tqY3ZRS05xeHU4OTFPR09EbXIxZHRaekQ0SXBJMV9sSThUVU95Nm0tZEthbERpWHFUcGFBd2RDVWJmZFhWeVNFZVptMjJJOTlIN3IzaXYzcEVMcmJ3dm56d0NFQXJqVTlEa3R0OGxxZW9ORS0xaUlMUnVsZ0VnWjVJMHlPYUU3OF9WdEpRd3hFQVhIdDNRQldsN3lvbEhsV2luOW5HZTNQWVhiN3AtR2VNNGNNXzlkdFREdkFkZjBSVQ?oc=5",
-      "source": "HELLO!",
-      "published": "2026-12-09T05:19:34+00:00",
-      "summary": "Taylor Swift stuns in figure-hugging black Chanel dress at surprise Hollywood appearance HELLO!",
       "categories": [
         "other"
       ],
@@ -1925,19 +2275,6 @@
       ]
     },
     {
-      "title": "Ohio Commissioner’s VIP Post Malone Tickets Draw Ethics Questions After $250K County Sponsorship",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQUYxYW1IZFBTczd1T3hLTEdDRG95MUdDSEVYMUtDc0t4c3lMY05xaWYxUFU2YUhyVWFwZkFpaTl0UmQ2QURzSzJKcXNaSXY5OFRLNnJSMVo5RjJNNDY3eHZXZnU1ZkhrTUNibi1OS1dGRk9HV0p1U2J5THo3aUZsclZB?oc=5",
-      "source": "TicketNews",
-      "published": "2026-12-09T00:27:00+00:00",
-      "summary": "Ohio Commissioner’s VIP Post Malone Tickets Draw Ethics Questions After $250K County Sponsorship TicketNews",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
       "title": "Breaking Benjamin Frontman Benjamin Burnley Signs Global Publishing Agreement With Bmg",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnMwYzMxSFBNemQ1RThXMU9PX280eHdkb1d2TE5hNGwzVHUwQW91eXEtNHQ2LWFpZF9TLXlhOFNzOWc1RFRQbHJoN1RkaXE5OWJ6MnRLTHJDMHNvSThGeW1WcVNIakVmRDNFY0RxaGREX1I2c0sxeGdyejVRbzZKVjl6cDY3TktRTkZQNFN0bm5BakM1a2FPSk1paDNxMGg0dlZ5UnFISmp3QWgyM1hXTw?oc=5",
       "source": "www.bmg.com",
@@ -1990,11 +2327,11 @@
       ]
     },
     {
-      "title": "Queen's Brian May says performing to mobile phones has changed his guitar playing",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZTZhZFAtTGRDOEpJX1REb29xQnJncDRhck55MnFGLWhxb0YtMjJhcDYwajhDSzRkSTUtSUU5cF9lRVVET3JCNkM4N3ZmRUc0TmJPXzFUbWhldzQydDY2RDlrRU1oSk1wdWg5VHl4NExFSkFIWW96LUJXVEEyM3FFTjR6OA?oc=5",
-      "source": "Rayo",
-      "published": "2026-12-08T20:00:56+00:00",
-      "summary": "Queen's Brian May says performing to mobile phones has changed his guitar playing Rayo",
+      "title": "Brian May says there’s no room for error while performing live in era of smartphones",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeFlCMTQ5ak1McGg3ZVctbWRsR2FOWkxoR1NNNWJUa3hKWk1pTlNlUXpVNlQ3Z09GaWx2WEJ1aE51VVhwWjhyalhWWW1ZWWNnQXRObEkzdy05U0VPU3BLb2JPRUw3MlFRUHRfQ3Z3U1I3Tm03YUE2LVRRVlhBeTZvYnctWVN6eW0zUGdGR1NOUUxpeHVORVdCYkd2RVFlRWw1NlYzNlJxeWliSmc?oc=5",
+      "source": "The Rahnuma Daily",
+      "published": "2026-12-08T19:08:42+00:00",
+      "summary": "Brian May says there’s no room for error while performing live in era of smartphones The Rahnuma Daily",
       "categories": [
         "other"
       ],
@@ -2016,16 +2353,16 @@
       ]
     },
     {
-      "title": "Post Malone Shelves Asia and Australia Tour Months After Cutting U.S. Stadium Dates",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVDM3YktqS1NtS2ZUWDg4NjdZZWU1dWdIMmZVc3BwaGU4MEloNUhpeW1qM1BMdkduemtyeGsxaVlZUUlJOXdhclNQME51M1NveS0ycU5fajdVRG5KMU82QU9fRW1EeTk5cV9xdFlKVkhNYTgwdFNKVjJyRWpsdFBSc01PMA?oc=5",
-      "source": "TicketNews",
-      "published": "2026-12-08T18:18:37+00:00",
-      "summary": "Post Malone Shelves Asia and Australia Tour Months After Cutting U.S. Stadium Dates TicketNews",
+      "title": "Girl, 7, Who Shielded Friends During Deadly Knife Attack at Taylor Swift-Themed Event to Receive Rare Bravery Award",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTDh1TzdjYWEtWDIzY2pnTk1pb0hEUFdUdDAyZHhyLWtCZmlESkFhcXlqSUpLTEhJaXpJMzdGdUF2UUZkdTJNdUpkV2s1a3VBRVV1Ti1QQ29oMjBQYUdQMmZ1LTdzMEFaa1cyY181STJFUlFMTzBEeVYwVXFETE52UVBtb0ZmQTY0VEJVMFJTN0M3ejBLQzZDX3VvZG1hNnlNQkNrX1I3c2JQQm44MTZIbEVRQkR2Tk9TRURYdzcyMzlPQlljTkQ5dUR0U2tSTUFTdGpmVA?oc=5",
+      "source": "People.com",
+      "published": "2026-12-08T18:05:06+00:00",
+      "summary": "Girl, 7, Who Shielded Friends During Deadly Knife Attack at Taylor Swift-Themed Event to Receive Rare Bravery Award People.com",
       "categories": [
-        "tour"
+        "awards_charts"
       ],
       "artists": [
-        "Post Malone"
+        "Taylor Swift"
       ]
     },
     {
@@ -2055,6 +2392,19 @@
       ]
     },
     {
+      "title": "Queen's Brian May says performing to mobile phones has changed his guitar playing",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZTZhZFAtTGRDOEpJX1REb29xQnJncDRhck55MnFGLWhxb0YtMjJhcDYwajhDSzRkSTUtSUU5cF9lRVVET3JCNkM4N3ZmRUc0TmJPXzFUbWhldzQydDY2RDlrRU1oSk1wdWg5VHl4NExFSkFIWW96LUJXVEEyM3FFTjR6OA?oc=5",
+      "source": "Rayo",
+      "published": "2026-12-08T16:00:32+00:00",
+      "summary": "Queen's Brian May says performing to mobile phones has changed his guitar playing Rayo",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
       "title": "Brian May believes mobile phones have taken away the 'freedom' to be spontaneous onstage",
       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPNzNNbkplQjlmOVliVk4wNXNYdlJHWXV3TEhDRmF5VVdtVk1NbTExX2J3UGduaFFiLTlHaWk0V29PTGd4MlNsNG5kejBTVHh5d3pOempLMVNJTXNCdkZKMjV2bXVzenFxVFJOSU1uUXdTNTdjTE9RUlhIeEhhaXVENWIzYW9hMkhENGZGV3dIUWNvdEtaRkFoX3lkRmNQb3c5Rl9FcnZKR0VfQUVOUXJSRTMxcnhDZlNDX0JSUDRwNUlKem9KMkhkWW9wTy1MUU1uZ19KOHZ2UldDUGxyWllXMDdKWDNIMzBEeVZfZmg5c0FOVFB0UGlDcFB5WTMtaG9PSHVzZzR6dGdCeFlLbUp0cg?oc=5",
       "source": "Herald Sun",
@@ -2069,36 +2419,10 @@
     },
     {
       "title": "Brian May Says Phone Cameras Make Him More Careful Onstage",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd1doemNtM2Q5b1Foejd6bEp3VHdqNzZRdE5XcERSeVpOcV9jMGhfQzRDMFRXcjllQVJQSDlLdG53VHB4NzdMQ2twZEJEamxCQU1ScUFHNDhiWVdMMHhQZC1ZVldzNnhSS0NKcHVfdjdrOXljTFdjVGk1U0lDZkw4N2N0ZVBtN2NzTnVyV2c3VFVHUzAz?oc=5",
-      "source": "96.3 KKLZ",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbHUwbVhlSzlpUXE1aXZTT0IzQnBaaGdIWDZ1NVE3azFhendicmJ0c25hVjVtRXNPUy1DdnpEcGJidEZPUTY2UXZYSXRtNjhzMjhpaXp3ZTBTdE9PZXZwU3N6TndZSjVsNWxIQlItbHN5clk2ZFJzMTM5SWVZRW1NZkRhQXRjbV9FOUNJT3pERXA?oc=5",
+      "source": "94.7 WCSX",
       "published": "2026-12-08T14:34:16+00:00",
-      "summary": "Brian May Says Phone Cameras Make Him More Careful Onstage 96.3 KKLZ",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Brian May says there’s no room for error while performing live in era of smartphones",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMGx5Vk1kYmxoZGRuU2lKMXNaeG4wNEttUzFkNlJIa0d3RVNtVS1QV2VYUDRoOGRQSm5RQ3VheHljUXBHSWpfeHRkM29Zb2k4a1FNNGpoY2NCdy1yaUUtM2lVaUJPcFhlVnNYektTcDBNcG4taDUxLUFBYlVQQzBUSmh4Z2lPRjZKa2JRZVl3b3VhTWk3WUd6YTZTU01wX21fcTV3dUkxSmNXbW1GY3pQOUFmaw?oc=5",
-      "source": "MorungExpress",
-      "published": "2026-12-08T14:07:39+00:00",
-      "summary": "Brian May says there’s no room for error while performing live in era of smartphones MorungExpress",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "'Queen' guitarist Brian May says smartphones have taken away the freedom to be spontaneous during live pe",
-      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPV2dER050bHYyd0JoaVlnc25iQzBwX0pnZ1dDV2I0Q1hCUnVfV01kcTNlVWlWNU1WYWZXNmVOUmFsWEpNd1ByamtheGpjUmNXS29nbExvZmhWU1hZUER6S19wdC0tbEo4WWlBSEw5TDdSN0VLa2JzX3FDOE5NcEtqYVJaY2xWNzVwancxSm9aSkxsMVc3S2dSTGxOc1VPMzd2S2ZJRF9rdlIzc1FDeklRbUtTT1E0WmprZ0VRcVE5Q3JHTnVOYm1sbEFVS19CTjhXbFNVLVFNN0ZwYWV2SXZZb0FyMzdHeFY0R1VIRmU4ZEZ6SGtvSVlLRFFCalhJQlJlUGtIUUhYTXV2Z3RjQU4xWVpCdDdDTTNxZ0J0MGtuNGhyN0lFNzV1eW8ySWFxMEpIT0FUNGl5djRON2JvZkQ2Um42cWwzZzJXWWYtSUFzZlBHWEhvTWZz0gHXAkFVX3lxTE9XZ0RHTnRsdjJ3QmhpWWdzbmJDMHBfSmdnV0NXYjRDWEJSdV9XTWRxM2VVaVY1TVZhZlc2ZU5SYWxYSk13UHJqa2F4amNSY1dLb2dsTG9maFZTWFlQRHpLX3B0LS1sSjhZaUFITDlMN1I3RUtrYnNfcUM4Tk1wS2phUlpjbFY3NXBqdzFKb1pKTGwxVzdLZ1JMbE5zVU8zN3ZLZklEX2t2UjNzUUN6SVFtS1NPUTRaamtnRVFxUTlDckdOdU5ibWxsQVVLX0JOOFdsU1UtUU03RnBhZXZJdllvQXIzN0d4VjRHVUhGZThkRnpIa29JWUtEUUJqWElCUmVQa0hRSFhNdXZndGNBTjFZWkJ0N0NNM3FnQnQwa240aHI3SUU3NXV5bzJJYXEwSkhPQVQ0aXl2NE43Ym9mRDZSbjZxbDNnMldZZi1JQXNmUEdYSG9NZnM?oc=5",
-      "source": "The Times of India",
-      "published": "2026-12-08T13:27:00+00:00",
-      "summary": "'Queen' guitarist Brian May says smartphones have taken away the freedom to be spontaneous during live pe The Times of India",
+      "summary": "Brian May Says Phone Cameras Make Him More Careful Onstage 94.7 WCSX",
       "categories": [
         "other"
       ],
@@ -2133,16 +2457,16 @@
       ]
     },
     {
-      "title": "Post Malone - I Like You (A Happier Song) w. Doja Cat",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc250bENvX2VNX0tuQ0NZb1N6UGRxV2FiaUZWV2VhanNKTDRWWDNMLWdMM2c1bkNvNVVlRWNjYWpzNmlTeXRDUEo0cDMxRGI3d3ppTF9MZHpSV2lFeFg2Qi1sOGZhZlBJTjhwQzM2SHQ5Y3NnbzR2b1FvWm1HLWFvb0xfdkZyLUZ2dV9WNTJMT3F5WWFLNHZITmJEdw?oc=5",
-      "source": "Haskovo.Net",
-      "published": "2026-12-08T12:06:54+00:00",
-      "summary": "Post Malone - I Like You (A Happier Song) w. Doja Cat Haskovo.Net",
+      "title": "Alicia Keys Believed in Her 5-Year-Old Son Then Kendrick Lamar Heard His Music ❤️ #shorts(720P_HD)",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTGoxVVYxeUZoOUdXamdKc1VxZEQydEt3SmZidDRVTFVCeFJGalk4NXVTSEk5MWRfMFZjS3dRV3RuSDVMc2dHYU5DcGZWX1ozR3pXd0x0QXpnRDdFLW0xZlNEbTNyYkFZY0lUR0VTRHdEZDVKeGg1NTJLZ1o5aGpPd0pSRFd0SkVSR3FyZm1uY0ZwSGd2aHF3RlZrdC15Nk9PTHY5SUtDSERIQWlGZVFtTllJbkcwUUI3OWViOHRfUS1wZEJ1NjAzRW9oVUdCZkkxZ2NxbnFta2V0YlBTWTNMRURoUFZrSTB6U04tek9tNA?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-08T10:59:16+00:00",
+      "summary": "Alicia Keys Believed in Her 5-Year-Old Son Then Kendrick Lamar Heard His Music ❤️ #shorts(720P_HD) NewsBreak: Local News & Alerts",
       "categories": [
         "other"
       ],
       "artists": [
-        "Post Malone"
+        "Kendrick Lamar"
       ]
     },
     {
@@ -2185,29 +2509,16 @@
       ]
     },
     {
-      "title": "Today in History April 16 | Kendrick Lamar, Pulitzer Prize, & DAMN",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYm5PRUhoVTJVWHlJTW5IQVRuMEc4SmE2bHNULVBMLUl6NWUwUXpUUkJvN1Z0QjE3YWdOZnlZN1FEemdnTXBWejFwZUpvR1YxZFBXc2xTMHlXUWtCNUlhYndfWnYzUFVYMW10Qko4OElCM0hfNU5fQW83ejFBQ3prNXFBR1FEOWdXRHFRY3JXdG42RHZEc0E?oc=5",
-      "source": "Britannica",
-      "published": "2026-12-08T08:00:00+00:00",
-      "summary": "Today in History April 16 | Kendrick Lamar, Pulitzer Prize, & DAMN Britannica",
+      "title": "Taylor Swift at Bengals-Chiefs? 6 reasons why Dec. 13 could be special",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOFpKZ0l3dTV1b2RQQnlWeEZsZ3o3MHQ2cFgzcl93aFlPYUFZeVZRMHlwSGhOYjJhU1RnZnN6aWFjc3dXQzNIc1V4bnZmWHE3VGwyUlRqNTBTX0xTSFpneVE2ZGJLNzFxa3IweUJVMFlRZkxZQzVwZG83VmkzM2tpejhjbThjNFNQS0pMZ3M1ZUFFb2lxdDR4NzVNV1pMbm9abWc1M252UldnSkZDQ2xWS3gwMGkwc2FUc2RYNEhaOXJHU0ZXWkVMZTNqSWhpYmNHRmZjalV0LVhkSmlwcUJz?oc=5",
+      "source": "Cincinnati Enquirer",
+      "published": "2026-12-08T05:10:00+00:00",
+      "summary": "Taylor Swift at Bengals-Chiefs? 6 reasons why Dec. 13 could be special Cincinnati Enquirer",
       "categories": [
         "other"
       ],
       "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Post Malone Is Over The Moon To Welcome New Baby Girl Into The World",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPakF4SW8wdGhBSG5zY2E0aVVQZGpvSG5LU1ZOaXBySzhRc1pBU192ZlhzXzlGTVNwbDYtSlRNU2VFeVdzR2VGb2I1TnZzQTdBVnFvNWxiMWRLOHc3bTJ6TFM5c3BTd1lhd1pGajlQNlBFYzFvME0tbktoaTBiSzlCdXBnczhGSEE?oc=5",
-      "source": "rollercoaster.ie",
-      "published": "2026-12-08T07:22:50+00:00",
-      "summary": "Post Malone Is Over The Moon To Welcome New Baby Girl Into The World rollercoaster.ie",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
+        "Taylor Swift"
       ]
     },
     {
@@ -2221,19 +2532,6 @@
       ],
       "artists": [
         "Queen"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin Announce New Album Endless for March 2027 Release, Share New Single “Through The White”",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRXluOXdSdXJqX2pWVmF5dVFNUk9JclFqWENJVF83NTVfWVNSazRzb1NfNHgzNmRkVXpmV0JpaGhqdFlLcF9aWFpZT19yOFJ1ZVdTMDFpb3RlZDFzeUVOYWIzU0pfelBmQWJwZnFmRldqTGRtOF92WldDczdfNUhFYXh0aFdNTmZ5ZENHMnp0UG1PUjk2VXhTU3ZINXlmemdPaFRzaVhaUVRJdW44MnJVRzVFejZmcTNTaEdhLVJkTmNNekRMbE1Mak9fQlRzUVZBYmM1ZUQ4VjRSNjTSAeABQVVfeXFMTkZucVp2ZnNjOVgtSVBHM09EOVJVYThEdHpLQVByc1hGenZmeFlOMG41UHkyVDUzZWZKR2NPalJoeGs4ck1TbFlUcEhlZmhBZ1ZVZDVEVVRJX0pLUFZtTTBsOUhfVzJvakVWVWhCanlubXZMNmNqSktEVEpiM0VwN0M1enlYOVNLMVZLMENQcjB1SVpWSFI4b1R1MVVQTTU5YWYyNlpZZzJXRmhfVlRmblpoTFBSRmRKN0p0SC0xM01PTlJwWU9faUMxcmhOUUxFd0tMNlF6SWczNkFuQUw5bmQ?oc=5",
-      "source": "mxdwn Music",
-      "published": "2026-12-08T02:29:20+00:00",
-      "summary": "Breaking Benjamin Announce New Album Endless for March 2027 Release, Share New Single “Through The White” mxdwn Music",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
       ]
     },
     {
@@ -2302,19 +2600,6 @@
       ]
     },
     {
-      "title": "Queen’s Brian May: Smartphones Take Joy Away from Playing Guitar Live",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSDU3UlBSWUFhdnJpV09FYV9RVTRVN3IxZEJwNGppUm5ybzZ0MXg4a3QyUG43VXRwUm9QelM4ZjNUVm9UZ1pzTjZKTUo5Y0NpTHMtVGJuWnM4Q1ZPdUlqbUVIbjRxa2dfd2pfbjhsVElReWpERHFpOUMtTHJpN2p4MEFRUHAyc2VHcWhMandhN3h0YzRrZ2IteTNR?oc=5",
-      "source": "Consequence of Sound",
-      "published": "2026-12-07T20:31:54+00:00",
-      "summary": "Queen’s Brian May: Smartphones Take Joy Away from Playing Guitar Live Consequence of Sound",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
       "title": "Exclusive | Taylor Swift plotting next career move after Golden Globe nomination",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdnl6bThLTHFTelpLa1daWW5XR2VWR2RJWGFVeGdGZi1WcnM2S3hWQ3ZUYmlWbDlEX05nQlJOWGFGcHBxZlVCYzJoOXZNV2VZZVB5Q2hJaEpXdEh3ZEE0RTFvYzBnMHBrajNoMlREbmZBVlg3Um5JLUlnZmQxTG1PYmtRb3BadHZRNTZGZElmMkp0cU81eTYxajJiM3Fsb2F3bnVuZVVuRjVXeW9GZVVaMjFvSkE?oc=5",
       "source": "Page Six",
@@ -2354,11 +2639,11 @@
       ]
     },
     {
-      "title": "Queen legend Brian May believes that mobile phones have created a culture of fear for musicians: \"It takes away from my freedom\"",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPXzNZTTcwNVAwZ3ozY2k2eWZWeHVSaWx5TE9oeHdGQmw3LXJsVlY1bWFCcTZWb1U3WUNhdElPNVctcm94cG9HNnJ3ZlFjdHpIb21pTXVoNmZGSkxSQThndTRjdG5COUdoVWZnQ3hiRHdhNmh3Z25jelRka1RkNW9hXzlObW9NRGlBTGRSY0l0dEhhOHl1QXUtTDkyVG5wbDdpN09DeA?oc=5",
-      "source": "Louder",
+      "title": "Queen's Brian May believes mobile phones have created a culture of fear for musicians",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcm5NaXlzYzF3SUZKQkpVMzRYQkRUWm9MUWtlcXdBQWV0cWpQRjRLVnFPRUtZc1NnVkxfZ3UzMHAtbWtOekJVTHIzQTNYVDZ2UUs4QkhnV1hSaC1iYWdsNlU0Wk1zTUJYMUVXV0VWb1RYTG1XbzkzcV9Jd2E5SGVQTVhGaGRZZE5uUGdlTjdYZWZOVWlyWE1JZ3VGSXJNbUk?oc=5",
+      "source": "Yahoo",
       "published": "2026-12-07T18:00:00+00:00",
-      "summary": "Queen legend Brian May believes that mobile phones have created a culture of fear for musicians: \"It takes away from my freedom\" Louder",
+      "summary": "Queen's Brian May believes mobile phones have created a culture of fear for musicians Yahoo",
       "categories": [
         "other"
       ],
@@ -2390,19 +2675,6 @@
       ],
       "artists": [
         "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Brian May Says Phone Filming Adds Pressure on Musicians",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQTdoVUFLY2ZVczdSSnREaW5OcE9EUm1jb2ZGTmxBR284Mk5oYmt5VGZaa0VhT0F2VUR4YU5oRS13UGRVQmlxU0l2UEhiLVpwUlFOdnlNcjdkYUU3X0pwczgxMVp5d05lVWViZXJhQkZ6VDFEcU1sTUxWemMzVHZWbzgzSFJMZw?oc=5",
-      "source": "Wisevoter",
-      "published": "2026-12-07T16:35:00+00:00",
-      "summary": "Brian May Says Phone Filming Adds Pressure on Musicians Wisevoter",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
       ]
     },
     {
@@ -2472,10 +2744,10 @@
     },
     {
       "title": "Golden Globes 2027: Taylor Swift, Travis Scott, Damon Albarn Nominated",
-      "link": "https://pitchfork.com/story/golden-globes-2027-taylor-swift-travis-scott-damon-albarn-nominated/",
-      "source": "Pitchfork News",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaHFabGtta05pa0VQWGFoVTBVdGFoVTJSVVp0R2pkWnBmZ0tjakdoclFaOXJ1MG5QQ1E5a3lwUjM3UUw0ZkFmTWJwWkI5bEYwRkFOcWliMHdFeTB1ZEZMeHJMLUtjblBMM2JhNmFSMG5ncWZsdktYRHYtMk40THN6VnIxMUhPdU5pZm12NlZMb2dsRnBWdE45X3FjZmY?oc=5",
+      "source": "Pitchfork",
       "published": "2026-12-07T15:21:52+00:00",
-      "summary": "James Blake and the Decemberists’ Colin Meloy are also among the nominees",
+      "summary": "Golden Globes 2027: Taylor Swift, Travis Scott, Damon Albarn Nominated Pitchfork",
       "categories": [
         "awards_charts"
       ],
@@ -2507,19 +2779,6 @@
       ],
       "artists": [
         "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin Announce Seventh Album 'Endless' With New Single Through The White",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ed2FDUXdmQ3Z6YjN2TS1EZmVQY2R2eUZsMVR2SG5XZjJmU1BQNnNEbEJrNFlkX3JFR2JiLWtFb19XaXFPcml4WUR2RUpmVDFLbjRSRlFHRUJIcTI1MWc?oc=5",
-      "source": "Stereoboard.com",
-      "published": "2026-12-07T14:41:04+00:00",
-      "summary": "Breaking Benjamin Announce Seventh Album 'Endless' With New Single Through The White Stereoboard.com",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
       ]
     },
     {
@@ -2731,6 +2990,19 @@
       ]
     },
     {
+      "title": "Breaking Benjamin Announce New Album Endless",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZbHk3dW9POFRiOVlORHotQUszdmJ2U0FNYkRZQVJqMVVPeGRrT1lDdkhqUVpPSWVWQjF5MWpJVHBWczItQ3lJZHI3cDNpZ1BheGVFcVZBeVNKLTlqcHRQUDEyWnBJTE1IWE00bnpHQzZCejdOUHNEazRzNzk?oc=5",
+      "source": "RAMzine",
+      "published": "2026-12-06T15:50:37+00:00",
+      "summary": "Breaking Benjamin Announce New Album Endless RAMzine",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Breaking Benjamin"
+      ]
+    },
+    {
       "title": "Brian May says smartphones have changed the way he plays live: “It takes away from my freedom”",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV2cwNFNrTWNpVmhLZ2Y3endxbjNiLUpBMVE5MHk2elh4X296X3dPbUZFZzh1V1hWNHpfbEdIY3dvQS0zQTZQdkRKZnh0alNhNU1TanR0U3ZUWWFEbzViZFJ5cE5vMU9nWkhpeS0tZFBGTll0U1JmWjRCZVUyQVI5bWI5TXJ1dU1FODFaa2pha2NzSFYybmt5TmJYTU5QNF9MOUhkSUxGWDVPbXUtLWdzbTBVSzBDNjEtM1kxTjZpSV9STVRETVdFRDUtcw?oc=5",
       "source": "Guitar Player",
@@ -2741,19 +3013,6 @@
       ],
       "artists": [
         "Queen"
-      ]
-    },
-    {
-      "title": "Post Malone curates WWE 2K24 soundtrack, to join playable roster",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS3kySkQwclp0OFQ3TzNKR0xtZnlwMW5sTTRzTGlzb3M3NzRBWkdncFM2SjlqZk1LZS1Nek5VNzZGbVA4aUVNeTAtdURMM3Bac3hRWjZpbmFLRnh3LVd1OUhOcUhPYkVBMWp4MG9vdWcxVHVhY2ZMNFJLYlNjV0FWRHJR?oc=5",
-      "source": "WWE",
-      "published": "2026-12-06T08:00:00+00:00",
-      "summary": "Post Malone curates WWE 2K24 soundtrack, to join playable roster WWE",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
       ]
     },
     {
@@ -2809,19 +3068,6 @@
       ]
     },
     {
-      "title": "Is Taylor Swift at the Chiefs vs. Rams game today? Updates on if star is watching Travis Kelce in L.A.",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVEJpM0xZLUQ2UVdBUlgySGdoVU9WX0ljVVM2U1I1dmtlSW9hSE5wSy1rTnVMRVhSQ3laejF4d1hVdVduUUJUWjRjWjBIa2dLWWVQYWFjVFFPNnJFSkZvUEFQa21XR1BQWDg0N2FlNGFtemtZdWFzbGlMRDlGb0RPNFVTV2UzaDQ?oc=5",
-      "source": "Yahoo Sports",
-      "published": "2026-12-06T02:30:00+00:00",
-      "summary": "Is Taylor Swift at the Chiefs vs. Rams game today? Updates on if star is watching Travis Kelce in L.A. Yahoo Sports",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
       "title": "Drake Appeals Dismissal of UMG Lawsuit Over Kendrick Lamar Song",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOU5KTnJ1ZjBtM1g0Y1YxcWJPX0t3MU9YT2k3a1p6eDE4SUdHUWZTN3VlMEtoMTVzd0dnTlZSXzBtRWdKMHd4SFJQeXotMXhldHl5bUU1MmRMNTN2TFFKU29zQUJrTTVnWkJrakE0azJZUXZEX3U1Z3hqeHNRVHVzMk0zRF9WelZCR3J0dEhPR3pFaTI3Q0ZIa29xdEp5WDJIQmhvdU9lSjdzZVRwUFduRHB3?oc=5",
       "source": "Hoodline",
@@ -2845,6 +3091,19 @@
       ],
       "artists": [
         "Queen"
+      ]
+    },
+    {
+      "title": "Drake's lawyer argues Kendrick Lamar's 'Not Like Us' crossed a line",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBJUjY3MzdWUUx3RVVOdmNheDZfWGxhNHRPQ0ZnRXIyV3BST2xHdUVlZTc3VnNPYkgwSXZpVjBRQnRrdWVwQVkxaThaWUQ?oc=5",
+      "source": "ABC7 Los Angeles",
+      "published": "2026-12-05T22:44:44+00:00",
+      "summary": "Drake's lawyer argues Kendrick Lamar's 'Not Like Us' crossed a line ABC7 Los Angeles",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Kendrick Lamar"
       ]
     },
     {
@@ -2991,6 +3250,19 @@
       ]
     },
     {
+      "title": "BREAKING BENJAMIN announce highly anticipated new album ‘Endless’",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVVN4ZVFkVzM1ZmdkX0h5bkVqdjNQZ3dDOUZzSDJBM0E3TEI3bUM3Z0cwbmhsUXNsNVBpdGZsdUNEcDhHVWpMbVJkaDhhQUxKdDdrT3NDYnVqRVdESnBxUGhSbFFZUy11Y2V5QnhrT2hkY2psQlNXNDFTUzdCTHM5N21mQjEwdGZhOEhGdlFmZjFHeTBsdkJKVC0tckN1NE9YcG5n?oc=5",
+      "source": "Metal Planet Music",
+      "published": "2026-12-05T15:47:57+00:00",
+      "summary": "BREAKING BENJAMIN announce highly anticipated new album ‘Endless’ Metal Planet Music",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Breaking Benjamin"
+      ]
+    },
+    {
       "title": "Credit: SnoopDoggTV, Kendrick Lamar, Teriyaki Boyz - Topic 🎥We respect copyright and promptly comply with valid takedown requests. This content is edited and transformed with commentary, storytelling, and creative additions to",
       "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPNWZodXE0NEVxNW9DVHlRSm9kZ0k1MEcza1NxU2xIOW40bEhUZWdINWZnRmdFNUxMYWlfQl9YN3hEQjhFamNzUTBoY1ZEUlZwa25rTWxVQmxKVmwyRy1NWVpHZ0FIWGNyM3VyUXRjQmFsZ2RCOFZUUjVrQ3BVQ2tMOERFbW9pSEhsQ3VLWXB1WXpPRnZNV3NvSVZ1RFNJMktHckIwejN2dF9hOHk1VERqQmlJOFVyY0gyaldCWXA5SkxYSm9fbmZMbHNodHpxUjdSd3BNekhLYWdaVF9FbWFQaURYa3p0M2FCajF5aXFmNVpZZTFXendWamdWWWVCczU1ZE53b0plWXFWcXNveW9zYkJSUVBkUXZtczdBUnhNalJvVnhTX1N2bEk0X05Oc2Jrd19WZTZXaVRvcmpCNFJqMVJzR25EVFN2UkxTTXBkRi1OYVZ3WWt2MlFPb1ZNeGdHYUdOeUEyMVpyWFNyZTJOUlFhSXNyeFhUTGoyQnVMOUVZb3JSRWJRRkJtb2doUG1pZG1kaDRRcw?oc=5",
       "source": "NewsBreak: Local News & Alerts",
@@ -3014,19 +3286,6 @@
       ],
       "artists": [
         "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin's First Album in 8 Years, 'Endless', Lands March 19",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GZHVhblZBRERjNVZndktBN2JpS3REdm00MlYzTDk0dzEzWWQ1VDRSakxrSnF1Q25SWG12ci1JWXd1R0s3RXY4OEtBWV9QUktDNDM1MjdoTWlSZENTLUR5Zk1mRS1iZGxJN2dLZWhDc2tNNkhY?oc=5",
-      "source": "The Metalverse",
-      "published": "2026-12-05T14:37:37+00:00",
-      "summary": "Breaking Benjamin's First Album in 8 Years, 'Endless', Lands March 19 The Metalverse",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Breaking Benjamin"
       ]
     },
     {
@@ -3069,19 +3328,6 @@
       ]
     },
     {
-      "title": "BREAKING BENJAMIN ANNOUNCE HIGHLY ANTICIPATED NEW ALBUM ENDLESS OUT 19TH MARCH 2027 via BMG",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWFVpQi1qaTZyb3huTVlVMHYzNnlIMzZTRlVyLUVPcTdqWGJmQURMcjJZenNfcGg4RVdhQWNFRW9MQWRNSEU5YkdQR2lldGRfNFgxQVpLbGZXUzNrUWFOV09wSVdIVkdScGxmT1V6YTN0VmZzSkpUSEYwd2dSaktUOFF4aW45NDY4OGxnc2F0WGZ0NG9STGFRWnhMSDBuR0kwVENMYm1NT0RMemQ1Zm0wS1hKOC1KZERo?oc=5",
-      "source": "https://rocknloadmag.com/",
-      "published": "2026-12-05T12:03:52+00:00",
-      "summary": "BREAKING BENJAMIN ANNOUNCE HIGHLY ANTICIPATED NEW ALBUM ENDLESS OUT 19TH MARCH 2027 via BMG https://rocknloadmag.com/",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
       "title": "Drake Faces Judicial Pushback In Appeal Over Kendrick Lamar’s ‘Not Like Us’",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVlpyaUVfcERXRTVmWmVXUnN2c2dmdlNoNFJNV0k1V0tHVXhkZkFEOUpJY2hRbW5vZjV4UTlQUjlWZ1RocGJxNjRkX1I2bjBTMlpycFhhZjhPRXUzMmhmU0FRMnFOWkhJODl1dmotbkV4TkZZN1RFeDUwZXRyS0tzM1ZNMHlWbTNxUnpnT1dTczRNTkpfQUp1eUdfOA?oc=5",
       "source": "LEADERSHIP Newspapers",
@@ -3092,19 +3338,6 @@
       ],
       "artists": [
         "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Post Malone Debuts New Song During FIFA World Cup 2026 Final Closing Ceremony",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNEVLc2NJRklyUk1sZlRPcm1yX3AzU0JGNkRkZksxUkthZW51YTlEcENfd2pPeHQ1LTdoeHhhY0x0TGV6X3duWEpvckxZYXRWZ2hkYl9URXVsMUdOeTYzRUVzQ0g2Xzk0OXhOamlkR0psUHVIdWZZV3ZodVRyRHE4RWlSOTI3aHN1YUJJV1lzUXhkZmJjN2FkNS1sWER1UmJ5TG5pZmxvVWN5bDTSAasBQVVfeXFMUDRFS3NjSUZJclJNbGZUT3Jtcl9wM1NCRjZEZGZLMVJLYWVudWE5RHBDX3dqT3h0NS03aHh4YWNMdExlel93blhKb3JMWWF0VmdoZGJfVEV1bDFHTnk2M0VFc0NINl85NDl4TmppZEdKbFB1SHVmWVd2aHVUckRxOEVpUjkyN2hzdWFCSVdZc1F4ZGZiYzdhZDUtbFhEdVJieUxuaWZsb1VjeWw0?oc=5",
-      "source": "Time Bulletin",
-      "published": "2026-12-05T11:27:12+00:00",
-      "summary": "Post Malone Debuts New Song During FIFA World Cup 2026 Final Closing Ceremony Time Bulletin",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Post Malone"
       ]
     },
     {
@@ -3126,19 +3359,6 @@
       "source": "Yahoo Sports",
       "published": "2026-12-05T10:35:00+00:00",
       "summary": "‘Insulting’ – Travis Kelce told his reputation has been hurt by marrying Taylor Swift Yahoo Sports",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "I’m a culture journalist. Julia Roberts interviewing Taylor Swift is everything wrong with modern celebrity interviews",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLS0tYlpvb2pLc0IyRGpJd3dhQWFkcEh3eDFkNjhaYTV6TVdYSjNXY3FNbjcxQ09qa3ZlTFNXMm4zbXBDQmJ3VHhpRXFuaGh3bWNoS3hsSHRxR2tJOUM3cE11ZzY0ZGUtZ3RjZnJ6NFE3alI4cWdIOUxIcnUyRWhsalBnSWZYSFphVHdOY0lnSmJhQ2pPbWVjVDM2WUhnLTRyaTNVNDFndzRwdU91R2ZoS1RjNnc?oc=5",
-      "source": "The Independent",
-      "published": "2026-12-05T10:28:00+00:00",
-      "summary": "I’m a culture journalist. Julia Roberts interviewing Taylor Swift is everything wrong with modern celebrity interviews The Independent",
       "categories": [
         "other"
       ],
@@ -3184,573 +3404,7 @@
       "artists": [
         "Queen"
       ]
-    },
-    {
-      "title": "Megyn Kelly takes aim at Taylor Swift for not giving fans ‘a crumb’ of a look at her wedding dress",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNU2k1X0lvdjVlbTkyYjUxbDVLeGxCVzhMR2lEUzFfMkxIVm92Z1JjODlaSGJCX081d1FZS1BaMEE4R01Oa1BFNTlndy1tTVN0T1hyXzNUR19FSTlCb0F2TVIxU3MtQUlUTkQxTktCdFhFOWMzWXFmWFZsZDRxa2lfcmtySVdvM2tfWmM2TXdTd1g3RGZLNG9SM3piazFFRy1hdDJnbmNJcW9KU2dDM292VmszUTMzWVlpRC1LQ1dpTkRlZlFFY0NVWlVCNUMzQ1hsSkdETmhqMVVLUQ?oc=5",
-      "source": "Page Six",
-      "published": "2026-12-05T03:22:00+00:00",
-      "summary": "Megyn Kelly takes aim at Taylor Swift for not giving fans ‘a crumb’ of a look at her wedding dress Page Six",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Post Malone, HARDY Set to Headline Salute 250 Concert in Columbus",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYlVHRUpHNDkxckhnSExCZzkyXzAxUzhqZ3hkVUxEN1daWFMtUVE2QkxZeU5Nc21VTDNCV3ZZT1dLWDB2VUNZeTRjdHE0eWRZSFJjbGVqVGRqRW9JM1RDRnVkTjQ1MGd5Ry1yNGcwUnFsZFVhOERWN21rY0hTSW5QUkd0TWRDLW1N?oc=5",
-      "source": "TicketNews",
-      "published": "2026-12-05T01:43:17+00:00",
-      "summary": "Post Malone, HARDY Set to Headline Salute 250 Concert in Columbus TicketNews",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Taylor Swift Makes Her Triumphant Return To The Written Word",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WbkFHVFVLNmJwRVA5Ti1tRGtuWGtDVkxLcllxTlc4Mjd1bmhaLTlMMTVDZmViUzhlVkRfcDk5eXNtbVRsUUc4WnViT0plcG80NFlXcjZkSVpWdmtLSEVCMUEwRW5UM1lseU8tVXRUcHlNOVNfNkoxdg?oc=5",
-      "source": "Hung Up | Hunter Harris",
-      "published": "2026-12-05T00:14:30+00:00",
-      "summary": "Taylor Swift Makes Her Triumphant Return To The Written Word Hung Up | Hunter Harris",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift pregnancy odds: The internet is betting on a bump",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDh0Z2puQkpjX2tGRGRaWENwalZtbWNJZmtUQ0h5M2RSZHlfWjdRbXFPNUVDRHQ3Sm4wNzhOZmRpUHdWLWVUaGdkamthZS0ySUpXMDRlUThWUTZINFZJT0JEVk1GbENHU0NxOHFFM1BmVTFCUkJZWUpOQjBHWkZxR2tNbGg2WlRpS1Nxa2VRcnNZeFk?oc=5",
-      "source": "Fox News",
-      "published": "2026-12-05T00:07:10+00:00",
-      "summary": "Taylor Swift pregnancy odds: The internet is betting on a bump Fox News",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Touchdown! All of Taylor Swift’s Game Day Looks",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94ZzBlZWJQdEx4NXJCcm51QldsNjBWdU1ORjg2eFg5bV9VUzFDYWYxT2xwQ0p4NkJkWWozNzJDRlMwZTROTEh2QkdNSDFPaE9ZRk5DNXNLUDA3SVlHYTQ2QVNrVm9yckttNDRBQ0l3?oc=5",
-      "source": "Vogue",
-      "published": "2026-12-04T23:50:09+00:00",
-      "summary": "Touchdown! All of Taylor Swift’s Game Day Looks Vogue",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Drake's lawyer argues Kendrick Lamar's 'Not Like Us' crossed a line",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcjdTOUwxc2p4enNzaElDUXM0YUhoa3NTak9RLTROSGNGMGFiVk1tbXRYbzFZVmI0ZXk0R0dWQ1dDUmdtM0gyOS1sMjVyTWJwcklwcmFkeW5XVHJmcGc5RVU3QXczUU9haWdBOTV4dmt6X3gwa0gxbzlfY3lhcXJkaEFYeW1nVmVqMXVwMHdHSFd2WXVzckgtUVZzT0VJb0Jqc0p30gGoAUFVX3lxTE1EYnR1YkQ2QnNlQTRQdzVEcEVlQ29YVFE0T0c2cUZIUXRISEUwTXNqdHBlZThDVUVBazVQendMRXQtMEx6ZF9mTVd1eEMwWFFaY3hoOWVpWGEzdEJ4dGtFTG5CTkc3MVlDQ3pRMTc4S0hfdGg2SGQyMFYyQWdNRVlqUW1ONUFVQ1FwRHhYN1F6LVNOWm1oenVqTUJhU1lVMEFYX2lFTEEzZQ?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-04T22:41:31+00:00",
-      "summary": "Drake's lawyer argues Kendrick Lamar's 'Not Like Us' crossed a line ABC News - Breaking News, Latest News and Videos",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin Announces New Album ‘Endless’",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSmJjRVMxR0N6Sm1pQVRoZzZaQjdPd2dKXzUzdEZwMVdlSEY1eThPSnExSUwwQ0JiRjR4WlhVMTJRWS15aWRnRmkyaHNqUElvTUlmTEI4ZWg2NThRS1hrZFB0NzBLckpHbU1uZEVJQmFla1BhdUhNSVVtZXktbmMxSEd0TFpaQnBkZUhZZ1FR?oc=5",
-      "source": "102.9 The Buzz",
-      "published": "2026-12-04T22:34:09+00:00",
-      "summary": "Breaking Benjamin Announces New Album ‘Endless’ 102.9 The Buzz",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "Taylor Swift’s ‘vintage’ Chiefs sweater boosts business at Kansas City boutique",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdjhxZXZBR3pWQ0NBWVJsTzZyaWJMc2NQMml1TjBSTk5BRXpwR3lUVDR1YldyYmN5UFptOVpJTGFnZ0RzNm9PUFUwOVpPZHU3b0dvQzZhMWlWbVFQTnRBNXdkcHBYSkNPbjMxOFVFTkxTX0pKVHJNWlBlYkdyYmkzaGwwUi02MGlJV3d1TWFoSVc5d2ZDVlpteEtmQ1pta3ZrQnJB0gGoAUFVX3lxTE1aREZacEktNkdhN0RwaGRBQzlhaHByZXB4a3N6WDdxNDZ2dzlwZkhlZ0ZHQVB1UVItMkIydFVsdlI4T2tMWlZYVDdpc2VFdzR3SkpyLWlzNzNzWmwzUk4zeEVYanNLNzBsN2FwdHlxUlhKaGVFY1dtYkwtaG9EeGQzMU42SGhLOFVfbDVudXgtWHlsenhjU2R6LVlzVEpWOWRhS1FRN2ZGMA?oc=5",
-      "source": "FOX4KC.com",
-      "published": "2026-12-04T22:30:34+00:00",
-      "summary": "Taylor Swift’s ‘vintage’ Chiefs sweater boosts business at Kansas City boutique FOX4KC.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin Announce New Album, 'Endless,' Drop New Single \"Through The White\"",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPallLdHJVX2VYS3YxVEk0aXdoQlM1X0JKN0MwUWNpN3Z4UXFwSS12UldGUWRNME1FMGNuOXE3QzEtOVZhM3J2MXhEb3JHWkZLTTVNdnpyaWtyV2RCb2dIWk5TUFA0dFhvVG9UREJiYjNXMWdwSXVjU2x5U3ZSeW83SjJGWGpmX2VXR2l6WHdsQngzLVhPR2NBUnVWQ3YzWmtsd1ZuMndLdWRURUxsN29CTVB1Q01hRDA?oc=5",
-      "source": "The Nu-Metal Agenda",
-      "published": "2026-12-04T22:23:57+00:00",
-      "summary": "Breaking Benjamin Announce New Album, 'Endless,' Drop New Single \"Through The White\" The Nu-Metal Agenda",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "Drake’s lawyer tells court Kendrick Lamar diss track crossed a line with ‘pedophile’ claims",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRXlPcG41MVk0M28wUFVYMXJiRlJzekl1VXM2Y1VNUDRyd3d4MGVjTkY3QjNtNHFtZnFPZmtVTVpzSlhYZkNZRkxOZkdNZG9faXNfcXlmaXlFMHlRNnp0Z08tclV0MHJXX2hlN3Q4SGxnckZXbk1lUDNVT0ROelVKMV9KN2RLWmxPVEpaX2ttd2FsYWltVF9CZFhxQXluSkpWS09ZeUpaa0VEd1U?oc=5",
-      "source": "The Independent",
-      "published": "2026-12-04T21:43:00+00:00",
-      "summary": "Drake’s lawyer tells court Kendrick Lamar diss track crossed a line with ‘pedophile’ claims The Independent",
-      "categories": [
-        "legal_drama"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "The Lessons Taylor Swift and Pedro Pascal Taught Us This Week",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeVRxNjZKTlc3M1pVX3d1azVBUXBEVHFsMGJhWUdWTkFaT1ZBRnhaV0JCcU1hTVlXQ2hFTTZvcFQ5UFNTaEx2M2ltWXRfSEpIX2hUbGdkaWFIQ3IydUUzazdEQUdYX3pZMUxjTFFJVko0WFZZM2tsM0ZPRERpNkVDMVAyRkNSajV4TTVrbFFBNE5CUlg5Tmw0TDE2V2YtRWdjVGc?oc=5",
-      "source": "The Daily Beast",
-      "published": "2026-12-04T21:35:13+00:00",
-      "summary": "The Lessons Taylor Swift and Pedro Pascal Taught Us This Week The Daily Beast",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift wore $12K earrings with connection to Travis Kelce wedding at Chiefs vs. Rams game",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWGhNTUV2VXB1bHdtczk1Y0hfUkVvVVV2UmVUdXJVU2s4YVd6dzgyZHltNEhqcXdXT2dpNmtFUi1hVmxwY2dLNE9MTGtJLTc0aklfMnFXalBLNzFILXZIQkVPdGNFZFpvdDhQaXJka20yUEVXUEkwWW1QOWN6Q3BiX0xXcjI5T25Mdl92dmRIb0tZOGZfQXo3NUMxdkVpek9TN1JzckdwRG1OSWM0bkNERFhvNmIxUFlqQVhkVFVBbXoxWmhqV2cxZjJ5S0U?oc=5",
-      "source": "Page Six",
-      "published": "2026-12-04T19:56:00+00:00",
-      "summary": "Taylor Swift wore $12K earrings with connection to Travis Kelce wedding at Chiefs vs. Rams game Page Six",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Hear Breaking Benjamin's \"Through the White\" Off 'Endless,' First New Album in 9 Years",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX1M1aEh6dFdSVnY4ZGx0X2tDOG1JSUNWbU5OYUYzOVl4YjRndHlwcjlKVTIweG0wazNhaHBMaFBiTW5qcUt1dVNxbnhtaFBUd3RZME1PcWp2UENUYlpZNW5RdGRONGNKME9NSGNPNl9wSHM4LUE3WkNTZUxfNnhXWVVLeTFFdXhXRGpwb3g4cG9lbUwwMnJCYlVKcm1zdw?oc=5",
-      "source": "Metal Injection",
-      "published": "2026-12-04T19:33:33+00:00",
-      "summary": "Hear Breaking Benjamin's \"Through the White\" Off 'Endless,' First New Album in 9 Years Metal Injection",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "Judge Grills Drake and His Team Over Kendrick Lamar ‘Not Like Us’ Lawsuit",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR3hNNzRpZ1hKaWlHMkdwOFh3UEltbkt1VTZMNlhNM1Y4NklYTURkSTNXUWRNb25uaWNMS2hnSlFJLWI0cmlrUkVITkZLTV9pcXc3V0p4cC1IUkFaTkx6a3pCbF9SYXE5a0tSdHJoYUhSUFdiOWxZSFhZNzVUb3FxTTEtUi1kREdmSGZQQnNxbFVkYllEb2Jwa2s4bGl3UGFtM2syNFlFVQ?oc=5",
-      "source": "VICE",
-      "published": "2026-12-04T19:13:58+00:00",
-      "summary": "Judge Grills Drake and His Team Over Kendrick Lamar ‘Not Like Us’ Lawsuit VICE",
-      "categories": [
-        "legal_drama"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Drake faces appellate pushback in bid to revive suit over Kendrick Lamar diss track",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMVNfdlRXT0VjclNxZTN2bFBTMW1YSy1pUTgxQk13ZnlTNVNiUVJxaGlnVWVEX2w1Vi0teGI0a3JaODd0M1M1WmU5X2RNSzlLbkh6N1dYc3ZubWZSaDlLNC1nSUFtY2NNSlRXakI4NjRzSkVFQTJDT3VYNTFIWWZ5WDRzYzVUWmF1N1NFR05iWUdaZENjZkFQQm5mWHBVLW5CUm9zTkEyNU9ZYnB2ZUhXeVVjQUZsQQ?oc=5",
-      "source": "Courthouse News Service",
-      "published": "2026-12-04T19:00:43+00:00",
-      "summary": "Drake faces appellate pushback in bid to revive suit over Kendrick Lamar diss track Courthouse News Service",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Taylor Swift Video Sparks Debate Over Pregnancy Speculation",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLVBoRVBxakQ5MGhtaEpHQVRjNWl2X2ZIRWNwZnRWYlduSTM5OEQ4S2E1U0s5b0h0c2R3TXJFYkNvc05pRzJKM0xoYUR3ZTRDdHZSR0hhX0d6OWJLQzNWOFJOcDl3bXNSRnVVZmtqdVVfUm9weWhkeUo5akNaVnltYmtDR0VDeUI4T2ozb0ZLNUo3RGV0cVlYbg?oc=5",
-      "source": "Newsweek",
-      "published": "2026-12-04T18:28:00+00:00",
-      "summary": "Taylor Swift Video Sparks Debate Over Pregnancy Speculation Newsweek",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift’s Hair Bow Is the Perfect Holiday Hair Accessory",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVUVWd2tRMDZuYWxMRURQU3g1RHRJUW5mb2FiSHZnUVl5RnJWMEhMLU1yZzR6M1F4QUR0OVJQVTBGdEVQdGd6dV9BMmFadWFBZmFUaHpscmJUWFM3RjU5Sk1SamEtTm1rQWNXVHQtWFNnbThtMGlZNWx2a0pwd0l1Qg?oc=5",
-      "source": "Harper's BAZAAR",
-      "published": "2026-12-04T18:14:22+00:00",
-      "summary": "Taylor Swift’s Hair Bow Is the Perfect Holiday Hair Accessory Harper's BAZAAR",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Pregnant Brittany Mahomes Hangs Out in Taylor Swift’s Starry Suite During Chiefs Win",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTVNLcmwxZ2xxUU1zZUN4UWhma2g1SFNtWWYzZHY0cUpocTRpUldpR0YxckF6dG1sNFdmclpvUnVhTUZBOXhBNHZCS1JLUVlHQWV0YmZjbXFuRm1mQ2dvWTFMTWRLazZRcHVjWGQ0VnhkTlBQb2s0UndRQTZYMXBEQTdkLXB4WmdTYURMLW9ndFA1SGlqYjd4TEFB?oc=5",
-      "source": "People.com",
-      "published": "2026-12-04T18:01:29+00:00",
-      "summary": "Pregnant Brittany Mahomes Hangs Out in Taylor Swift’s Starry Suite During Chiefs Win People.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift’s Baggy Sweater Sends Rumor Mill Into Overdrive",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFVkTVJBRXVLX0FISEhKUE84NW8wc1d1SUF4MjA3eXV6SWhTaEdIS25Bb002aUlqRlV0VEFZNFFZeUdVcXlMeWI3NlNsaU05enh4OHZhTnJtclRlSnBxX3ZIdGR5dUVEdkFsVDBkVnN5aDFZVmFXUXRITHVtdXBwRTBZMk1iLUZWdmJNUXJtd1BXRE91?oc=5",
-      "source": "The Daily Beast",
-      "published": "2026-12-04T17:33:17+00:00",
-      "summary": "Taylor Swift’s Baggy Sweater Sends Rumor Mill Into Overdrive The Daily Beast",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "‘It Would Be Crazy’: Judge Questions Drake’s Lawsuit Over Kendrick Lamar’s ‘Not Like Us’ at Big Hearing",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0hBbW91eVpkb05OS09ZamdDd3l6djZjd3dXTllFM0NpT00xNTlpOHFSZUMwN0FURFF6WDRmM1daczJCdFQxTTRVNWlWXzQzZ0hlRmd4eEE1NVFYa2M1bFdWdXZlTmxubkNtdWQyOV9ib2V3NFRsLTdydmNfNTA2amR6aGtQZko5a0tfdUJzdllQejEt?oc=5",
-      "source": "Billboard",
-      "published": "2026-12-04T17:19:57+00:00",
-      "summary": "‘It Would Be Crazy’: Judge Questions Drake’s Lawsuit Over Kendrick Lamar’s ‘Not Like Us’ at Big Hearing Billboard",
-      "categories": [
-        "legal_drama"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin Announce New Album ‘Endless’",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44WTl3VWkyWG9XdjgzQ014X1FsVWFDMXhMVEd2M3ZnUUxEWU9keThERGRqWGdNZ0JENWlOR2xJZC1UUi00cWFld3VuRjNTeE1ZN0htSEpBcWtLSUQ5TzJ3OXgxemo0RUZKY0xUU0JidERGREQzRHMtdXJ3?oc=5",
-      "source": "Rock Sound",
-      "published": "2026-12-04T17:16:32+00:00",
-      "summary": "Breaking Benjamin Announce New Album ‘Endless’ Rock Sound",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "Taylor Swift Dances with Matthew Stafford’s Daughters at Chiefs Game",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU0tjZ3JZeDJidnNaaENKUmVTNzJwaXpvcWMyQUFudHBaQVdKTVNyR0ZUdzhnQ2xQZTBpQmRyV0JVWTNlUjVsNGt5d2FGbGRMd2VDMXZrVUxoMGJaMzg2OXQwY3B5N1FMbElKUWJNS0FKUGE3c09HWFhEVk5xOHc0XzdfYnpTVmFlM1M5b24xSnViWDVGSTZvcF9lUGlCa1hnMXdzTk54T21kME53?oc=5",
-      "source": "People.com",
-      "published": "2026-12-04T16:39:55+00:00",
-      "summary": "Taylor Swift Dances with Matthew Stafford’s Daughters at Chiefs Game People.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "After 9 Years, Breaking Benjamin Finally Confirm New Album Endless and Drop Heavy New Single “Through The White”",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkbXdWVWpmZlZ3Vy1rcFc0Rk5UNWliaFNEZkx3LTBMSGtfcVcwMU5mb24xbEZlRVFxcDlONzFaWVVXXzdRMmRpdlcxVUVBWGJ4YlF3bFo2QTR2ZVd0SVUtcEctWEllTnBHcFBiUHN2Y2hjbXBxNUE?oc=5",
-      "source": "Loaded Radio",
-      "published": "2026-12-04T16:14:11+00:00",
-      "summary": "After 9 Years, Breaking Benjamin Finally Confirm New Album Endless and Drop Heavy New Single “Through The White” Loaded Radio",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin to Release Album ENDLESS March 19, 2027, Tour Begins February 2027",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY1V3aGRUMHY2azNXcXNDdVRRZ3B3M21iTjFhOUhQU2RraVNObnoyTVMySDhwM1RKNW53RVBlOWMzY1ByQ3hqVzVNb1g1MmFUcERFdGJwSUFkVWJhZU9KVmJHMGVKMFVHNGtsNVM2SmJ6Z2hGYURzY0FFTGtmaFBFVHBBS2dmVWloUmxvaEI4bW9ha0lnYTA4RE1jR3E2V2NOTGhXQncyeENpQ3lQeC12V1F1MGpXdHpMLUVZTUdOR0hYQ3BZWHo1eUVaRXFvdFc2Y1ZBTQ?oc=5",
-      "source": "BroadwayWorld",
-      "published": "2026-12-04T15:57:57+00:00",
-      "summary": "Breaking Benjamin to Release Album ENDLESS March 19, 2027, Tour Begins February 2027 BroadwayWorld",
-      "categories": [
-        "new_release",
-        "tour"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "Taylor Swift Wears Vintage Kansas City Sweater to Support Husband Travis Kelce at Chiefs Game",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbF9Yc3JYUlZsbkxUM0k5d0pRLUNsdUFDOHdsTkFQZHV4bXVtNHo4NkRvN3I0OEJ2Yzdoa25Bdi1tNDgzUkdRajRFZ3lPaHZYTVl1em5RLXBCcmxwd2lFQ19rSlM3OEtnRF85Z1RqY2RsYlJBWW1HTTAzUDdFdTR4eV9EUlVrQUpReXZybDd0QQ?oc=5",
-      "source": "People.com",
-      "published": "2026-12-04T15:42:26+00:00",
-      "summary": "Taylor Swift Wears Vintage Kansas City Sweater to Support Husband Travis Kelce at Chiefs Game People.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Already Shared The Best Response To Pregnancy Rumors",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOFpDeVZXaE9TY0lua0pnQXNtZ2thaklBVWEtVzUtenQ1MnpCajJqT3FKN21yYUNiQUt4bjgwdU9Ic2c5WlRjZ1ZGYlhaaGtHaDV0bzU1a2hBMm03cHlid19GMnVUS0htQTZ0NXpRUTRRQWRLLWRnYkpRQ1poYkhEdkxZUWt3SWxVOWw2cw?oc=5",
-      "source": "SheKnows",
-      "published": "2026-12-04T15:28:00+00:00",
-      "summary": "Taylor Swift Already Shared The Best Response To Pregnancy Rumors SheKnows",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin Announce First New Album In Nearly a Decade, 'Endless'",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObktZODhNakxhbVdQQXFWaTNLbkNieVMyV1JvZXphX0ZYX3JGRU5lWFFGNm83aGlXZnQxUkRNaFcteTl0VW43T19CV0s5UWZyaVkxVC1kUm1QeVdlbmtkdTM0WnNubkdmU0M0eUpZSVRlS3lqd3RvcjZOTTVlUVFEdl9aUUE2cUduZDlJWlFNRVJRbmZrQUFPWGFqcFc3djUzelR3?oc=5",
-      "source": "Knotfest",
-      "published": "2026-12-04T15:13:01+00:00",
-      "summary": "Breaking Benjamin Announce First New Album In Nearly a Decade, 'Endless' Knotfest",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "Taylor Swift pregnancy rumors take off as suburban moms spot major clue at Chiefs-Rams game",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdlBIWm1obHZFMXA3RmtPTldnSFZibW5TOEhLY2ZQQXNaR3dULWxiWHBzOTJqNGEwOHh0c0F3MUd4bTNjOGU1R3c3T293RXVyYndwdzdYbldjQkRjelU5dkJkdHVQd0FiR3hHTDItVUxFMy1ZakJla0lZQlJSc21BVEFvQkRKaVBrZU5LZXA0TWhLemRwN01GQlZVblprY0M5ZVZWdlgtUHFjeHhuMVVGa082cVAzZw?oc=5",
-      "source": "Fox News",
-      "published": "2026-12-04T15:12:31+00:00",
-      "summary": "Taylor Swift pregnancy rumors take off as suburban moms spot major clue at Chiefs-Rams game Fox News",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin Announce First New Album in 8 Years, Share New Song ‘Through the White’",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbGZkWV81dEpPRmlqYXk4UEVsdnRqcGxVbHNoNXVjRFNSMDYySWlMNnBjZXl6aldVSnppT3lpZDI3Q3lfSWxEYy02bEdnbmJFYXFsMENibFloMGNjQ1MwZ0ljeENUX3l3VC12MU5FQmNNQUNxQTRYbjVYLWNDMVctZFVFaktsMnc?oc=5",
-      "source": "Loudwire",
-      "published": "2026-12-04T14:49:45+00:00",
-      "summary": "Breaking Benjamin Announce First New Album in 8 Years, Share New Song ‘Through the White’ Loudwire",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "BREAKING BENJAMIN Announces New Album 'Endless', Shares 'Through The White' Single",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS3JYUnlIZDF3V2hsTXdKc1ZOS1hZeVRoUVMteUdmUEpLTGV2bVdNR3p1RHF3T3MxQmIzMnR5SVIwMk1LbGZtR29vT1BNb2tnWmFMNnJMUUZKdFN5TEcwcmRpb21BcE9laXdqYnZJUzBRQVdpS01ramloNmF0RlVNLW1pVnl3MXBzczRPZXhicU5BSHBiS1BtN2dpRnhBb0d2Z0toRnZDWG1iVms?oc=5",
-      "source": "BLABBERMOUTH.NET",
-      "published": "2026-12-04T14:48:36+00:00",
-      "summary": "BREAKING BENJAMIN Announces New Album 'Endless', Shares 'Through The White' Single BLABBERMOUTH.NET",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "BREAKING BENJAMIN announce first album in 9 years",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYXB0Qjg2NERtcVpzUnFCYWxUZVYtU3R3R1lUbGtYbHU4SzVIbDM5bUNWNmVES2xWdlJBWVV3UzZ2OHE5aExrZXVuOF9vaHV0SmxXbWQ2aFp6c2ZEZ3kyX0pyREljZjJNR1JtVkZBV2FFOFBTdi1NNjg2dmNpSlRmNE1BbUFvVkdHR0RLUA?oc=5",
-      "source": "Revolver Magazine",
-      "published": "2026-12-04T14:26:51+00:00",
-      "summary": "BREAKING BENJAMIN announce first album in 9 years Revolver Magazine",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin Announce First Album of New Material in Nearly Nine Years, ‘Endless’",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSFN6WlZQQmtyY2hDLXQybUk0dk9Wbmg4aW91ZkNaUEtKZExRaUw4N2k0TGVwaG82SFN2ZGtCWGVEcDlkOHJabl9MYkMzSlcyOVlnRlZ4NVY5eWQ5NTR6aXlmWGJhT2p0NVpFTnlhQ2FXWkJHczhRMy1Palk4eGYyMG85NHM1cTRoNngwbEgyS1B2cFRXU05VLTcxdEVSbzd3Zzl2NUVYLXRLTEdwY2VpeXcwd2E4UQ?oc=5",
-      "source": "buzzmusic",
-      "published": "2026-12-04T14:19:29+00:00",
-      "summary": "Breaking Benjamin Announce First Album of New Material in Nearly Nine Years, ‘Endless’ buzzmusic",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "Max Strus’ random appearance in Taylor Swift’s celebrity-filled suite stunned fans",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMGNaQWJvOGFpQkhPdHFhVE9hTHR3WmdjUndXbWZGLTZnNE9oaFNEeHl6N0laT1BnZFRMaHFRM3VmSnB6SUduM2xlanpYZWVMLUxIS3BRRGpqR0RFbVB2Mmc0eXZPMHAtRVBuOXVZSE9QZ3BLWVItLTEzbEtjS09uTjBRc1ppMXpvUEd0TTZHWGd6LXd6cGV2dU0tcG9xSHZIVkgzbnp6TFkwWEJQQkVzYWczWld2QXVCUHc?oc=5",
-      "source": "New York Post",
-      "published": "2026-12-04T14:03:00+00:00",
-      "summary": "Max Strus’ random appearance in Taylor Swift’s celebrity-filled suite stunned fans New York Post",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin Announce First Album in Nine Years, Unleash “Through the White”: Stream",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT09ZS2ZiMmdMZlA4MmxZSmZGWmhXbThnQnF1cEN6MnlVX0RnUEhyTFF2b25scHB0LVY1dmNLVmp4em1kVTJncG9ocUhxT29aNElWRG9fd1FzZnNROVlQMWZsTEFvWGRzNFh5QzZzRHdNT2JMZHJmSzBiSk5pZ180V1NSbzBOUjVYMEhv?oc=5",
-      "source": "Consequence of Sound",
-      "published": "2026-12-04T13:46:01+00:00",
-      "summary": "Breaking Benjamin Announce First Album in Nine Years, Unleash “Through the White”: Stream Consequence of Sound",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin to release new studio album “Endless” on March 19th 2027",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcFRLUE1qaGttb0hWM0gxaHA5UUZlN0VNZjRQb3E0dk9YQko1TXRSLWNON0w5UTE1T0Y2M2hObmNoMWRmb21SX09kNUhkUTFYVlctNlRodVFQbnhRak5HZmdrZWxKOEs3T1ZaLXNjN293LUszREFzRk9odlVGX2tCdmdtMDdVZklLbXFEREw2X0dsZV9EaHhnWnJSVkJDUWczaVZoVg?oc=5",
-      "source": "Grande Rock webzine",
-      "published": "2026-12-04T13:25:38+00:00",
-      "summary": "Breaking Benjamin to release new studio album “Endless” on March 19th 2027 Grande Rock webzine",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "Taylor Swift Hit the Road and Took in a Chiefs Away Game With MGK and Dakota Johnson",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPajMxdldtaGdHZ2RzRTdZanlGb0RITWxMQnF4amhTVDMtZGtkLUI4bUJXb19CblR6RVR4WEZJRzNpMHo4TFRWNEdxVGI5ckdXaDl5N3hnSXhRdW5mb3JiajVPX19aUHdsMWJNRzcwbGNBazN1VmU1aFNnRHkzVDV5VTR4OWhUM1JpSWw1UGtJRTBWSUNiTldmbG1GUjY?oc=5",
-      "source": "Billboard",
-      "published": "2026-12-04T13:19:05+00:00",
-      "summary": "Taylor Swift Hit the Road and Took in a Chiefs Away Game With MGK and Dakota Johnson Billboard",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Has Fans Asking the Same Question After Chiefs-Rams Appearance",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnB2bnROQ29GQzd0MDN1bmFEczdaWENPOV81Z3hXSHhzTTQtUU54VEo1XzRjZkZTNk1PQzBRQmJJNVhVWkVuQkVnLVk4WmhBZXlnd3Y2OUwtWjNjdkVibVRHXzJ4X3p2N3BNeXZEZXNuUlVjMWZkaXQ2Y2otbW0wQ1BoMlpYTkVvQ1ZZYXdSNkVpbE1DOUhyaGdIblV6ekhLbkVPVE84M0FxZ3VDSkFkanhldw?oc=5",
-      "source": "Sports Illustrated",
-      "published": "2026-12-04T12:00:01+00:00",
-      "summary": "Taylor Swift Has Fans Asking the Same Question After Chiefs-Rams Appearance Sports Illustrated",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Dakota Johnson, Machine Gun Kelly Join Taylor Swift for Chiefs Game",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWhaYkVPTjJFSS02MFMyNndhenFpTHlJU1EtenVnNHl6Rkg5TlFkTFplVTZkeHJjT0VxeWYwcTVmQXFLVmx2VFl0SjdKNmRkYXlQUFUzRGlEQ01WQWZydmMtdTJjblVIWVgxazR3RUlXcHdLd2FLMVdvWFJ6Q1VkZGdUbVp4bXFzSnRtYTJ6X1lKRHRRM3RROXlneDgyWDVuNFZtZW9RSW5raFVlN3RtQ3JYN0daZw?oc=5",
-      "source": "Rolling Stone",
-      "published": "2026-12-04T11:08:29+00:00",
-      "summary": "Dakota Johnson, Machine Gun Kelly Join Taylor Swift for Chiefs Game Rolling Stone",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin Confirm New Album ‘Endless’",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ1A5SFd6M0VKeHlrWkZuX3M2cmI0cnMxZFg0aWlvb2dVSVE1aEpZeVhmM1RjOUpYZXVFeDN1bm43MHR4YTdMbGczQnA4RzFhdXpzbHBWbWI1WGVZRFZtbjRYNzhwMm5iRDdSX1I2Q3ZFeHpmNmNncE1zeXJ2MmpvYU9xREc4YmJW?oc=5",
-      "source": "The Rock Revival",
-      "published": "2026-12-04T10:19:54+00:00",
-      "summary": "Breaking Benjamin Confirm New Album ‘Endless’ The Rock Revival",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin announce new album “Endless” and release new single “Through The White”",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZmk5ME12TnlpS0o0dXlXdHU2VTN2NmNCMjFoVHFwa2NBeWluUFNNOEg1MWI4Smh6c3N4RWRkUXZRNW5UVldScW9scHdpRVFsYWpaajQ2NVJOUE1HWjd2SGpzVmhCeTN1cFltNU1uUmpRd1hRZFJueUVyeUZtZm44ZUZocXhocVlkRm1DTDIzOW1UeklBZWpGVXJjMTZEUjk4a0hjX09YaTU2LXBz?oc=5",
-      "source": "Chaoszine",
-      "published": "2026-12-04T09:49:25+00:00",
-      "summary": "Breaking Benjamin announce new album “Endless” and release new single “Through The White” Chaoszine",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin Premiere New Single \"Through The White\" From Upcoming New Album \"Endless\"",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WTWxZTkIwdDdzVnlhUHgtSFdDU1Y3cmN4bjl3T24wWkpsY0xVZFZGRlZHTE9lc0M5Q0l3Sk05empaZW5rQ1VpSm1EMi0xaTY5c3dvN2xjUENVc0NKMDBNNW11MndBZk5EeVpZYmtvNDA?oc=5",
-      "source": "Metal Underground.com",
-      "published": "2026-12-04T09:31:00+00:00",
-      "summary": "Breaking Benjamin Premiere New Single \"Through The White\" From Upcoming New Album \"Endless\" Metal Underground.com",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "The Queen album Brian May regretted for 40 years: “The opposite of what we were aiming for”",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zTl84dml2YkcwTEVxU3duTlVXaTlubERtcC1hZjNNZnB5eW5tTHpCYmZUb2QtcG1MZHV2ZVBJcnNaZS0yME1MSVc2MnJ5aTFPcl91clQ4RGg4Q3ZnWllEMFZNNDlUelNOU1Q4Zzh6VFVCb0xqTlJMQmxB?oc=5",
-      "source": "Far Out Magazine",
-      "published": "2026-12-04T09:08:22+00:00",
-      "summary": "The Queen album Brian May regretted for 40 years: “The opposite of what we were aiming for” Far Out Magazine",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin Announce First New Album In Nearly A Decade, Debut New Single “Through The White”",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaa0JuWm5SQ1lnbjk3TmVBd0E0ai12VkRGTmJjS09DTk5VS0pRaWtMRTFDdlVVTlBqUjRHN29MaktJR0FZVkdCVDNoMjBsMG5mTHVESlV0UzhIcW9pWHptVV9MR1hOSkRRd3VYcnQ0R3dkTDNFZTRTR3Zn?oc=5",
-      "source": "The Mosh Network",
-      "published": "2026-12-04T07:13:00+00:00",
-      "summary": "Breaking Benjamin Announce First New Album In Nearly A Decade, Debut New Single “Through The White” The Mosh Network",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
     }
   ],
-  "feed_errors": [
-    {
-      "feed": "Google News: new albums",
-      "url": "https://news.google.com/rss/search?q=%22new+album%22+OR+%22new+single%22+when:7d&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "feed_errors": []
 }
